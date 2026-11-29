@@ -57,8 +57,25 @@ def canon(sch, rows, n):
     return h.hexdigest()
 
 
+def load_mapping():
+    """Read the mapping ONCE, verify its raw-byte digest, then parse THAT SAME buffer.
+
+    The hash input and the json.loads input are the same object (`raw`). Re-opening
+    the file would let the verified bytes and the parsed bytes diverge. Hashing
+    json.dumps(mp) instead would be worse: a trailing newline changes the raw sha256
+    while the parsed object stays equal, so a tampered copy would pass.
+    Exits non-zero BEFORE any output directory is created.
+    """
+    raw = MAP.read_bytes()
+    actual = hashlib.sha256(raw).hexdigest()
+    if actual != MAPPING_SHA:
+        print("MAPPING_SHA_MISMATCH expected=%s actual=%s" % (MAPPING_SHA, actual))
+        sys.exit(2)
+    return json.loads(raw)
+
+
 def main():
-    mp = json.load(open(MAP))
+    mp = load_mapping()
     ents = {}
     def walk(o):
         if isinstance(o, dict):

@@ -105,11 +105,13 @@ ERROR:  null value in column "c_u5f_admin_u5f_cat_u5f_code" of relation "cbdb__a
 （sha256 `2395d8519283de83f0f1ea4d30bc853d27c54ef429669fcae9d03ecb563f1b18`）派生，仅替换
 `ART_DIR / CONTRACT_SHA / ALLOWED / ORDER / ADJUDICATED` 块：
 
-- sha256 `ecea8e635f7f4b8a6ccee44a4f68cd008536ac61e506b8df38ebaaebfc8f1730`，10004 字节
+- sha256 `53d6718ea8c165ef21cfea5bb093475325880e7e34a3c86bf82aaae8095be3e8`，13320 字节
 - 固定实例标记 `3d93fc7741f66f1f01aa250b25c4959addfe4c84df22ecbd0d0f82c13920c1fc`，不接受 host/dbname/port 参数
 - 支持 `--preflight-only`（输出 `NO_WRITE_PREFLIGHT_OK`），单表单事务，提交前核对 30157 行
 
-本盒**未运行**正式入口（不写生产库）。
+正式入口**已正式导入生产库**：`cbdb.cbdb__addr_u5f_codes` 已装载 30157 行（`COMMITTED`，退出码 0）。证据见
+`formal-import-raw.log`（执行方原始输出与退出码）、`lead-boxcheck.md`（lead 只读实测与独立复算）、
+`codex-acceptance.json`（Codex 独立验收，`verdict: PASS`）。
 
 ## 9. 隔离与清理
 

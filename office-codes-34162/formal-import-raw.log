@@ -1,0 +1,30 @@
+来源：a02 执行会话回报，经 lead 收盒核对；命令在 32 主机 Linux shell 经 docker run 执行
+固定提交：1ba31be4a43629408e4e42bd3802c2a522c512fd
+目标：pg32b:5433/xiangrugu 的 cbdb.cbdb__office_u5f_codes
+镜像：xiangrugu@sha256:2ba6c23602bc1e176607ab8d56fa53f0110b6a33ac2fff25f205837626350d03
+以下为原始输出逐字保存，未改写、未美化。
+
+############ 执行前变量展开确认 ############
+DIR=/opt/mydocker/xiangrugu/data/var/b-batch/office-codes-34162
+DST=/data/var/b-batch/office-codes-34162
+
+############ 第 1 步：三工件 sha256sum 硬校验 ############
+/opt/mydocker/xiangrugu/data/var/b-batch/office-codes-34162/load-office-codes-formal.py: 成功
+/opt/mydocker/xiangrugu/data/var/b-batch/office-codes-34162/contract-office-codes.json: 成功
+/opt/mydocker/xiangrugu/data/var/b-batch/office-codes-34162/OFFICE_CODES.payload.tsv: 成功
+
+############ 第 2 步：preflight（此时尚未写入） ############
+{"phase": "preflight", "outcome": "PASSED", "observed": {"current_database": "xiangrugu", "in_session_port": "5432", "session_user": "xrg_loader", "current_user": "xrg_loader", "superuser_flag": "0", "marker_rows": 1, "instance_marker": "3d93fc7741f66f1f01aa250b25c4959addfe4c84df22ecbd0d0f82c13920c1fc", "absent:cbdb__office_u5f_codes": "ABSENT"}, "endpoint": {"connect_host": "pg32b", "connect_port": 5433, "dbname": "xiangrugu", "role": "xrg_loader"}}
+{"phase": "stop", "mode": "preflight_only", "writes_performed": false, "outcome": "NO_WRITE_PREFLIGHT_OK"}
+PREFLIGHT_EXIT=0
+
+############ 第 3 步：正式装载（只执行一次，未重试） ############
+{"phase": "preflight", "outcome": "PASSED", "observed": {"current_database": "xiangrugu", "in_session_port": "5432", "session_user": "xrg_loader", "current_user": "xrg_loader", "superuser_flag": "0", "marker_rows": 1, "instance_marker": "3d93fc7741f66f1f01aa250b25c4959addfe4c84df22ecbd0d0f82c13920c1fc", "absent:cbdb__office_u5f_codes": "ABSENT"}, "endpoint": {"connect_host": "pg32b", "connect_port": 5433, "dbname": "xiangrugu", "role": "xrg_loader"}}
+{"phase": "load", "outcome": "COMMITTED", "pre_commit_counts": {"OFFICE_CODES": 34162}, "statements_sent": 1, "create_schema_emitted": false}
+FORMAL_IMPORT_EXIT=0
+
+############ 执行方说明（非原始输出） ############
+- 三件工件在 32 主机上已就位且摘要相符，未做任何投递。
+- 正式装载只执行一次；preflight 阶段调用的是 --preflight-only 只读预检，与正式装载是两次不同调用。
+- 全程未删表、未覆盖、未手工补数、未动 pg32 / deploy / 镜像 / 凭据 / 维护待办。
+- COMMITTED 后按指令停手，未做额外核对、未再连库，全量回读由 Codex 独立执行。

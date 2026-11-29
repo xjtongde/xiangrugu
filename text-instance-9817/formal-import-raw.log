@@ -1,0 +1,63 @@
+# formal-import-raw.log —— TEXT_INSTANCE_DATA 正式导入原始输出
+
+来源：a02 执行会话回报，经 lead 收盒核对；命令在 32 主机 Linux shell 经 docker run 执行
+
+固定交付提交：f8f75fb86ee0e4620cb3e8a98141be4b88bd4c32
+目标：pg32b:5433/xiangrugu，唯一目标表 cbdb.cbdb__text_u5f_instance_u5f_data
+规模：9817 行 × 31 列
+镜像：xiangrugu@sha256:2ba6c23602bc1e176607ab8d56fa53f0110b6a33ac2fff25f205837626350d03
+母本：batch8-8474/load-batch8-8474-formal.py sha256 2395d8519283de83f0f1ea4d30bc853d27c54ef429669fcae9d03ecb563f1b18
+派生入口：text-instance-9817/load-text-instance-formal.py sha256 aa2387c6c3ecd0b36efb704eef2feb9d7d8f78db1c31f79e569b36dfc5d0f909
+
+以下正文为原始输出，未改写、未美化、未补全。
+
+--- 第 2 步：生成固定入口（派生自母本，open("xb") 独占创建防覆盖） ---
+GEN_EXIT=0
+-rw-r--r-- 1 root root 10044 Nov 30 00:17 /opt/mydocker/xiangrugu/data/var/b-batch/text-instance-9817/load-text-instance-formal.py
+aa2387c6c3ecd0b36efb704eef2feb9d7d8f78db1c31f79e569b36dfc5d0f909  /opt/mydocker/xiangrugu/data/var/b-batch/text-instance-9817/load-text-instance-formal.py
+
+--- 第 3 步：preflight-only（不写入） ---
+===== PREFLIGHT ONLY START =====
+{"phase": "preflight", "outcome": "PASSED", "observed": {"current_database": "xiangrugu", "in_session_port": "5432", "session_user": "xrg_loader", "current_user": "xrg_loader", "superuser_flag": "0", "marker_rows": 1, "instance_marker": "3d93fc7741f66f1f01aa250b25c4959addfe4c84df22ecbd0d0f82c13920c1fc", "absent:cbdb__text_u5f_instance_u5f_data": "ABSENT"}, "endpoint": {"connect_host": "pg32b", "connect_port": 5433, "dbname": "xiangrugu", "role": "xrg_loader"}}
+{"phase": "stop", "mode": "preflight_only", "writes_performed": false, "outcome": "NO_WRITE_PREFLIGHT_OK"}
+PREFLIGHT_EXIT=0
+
+--- 第 4 步：正式导入（唯一一次） ---
+===== FORMAL IMPORT START =====
+{"phase": "preflight", "outcome": "PASSED", "observed": {"current_database": "xiangrugu", "in_session_port": "5432", "session_user": "xrg_loader", "current_user": "xrg_loader", "superuser_flag": "0", "marker_rows": 1, "instance_marker": "3d93fc7741f66f1f01aa250b25c4959addfe4c84df22ecbd0d0f82c13920c1fc", "absent:cbdb__text_u5f_instance_u5f_data": "ABSENT"}, "endpoint": {"connect_host": "pg32b", "connect_port": 5433, "dbname": "xiangrugu", "role": "xrg_loader"}}
+{"phase": "load", "outcome": "COMMITTED", "pre_commit_counts": {"TEXT_INSTANCE_DATA": 9817}, "statements_sent": 1, "create_schema_emitted": false}
+FORMAL_IMPORT_EXIT=0
+stderr：（无输出）
+
+--- 事后独立只读核对一：行数 / 列数 / 列序 / 类型 / NULL 与空串（仅 SELECT） ---
+REGCLASS=cbdb.cbdb__text_u5f_instance_u5f_data
+ROWS=9817
+NCOLS=31
+COL_ORDER=c_u5f_textid,c_u5f_text_u5f_edition_u5f_id,c_u5f_text_u5f_instance_u5f_id,c_u5f_instance_u5f_title_u5f_chn,c_u5f_instance_u5f_title,c_u5f_instance_u5f_title_u5f_trans,c_u5f_part_u5f_of_u5f_instance,c_u5f_part_u5f_of_u5f_instance_u5f_notes,c_u5f_pub_u5f_country,c_u5f_pub_u5f_dy,c_u5f_pub_u5f_year,c_u5f_pub_u5f_nh_u5f_code,c_u5f_pub_u5f_nh_u5f_year,c_u5f_pub_u5f_range_u5f_code,c_u5f_pub_u5f_loc,c_u5f_publisher,c_u5f_print,c_u5f_pub_u5f_notes,c_u5f_source,c_u5f_pages,c_u5f_extant,c_u5f_url_u5f_api,c_u5f_url_u5f_homepage,c_u5f_notes,c_u5f_number,c_u5f_counter,c_u5f_title_u5f_alt_u5f_chn,c_u5f_created_u5f_by,c_u5f_modified_u5f_by,c_u5f_created_u5f_date,c_u5f_modified_u5f_date
+TYPES=c_u5f_textid:bigint,c_u5f_text_u5f_edition_u5f_id:bigint,c_u5f_text_u5f_instance_u5f_id:bigint,c_u5f_instance_u5f_title_u5f_chn:text,c_u5f_instance_u5f_title:text,c_u5f_instance_u5f_title_u5f_trans:text,c_u5f_part_u5f_of_u5f_instance:bigint,c_u5f_part_u5f_of_u5f_instance_u5f_notes:text,c_u5f_pub_u5f_country:bigint,c_u5f_pub_u5f_dy:bigint,c_u5f_pub_u5f_year:bigint,c_u5f_pub_u5f_nh_u5f_code:bigint,c_u5f_pub_u5f_nh_u5f_year:bigint,c_u5f_pub_u5f_range_u5f_code:bigint,c_u5f_pub_u5f_loc:text,c_u5f_publisher:text,c_u5f_print:text,c_u5f_pub_u5f_notes:text,c_u5f_source:bigint,c_u5f_pages:text,c_u5f_extant:bigint,c_u5f_url_u5f_api:text,c_u5f_url_u5f_homepage:text,c_u5f_notes:text,c_u5f_number:text,c_u5f_counter:text,c_u5f_title_u5f_alt_u5f_chn:text,c_u5f_created_u5f_by:text,c_u5f_modified_u5f_by:text,c_u5f_created_u5f_date:text,c_u5f_modified_u5f_date:text
+TOTAL_NULLS=174860
+TOTAL_EMPTY_STRINGS(text_cols_only)=227
+TEXT_COLUMNS=19
+POSTVERIFY_EXIT=0
+
+--- 事后独立只读核对二：全量值摘要复算（仅 SELECT；sorted 完整行帧 + header/trailer） ---
+ROWS=9817
+COLS=31
+DIGEST_DB=8d0d31e5c3a228bdf01d39a4366154060f30dae79e672ca494278d4339dbc79e
+DIGEST_EXPECTED=8d0d31e5c3a228bdf01d39a4366154060f30dae79e672ca494278d4339dbc79e
+MATCH=True
+DIGEST_CHECK_EXIT=0
+
+--- 事后独立只读核对三：主键顺序（仅 SELECT；array_position(i.indkey, attnum)） ---
+PK_ACTUAL=c_u5f_textid,c_u5f_text_u5f_edition_u5f_id,c_u5f_text_u5f_instance_u5f_id
+PK_EXPECT=c_u5f_textid,c_u5f_text_u5f_edition_u5f_id,c_u5f_text_u5f_instance_u5f_id
+PK_OK=True
+PK_CHECK_EXIT=0
+
+--- 最终行数直接复核（仅 SELECT） ---
+select count(*) from cbdb.cbdb__text_u5f_instance_u5f_data
+9817
+
+--- 重跑声明 ---
+正式导入 run_batch 只执行一次。preflight-only 不计入正式导入。
+未删表、未覆盖、未手工补数、未重试。

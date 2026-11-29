@@ -75,7 +75,26 @@ def main():
             s = [r for r in pragma if r[1] == c['source_name']][0]
             assert bool(s[3]) == (not c['target_nullable_candidate']), \
                 "%s.%s nullability drift src=%s map=%s" % (t, c['source_name'], s[3], c['target_nullable_candidate'])
-            assert bool(s[5]) == (c['source_pk_ordinal'] == 1), "%s.%s pk drift" % (t, c['source_name'])
+            # PK membership AND position must agree with source. PRAGMA pk reports
+            # 0 for non-PK columns and 1..N for composite-PK positions, so compare the
+            # INTEGER POSITION, not a booleanised "is it first?". The previous
+            # `bool(s[5]) == (c['source_pk_ordinal'] == 1)` was wrong in BOTH directions:
+            # a composite PK column at position 2 with a correct contract (2) was
+            # rejected, and the same column with a swapped contract (1) was accepted.
+            assert 'source_pk_ordinal' in c, \
+                "%s.%s contract missing source_pk_ordinal" % (t, c['source_name'])
+            src_pk_pos = s[5]
+            map_pk_pos = c['source_pk_ordinal']
+            assert isinstance(src_pk_pos, int) and isinstance(map_pk_pos, int) \
+                and not isinstance(src_pk_pos, bool) and not isinstance(map_pk_pos, bool), \
+                "%s.%s pk position not a plain int src=%r map=%r" % (
+                    t, c['source_name'], src_pk_pos, map_pk_pos)
+            assert src_pk_pos >= 0 and map_pk_pos >= 0, \
+                "%s.%s negative pk position src=%r map=%r" % (
+                    t, c['source_name'], src_pk_pos, map_pk_pos)
+            assert src_pk_pos == map_pk_pos, \
+                "%s.%s pk drift src_pos=%r map_ord=%r" % (
+                    t, c['source_name'], src_pk_pos, map_pk_pos)
             assert s[0] == c['source_ordinal'], "%s.%s ordinal drift" % (t, c['source_name'])
         names = [c['source_name'] for c in cols]
         rows = con.execute('select %s from "%s" order by %s' % (
@@ -102,7 +121,11 @@ def main():
             lines.append("\t".join(cells))
         payload = (("\n".join(lines) + "\n").encode("utf-8") if lines else b"")
         (OUT / ("%s.payload.tsv" % t)).write_bytes(payload)
-        pk = [c['target_name_candidate'] for c in cols if c['source_pk_ordinal'] == 1]
+        # composite PK: order by POSITION, not "is it first?" -- `== 1` silently keeps
+        # only PK column #1 and drops the rest.
+        pk = [c['target_name_candidate']
+              for c in sorted((c for c in cols if c['source_pk_ordinal'] > 0),
+                              key=lambda c: c['source_pk_ordinal'])]
         contract[t] = {
             "source_object_id": e['source_object_id'],
             "target_schema": e['target_schema_candidate'],

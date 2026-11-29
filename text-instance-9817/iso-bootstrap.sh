@@ -18,11 +18,14 @@ up)
     -v "$SECRET":/run/xrg_pw:ro \
     postgres:18-bookworm || exit 1
   sleep 8
-  PW=$(cat "$SECRET")
-  docker exec -i -e "ISO_PW=$PW" "$PGNAME" bash -s <<'INNER'
-set -e
-psql -U postgres -d xiangrugu -v ON_ERROR_STOP=1 <<SQL
-CREATE ROLE xrg_loader LOGIN PASSWORD '${ISO_PW}';
+  # SINGLE-hop delivery: the init SQL goes to `psql -f -` over stdin. No `docker exec -i
+  # ... bash -s` wrapper, so there is no second heredoc layer to eat the body or mangle
+  # quotes. `-e ISO_PW=...` is deliberately NOT used any more: a process environment is
+  # readable via `docker inspect`, so the password reaches SQL as a psql variable bound
+  # INSIDE the container from the read-only mounted secret file instead.
+  docker exec -i "$PGNAME" psql -U postgres -d xiangrugu -v ON_ERROR_STOP=1 -f - <<'SQL'
+\set iso_pw `cat /run/xrg_pw`
+CREATE ROLE xrg_loader LOGIN PASSWORD :'iso_pw';
 CREATE SCHEMA IF NOT EXISTS cbdb AUTHORIZATION xrg_loader;
 GRANT ALL ON SCHEMA cbdb TO xrg_loader;
 CREATE TABLE IF NOT EXISTS public.xrg_instance_marker(instance_id text);
@@ -30,9 +33,8 @@ INSERT INTO public.xrg_instance_marker SELECT 'iso-a02-ti'
   WHERE NOT EXISTS (SELECT 1 FROM public.xrg_instance_marker);
 GRANT ALL ON public.xrg_instance_marker TO xrg_loader;
 SQL
-INNER
   docker exec -i "$PGNAME" psql -U postgres -v ON_ERROR_STOP=1 -d postgres -c \
-    "ALTER DATABASE xiangrugu OWNER TO xrg_loader" >/dev/null
+    "ALTER DATABASE xiangrugu OWNER TO xrg_loader" >/dev/null || exit 1
   docker exec -i "$PGNAME" psql -U postgres -d xiangrugu -tA -c \
     "SELECT rolname FROM pg_roles WHERE rolname='xrg_loader'" -c \
     "SELECT instance_id FROM public.xrg_instance_marker" -c \

@@ -95,6 +95,48 @@ def column_schema(e):
     return UnorderedSchema(source_object_id=e["source_object_id"], columns=cols)
 
 
+def copy_bytes_for_from_blob(t, blob, e):
+    """Convert the ALREADY DIGEST-VERIFIED payload bytes into COPY-ready bytes.
+
+    The archived payload stores the two `double precision` columns as "f:" + float.hex()
+    (exact, but not PostgreSQL float8 input syntax). COPY needs a decimal, so each such
+    cell is replaced by repr(float.fromhex(...)), which is the SHORTEST decimal that parses
+    back to the SAME IEEE-754 bits. Nothing else is touched: NULL markers (\\\\N... i.e. the
+    four bytes backslash-N) and every other field keep their original bytes.
+
+    This takes the in-memory blob on purpose: the bytes whose sha256 was checked against
+    ALLOWED[t][3] must be the very same bytes converted here. Re-reading from disk could
+    in principle pick up a different file. The hash is NOT re-checked after conversion --
+    it belongs to the original payload. The converted sha256 is returned for traceability.
+    """
+    dbl_idx = [i for i, c in enumerate(e["columns"]) if c["pg_type"] == "double precision"]
+    if not dbl_idx:
+        return blob, hashlib.sha256(blob).hexdigest(), 0, 0
+    text = blob.decode("utf-8")
+    ncols = len(e["columns"])
+    out = []
+    converted = 0
+    null_doubles = 0
+    for line in text.split("\n"):
+        if line == "":
+            continue
+        cells = line.split("\t")
+        if len(cells) != ncols:
+            raise Refused(f"payload_field_count:{t}", f"{len(cells)} != {ncols}")
+        for i in dbl_idx:
+            cell = cells[i]
+            if cell == "\\N":
+                null_doubles += 1
+                continue                       # NULL stays the four-byte COPY marker
+            if not cell.startswith("f:"):
+                raise Refused(f"payload_double_tag:{t}", cell[:24])
+            cells[i] = repr(float.fromhex(cell[2:]))
+            converted += 1
+        out.append("\t".join(cells))
+    result = ("\n".join(out) + "\n").encode("utf-8")
+    return result, hashlib.sha256(result).hexdigest(), converted, null_doubles
+
+
 def preflight(session, art):
     """Six checks, executed IN THIS SESSION, before any DDL."""
     obs = {}
@@ -181,6 +223,18 @@ def main():
             return 2
         blobs[t] = b
 
+    # ── COPY-ready bytes ───────────────────────────────────────────────────────
+    # The digest above was checked on the RAW payload bytes (unchanged, still the artifact
+    # of record). The two double precision columns cannot be fed to COPY in f:/float.hex()
+    # form, so they are converted here, from the SAME in-memory blob. The converted hash is
+    # reported for traceability and is deliberately NOT compared to ALLOWED[t][3].
+    copy_info = {}
+    for t in ORDER:
+        cb, csha, nconv, nnull = copy_bytes_for_from_blob(t, blobs[t], art[t])
+        copy_info[t] = {"bytes": cb, "sha256": csha,
+                        "raw_sha256": hashlib.sha256(blobs[t]).hexdigest(),
+                        "doubles_converted": nconv, "doubles_null": nnull}
+
     session = L.PsqlSession(["psql", "-X", "-q", "-tA", "--csv", "-v", "ON_ERROR_STOP=1",
                              "-h", CONNECT_HOST, "-p", str(CONNECT_PORT),
                              "-U", LOAD_ROLE, "-d", DBNAME], env=env)
@@ -211,7 +265,7 @@ def main():
             sent.append(sql)
             session.execute(sql)
             session.copy_from(qrel(art[t]["target_schema"], art[t]["target_table"], "copy"),
-                              blobs[t])
+                              copy_info[t]["bytes"])
         counts = {}
         for t in ORDER:
             n = int(session.query_csv("SELECT count(*) FROM %s" % qrel(
@@ -222,6 +276,11 @@ def main():
         session.commit()
         print(json.dumps({"phase": "load", "outcome": "COMMITTED",
                           "pre_commit_counts": counts, "statements_sent": len(sent),
+                          "copy_bytes": {t: {"raw_sha256": copy_info[t]["raw_sha256"],
+                                             "copy_sha256": copy_info[t]["sha256"],
+                                             "doubles_converted": copy_info[t]["doubles_converted"],
+                                             "doubles_null": copy_info[t]["doubles_null"]}
+                                         for t in ORDER},
                           "create_schema_emitted": any("CREATE SCHEMA" in s.upper() for s in sent)},
                          ensure_ascii=False))
         return 0

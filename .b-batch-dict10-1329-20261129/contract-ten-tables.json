@@ -1,0 +1,582 @@
+{
+  "version": 1,
+  "release_id": "2026-11-29-dict10-1329",
+  "batch_dir": "dict10-1329",
+  "out_dir_on_host": "/mntout",
+  "mapping_contract_sha256": "297b7c766baa40cc660f262e1ac433973d5d8bdde8c28eb2aca90733bfaec7d9",
+  "total_expected_rows": 1329,
+  "tables": {
+    "OFFICE_CATEGORIES": {
+      "source_object_id": "2ee64cd64a319a58bac9ac32d21e411c093ccb4de65c3c9c72992f278d296fc0",
+      "target_schema": "cbdb",
+      "target_table": "cbdb__office_u5f_categories",
+      "expected_rows": 15,
+      "source_canonical_sha256": "736bd6642674c89d664f9935df65aea1bcb4f5ddb7abb6bf3c089b63ffe00c56",
+      "payload_sha256": "d109db86e0c6b32a841f600833f6783ed865386b8b78b9dda3bacfb933930810",
+      "primary_key": {
+        "columns_in_order": [
+          "c_u5f_office_u5f_category_u5f_id"
+        ]
+      },
+      "columns": [
+        {
+          "target_column": "c_u5f_office_u5f_category_u5f_id",
+          "source_name": "c_office_category_id",
+          "column_identity": "c39f7814075e7edafb6042d97a394d9ed3840cb983bb57c0efdc807a5f9825c2",
+          "pg_type": "bigint",
+          "nullable": false,
+          "source_notnull": true
+        },
+        {
+          "target_column": "c_u5f_category_u5f_desc",
+          "source_name": "c_category_desc",
+          "column_identity": "6d3b560871db0b0a8916c0368860471e7844f1b6abf86974430f26e255f7b9f3",
+          "pg_type": "text",
+          "nullable": true,
+          "source_notnull": false
+        },
+        {
+          "target_column": "c_u5f_category_u5f_desc_u5f_chn",
+          "source_name": "c_category_desc_chn",
+          "column_identity": "82bba6d5293cc7e351a6d7eeca308ecd5c017e5a6cf15ca12aee5231ba88e3ab",
+          "pg_type": "text",
+          "nullable": true,
+          "source_notnull": false
+        },
+        {
+          "target_column": "c_u5f_notes",
+          "source_name": "c_notes",
+          "column_identity": "d8185ec21580136b61832eed39de833653392d3611bd2c6458263078e5841670",
+          "pg_type": "text",
+          "nullable": true,
+          "source_notnull": false
+        }
+      ]
+    },
+    "POSSESSION_DATA": {
+      "source_object_id": "b22b6881828d34c8b2bee96bf57b58b9aefa474221780c4d0bd357ae9fe77f6d",
+      "target_schema": "cbdb",
+      "target_table": "cbdb__possession_u5f_data",
+      "expected_rows": 60,
+      "source_canonical_sha256": "88d57e94cb429eaaffb5b3e8c522453fe52dcfd5d560ad9b6ecc9754b353516e",
+      "payload_sha256": "740d4066612e099f5335e820a3d1c0df404d6c6cf68c58ae6e27265181e15566",
+      "primary_key": {
+        "columns_in_order": [
+          "c_u5f_possession_u5f_record_u5f_id"
+        ]
+      },
+      "columns": [
+        {
+          "target_column": "c_u5f_personid",
+          "source_name": "c_personid",
+          "column_identity": "700aedef3fb11254c6915823cfb831f27628ec083725e4d20979bc27ce4d1024",
+          "pg_type": "bigint",
+          "nullable": true,
+          "source_notnull": false
+        },
+        {
+          "target_column": "c_u5f_possession_u5f_record_u5f_id",
+          "source_name": "c_possession_record_id",
+          "column_identity": "8f83c6754342f6ed26133a05aba9ba68dab98348d821a7af64a366032c93ee2d",
+          "pg_type": "bigint",
+          "nullable": false,
+          "source_notnull": true
+        },
+        {
+          "target_column": "c_u5f_sequence",
+          "source_name": "c_sequence",
+          "column_identity": "ea343caaaea3ca014de81309b68e0d27b2c4c1178dc5530e0a56c0ea7c48eb05",
+          "pg_type": "bigint",
+          "nullable": true,
+          "source_notnull": false
+        },
+        {
+          "target_column": "c_u5f_possession_u5f_act_u5f_code",
+          "source_name": "c_possession_act_code",
+          "column_identity": "c378c3578000a045f01c04be892617ddf24cc019c5bdaa3a1ca28b2505df56b6",
+          "pg_type": "bigint",
+          "nullable": true,
+          "source_notnull": false
+        },
+        {
+          "target_column": "c_u5f_possession_u5f_desc",
+          "source_name": "c_possession_desc",
+          "column_identity": "3d15141ff840ccb940fcc767de82d35ef6d7b0d3c367864fcb9790b7b7be6705",
+          "pg_type": "text",
+          "nullable": true,
+          "source_notnull": false
+        },
+        {
+          "target_column": "c_u5f_possession_u5f_desc_u5f_chn",
+          "source_name": "c_possession_desc_chn",
+          "column_identity": "6c2aa9c3a0858446c43b9b4197f7947a2cec16ca2abde9af9fb229fb5446d126",
+          "pg_type": "text",
+          "nullable": true,
+          "source_notnull": false
+        },
+        {
+          "target_column": "c_u5f_quantity",
+          "source_name": "c_quantity",
+          "column_identity": "68e6f7abc8961ab4218388bf59976e96a8ca7e8dae3981b98ffdfcc7e50a64e3",
+          "pg_type": "text",
+          "nullable": true,
+          "source_notnull": false
+        },
+        {
+          "target_column": "c_u5f_measure_u5f_code",
+          "source_name": "c_measure_code",
+          "column_identity": "539a959f42e9beee98f74764dc3af3c375f14fa933e6fe17cf38d1f17f7d4cc2",
+          "pg_type": "bigint",
+          "nullable": true,
+          "source_notnull": false
+        },
+        {
+          "target_column": "c_u5f_possession_u5f_yr",
+          "source_name": "c_possession_yr",
+          "column_identity": "08c56ddba5ca18e3743273916dea7ab88936e60b0965a7fde21d231c5a469532",
+          "pg_type": "bigint",
+          "nullable": true,
+          "source_notnull": false
+        },
+        {
+          "target_column": "c_u5f_possession_u5f_nh_u5f_code",
+          "source_name": "c_possession_nh_code",
+          "column_identity": "8d6dd97789ad403c64878461f6af9ad45dbc6d5a4c6b3eb0253311d34c3abde7",
+          "pg_type": "bigint",
+          "nullable": true,
+          "source_notnull": false
+        },
+        {
+          "target_column": "c_u5f_possession_u5f_nh_u5f_yr",
+          "source_name": "c_possession_nh_yr",
+          "column_identity": "6ccdd3c7dacb84042e3dbf4e6ca95907eea2e0d70144d0ba1e2b6df3014788b1",
+          "pg_type": "bigint",
+          "nullable": true,
+          "source_notnull": false
+        },
+        {
+          "target_column": "c_u5f_possession_u5f_yr_u5f_range",
+          "source_name": "c_possession_yr_range",
+          "column_identity": "cfbad3b7c5862c58dc3e9618780cb92b5650312acea0a7aa0a059eaedd113f85",
+          "pg_type": "bigint",
+          "nullable": true,
+          "source_notnull": false
+        },
+        {
+          "target_column": "c_u5f_addr_u5f_id",
+          "source_name": "c_addr_id",
+          "column_identity": "cf55966e0f200a113e621a4c470e7aa8059c835c701d25bf4b4cbf0eb9ecb4ea",
+          "pg_type": "bigint",
+          "nullable": true,
+          "source_notnull": false
+        },
+        {
+          "target_column": "c_u5f_source",
+          "source_name": "c_source",
+          "column_identity": "dc578606e4e6aece8a1328351fee598296e90a705fc62d94e7b96bffa4555f8f",
+          "pg_type": "bigint",
+          "nullable": true,
+          "source_notnull": false
+        },
+        {
+          "target_column": "c_u5f_pages",
+          "source_name": "c_pages",
+          "column_identity": "432ca07cd3bb133d9fa7a0e9fbbaec6f4019506d4e79f4e430031777cfb56f38",
+          "pg_type": "text",
+          "nullable": true,
+          "source_notnull": false
+        },
+        {
+          "target_column": "c_u5f_notes",
+          "source_name": "c_notes",
+          "column_identity": "ede15ae05953da56afe6805582d80b152121287fc8cae4e840fa29e33b2290c5",
+          "pg_type": "text",
+          "nullable": true,
+          "source_notnull": false
+        },
+        {
+          "target_column": "c_u5f_created_u5f_by",
+          "source_name": "c_created_by",
+          "column_identity": "6ab5740393ab8c69cf8853859d131e693e4552133eab8f7497229c14ec74d0f7",
+          "pg_type": "text",
+          "nullable": true,
+          "source_notnull": false
+        },
+        {
+          "target_column": "c_u5f_modified_u5f_by",
+          "source_name": "c_modified_by",
+          "column_identity": "79c4f43970afefcb7f9104134a046504688ec07ec86d66099b5da2f5c1cd5acd",
+          "pg_type": "text",
+          "nullable": true,
+          "source_notnull": false
+        },
+        {
+          "target_column": "c_u5f_created_u5f_date",
+          "source_name": "c_created_date",
+          "column_identity": "93217564de5efa9106c9f182f604c2ba0bb0960cb769c2424fc051062f7ec358",
+          "pg_type": "text",
+          "nullable": true,
+          "source_notnull": false
+        },
+        {
+          "target_column": "c_u5f_modified_u5f_date",
+          "source_name": "c_modified_date",
+          "column_identity": "35afa84a82691b6c15160e105dfcd4103d66430a7b1864d0280368574fff73f1",
+          "pg_type": "text",
+          "nullable": true,
+          "source_notnull": false
+        }
+      ]
+    },
+    "POSSESSION_ADDR": {
+      "source_object_id": "86b87e42c731fc41f46c759bc17caa358cd9c4abff3c8c6f1d6b2a17611bba0c",
+      "target_schema": "cbdb",
+      "target_table": "cbdb__possession_u5f_addr",
+      "expected_rows": 62,
+      "source_canonical_sha256": "1d5a5b33a9b34e09b3e901c5be0f1f4d5f6310ecb5a5e2d02b9abbc2b1ad30eb",
+      "payload_sha256": "92cb215a6a0c93960f0f1b3194dc658c18351bd9b9e9e4542c69fe83ad0f32e7",
+      "primary_key": {
+        "columns_in_order": [
+          "c_u5f_addr_u5f_id",
+          "c_u5f_personid",
+          "c_u5f_possession_u5f_record_u5f_id"
+        ]
+      },
+      "columns": [
+        {
+          "target_column": "c_u5f_possession_u5f_record_u5f_id",
+          "source_name": "c_possession_record_id",
+          "column_identity": "5f5bc89ce9af03fbaf1f01c279f5555ecec34ae8b94a7158aed000854c33e3be",
+          "pg_type": "bigint",
+          "nullable": false,
+          "source_notnull": true
+        },
+        {
+          "target_column": "c_u5f_personid",
+          "source_name": "c_personid",
+          "column_identity": "3f196ed4383aedc3e37ae0b9948e53c1cccb7d8581ae15a4adee1258b6e2b389",
+          "pg_type": "bigint",
+          "nullable": false,
+          "source_notnull": true
+        },
+        {
+          "target_column": "c_u5f_addr_u5f_id",
+          "source_name": "c_addr_id",
+          "column_identity": "6a9b4a1fe3506c14ce70ef6dafba220592265c483e9abf2429f7c9b110df7d6f",
+          "pg_type": "bigint",
+          "nullable": false,
+          "source_notnull": true
+        }
+      ]
+    },
+    "DYNASTIES": {
+      "source_object_id": "8495d5637f698983373a081730cb241e4138193c3b136aaf99ec1029bc4f8159",
+      "target_schema": "cbdb",
+      "target_table": "cbdb__dynasties",
+      "expected_rows": 85,
+      "source_canonical_sha256": "3e86b919edc9461e893cce8c1382145a33f2640fd428687fb1e541279059d3b1",
+      "payload_sha256": "dacf57f54f63bfda65dd0778b54a7b7282bb8017abefaa72fe299156529a216d",
+      "primary_key": {
+        "columns_in_order": [
+          "c_u5f_dy"
+        ]
+      },
+      "columns": [
+        {
+          "target_column": "c_u5f_dy",
+          "source_name": "c_dy",
+          "column_identity": "4e375c09c148791a95f170d7c1e0526a8ccd5db9891829e686c8b5a3f2b83a2b",
+          "pg_type": "bigint",
+          "nullable": false,
+          "source_notnull": true
+        },
+        {
+          "target_column": "c_u5f_dynasty",
+          "source_name": "c_dynasty",
+          "column_identity": "88e3305570888e8fc0842d4a3b67db659cb5cbfe5befcd483221240c0bb81a2c",
+          "pg_type": "text",
+          "nullable": true,
+          "source_notnull": false
+        },
+        {
+          "target_column": "c_u5f_dynasty_u5f_chn",
+          "source_name": "c_dynasty_chn",
+          "column_identity": "52653259f479e30a450bd5646355df2adc30de5f62259c90f5e759c46f2ff907",
+          "pg_type": "text",
+          "nullable": true,
+          "source_notnull": false
+        },
+        {
+          "target_column": "c_u5f_start",
+          "source_name": "c_start",
+          "column_identity": "49d80beacb13276bb678dd42d0e20ee0708a377fa27bba886311134dc6f96ee0",
+          "pg_type": "bigint",
+          "nullable": false,
+          "source_notnull": true
+        },
+        {
+          "target_column": "c_u5f_end",
+          "source_name": "c_end",
+          "column_identity": "a18d4063928be64639806f0f79936fb208b6aa22bfccfb0108bba09e77cdcebc",
+          "pg_type": "bigint",
+          "nullable": false,
+          "source_notnull": true
+        },
+        {
+          "target_column": "c_u5f_sort",
+          "source_name": "c_sort",
+          "column_identity": "8adcb499f2972ed31fa878fd90e0385532b87065b4d97a5885f9c79bf71bc2e9",
+          "pg_type": "bigint",
+          "nullable": true,
+          "source_notnull": false
+        }
+      ]
+    },
+    "APPOINTMENT_CODE_TYPE_REL": {
+      "source_object_id": "a0d7c6fe5024584ece5f93271cc6e125c92ec4872a4e344bc73b37eb02f025d7",
+      "target_schema": "cbdb",
+      "target_table": "cbdb__appointment_u5f_code_u5f_type_u5f_rel",
+      "expected_rows": 109,
+      "source_canonical_sha256": "f93099bd7e7e19a139f362727d0cf8a42f35acc17e88f4bbae49cba7fcf6a29a",
+      "payload_sha256": "4f5a33f5792fe129de4426441fbccab1497016eb40a268c0d6d0ae6b960e2887",
+      "primary_key": {
+        "columns_in_order": [
+          "c_u5f_appt_u5f_code",
+          "c_u5f_appt_u5f_type_u5f_code"
+        ]
+      },
+      "columns": [
+        {
+          "target_column": "c_u5f_appt_u5f_type_u5f_code",
+          "source_name": "c_appt_type_code",
+          "column_identity": "88d7d131610234dec6ca85e7a01ebbf4e89a5dddefab231bbaefdc104747cea3",
+          "pg_type": "text",
+          "nullable": false,
+          "source_notnull": true
+        },
+        {
+          "target_column": "c_u5f_appt_u5f_code",
+          "source_name": "c_appt_code",
+          "column_identity": "88273fb8f41b36d547453cd19c15e423ffa52df23f6faa4085b480068bb95a53",
+          "pg_type": "bigint",
+          "nullable": false,
+          "source_notnull": true
+        }
+      ]
+    },
+    "TEXT_TYPE": {
+      "source_object_id": "fb859307d791b069cd252a27cf821f0a03d2f46e557690c91e25d0ede86eeaf6",
+      "target_schema": "cbdb",
+      "target_table": "cbdb__text_u5f_type",
+      "expected_rows": 126,
+      "source_canonical_sha256": "db4e29cd9a3f096f6720c183480102e7d3ffe300d0fcf02d52fdb615274cead3",
+      "payload_sha256": "42624d160418035789b9a82c6d4edee73472fa33de70358ff04504d0838caa53",
+      "primary_key": {
+        "columns_in_order": [
+          "c_u5f_text_u5f_type_u5f_code"
+        ]
+      },
+      "columns": [
+        {
+          "target_column": "c_u5f_text_u5f_type_u5f_code",
+          "source_name": "c_text_type_code",
+          "column_identity": "d83e8ce071e4ecbaf7b26fa956d4634da6f30e6297a0bf2bd247898f7cd8de01",
+          "pg_type": "text",
+          "nullable": false,
+          "source_notnull": true
+        },
+        {
+          "target_column": "c_u5f_text_u5f_type_u5f_desc",
+          "source_name": "c_text_type_desc",
+          "column_identity": "7603cf613f5c0160b4e54af5ae4ebfb0a296734cbfdd30367059eadcc5e3fcdd",
+          "pg_type": "text",
+          "nullable": true,
+          "source_notnull": false
+        },
+        {
+          "target_column": "c_u5f_text_u5f_type_u5f_desc_u5f_chn",
+          "source_name": "c_text_type_desc_chn",
+          "column_identity": "69a34de117d8c4275595bf6dc79ae7b7ee24b2aef0a55ca7887f9c9a2c9b0606",
+          "pg_type": "text",
+          "nullable": true,
+          "source_notnull": false
+        },
+        {
+          "target_column": "c_u5f_text_u5f_type_u5f_parent_u5f_id",
+          "source_name": "c_text_type_parent_id",
+          "column_identity": "385ac457e409ae27d928175121434bb33f6390dba61d48d43f2c82b4045d7f38",
+          "pg_type": "text",
+          "nullable": true,
+          "source_notnull": false
+        },
+        {
+          "target_column": "c_u5f_text_u5f_type_u5f_level",
+          "source_name": "c_text_type_level",
+          "column_identity": "3e3cb9e2a84e377422f628e1889e3957bdb35c1c6f418d137867cef508906382",
+          "pg_type": "bigint",
+          "nullable": true,
+          "source_notnull": false
+        },
+        {
+          "target_column": "c_u5f_text_u5f_type_u5f_sortorder",
+          "source_name": "c_text_type_sortorder",
+          "column_identity": "4b34b762bde35608c71501d04f9d739720b21b756230a2d612ba3ca0ddd75771",
+          "pg_type": "bigint",
+          "nullable": true,
+          "source_notnull": false
+        }
+      ]
+    },
+    "TEXT_BIBLCAT_CODE_TYPE_REL": {
+      "source_object_id": "c1f569a9fa677ac5755c89cb1d80221d49ad6a5440c6256935666cd0caee4ebd",
+      "target_schema": "cbdb",
+      "target_table": "cbdb__text_u5f_biblcat_u5f_code_u5f_type_u5f_rel",
+      "expected_rows": 144,
+      "source_canonical_sha256": "d3cd244505d287fd9a263a2afaf6f3238625fcbe84260b658c9302b70adfa24b",
+      "payload_sha256": "af936164544a0b316f2736c5443e9a7867d5e84037c8f9492fb75c7d8427f9ce",
+      "primary_key": {
+        "columns_in_order": [
+          "c_u5f_text_u5f_cat_u5f_code",
+          "c_u5f_text_u5f_cat_u5f_type_u5f_id"
+        ]
+      },
+      "columns": [
+        {
+          "target_column": "c_u5f_text_u5f_cat_u5f_code",
+          "source_name": "c_text_cat_code",
+          "column_identity": "dde1c5ae9a2433ea4106c43924762bba5e765a2b5420489049f1ad207789e10e",
+          "pg_type": "bigint",
+          "nullable": false,
+          "source_notnull": true
+        },
+        {
+          "target_column": "c_u5f_text_u5f_cat_u5f_type_u5f_id",
+          "source_name": "c_text_cat_type_id",
+          "column_identity": "d9d4b03edb15cb3314763531460d2c07575c6c21e6c84b6a32d3d6a9e73ec37d",
+          "pg_type": "text",
+          "nullable": false,
+          "source_notnull": true
+        }
+      ]
+    },
+    "KIN_MOURNING_STEPS": {
+      "source_object_id": "165d50c9190d1961aacb099d2fd14aaec27d756db11383f26138939106778656",
+      "target_schema": "cbdb",
+      "target_table": "cbdb__kin_u5f_mourning_u5f_steps",
+      "expected_rows": 159,
+      "source_canonical_sha256": "58b9b54cd0064f2b5f14cb0ef619e85b976199b9aa6020c976eca63372976734",
+      "payload_sha256": "80af6946f49a9db23f33ad0320d05e16d87064dc0ac2e530ab12a49e861ed9e7",
+      "primary_key": {
+        "columns_in_order": [
+          "c_u5f_kinrel"
+        ]
+      },
+      "columns": [
+        {
+          "target_column": "c_u5f_kinrel",
+          "source_name": "c_kinrel",
+          "column_identity": "c353adda46aac49d0e678112c55778f779a4c14a21734a265646a0dc7b8df1cc",
+          "pg_type": "text",
+          "nullable": false,
+          "source_notnull": true
+        },
+        {
+          "target_column": "c_u5f_upstep",
+          "source_name": "c_upstep",
+          "column_identity": "7124080ea49eeb05c005f73280f9c7631098a5f3bd7a26c1f4e52816af6aa3e7",
+          "pg_type": "bigint",
+          "nullable": false,
+          "source_notnull": true
+        },
+        {
+          "target_column": "c_u5f_dwnstep",
+          "source_name": "c_dwnstep",
+          "column_identity": "74d8ac311aa426baf23381747b25e82a1b97a727497ebb56fbe3a748ea27eed1",
+          "pg_type": "bigint",
+          "nullable": false,
+          "source_notnull": true
+        },
+        {
+          "target_column": "c_u5f_marstep",
+          "source_name": "c_marstep",
+          "column_identity": "40be49e3f91c15b6562d28d64a15078e2c41f542c0f4a8a4abf6f4a8ed0eb9c4",
+          "pg_type": "bigint",
+          "nullable": false,
+          "source_notnull": true
+        },
+        {
+          "target_column": "c_u5f_colstep",
+          "source_name": "c_colstep",
+          "column_identity": "d71b3fcd0fb7b318a0c18f25853ea85af4f909632ab323052e3837e904f38933",
+          "pg_type": "bigint",
+          "nullable": false,
+          "source_notnull": true
+        }
+      ]
+    },
+    "ENTRY_CODE_TYPE_REL": {
+      "source_object_id": "e8cb47acbd26088cf410e6323991980e62a18821edcd2b2544193c792692c8a7",
+      "target_schema": "cbdb",
+      "target_table": "cbdb__entry_u5f_code_u5f_type_u5f_rel",
+      "expected_rows": 284,
+      "source_canonical_sha256": "89770e2e4a837509559f71b5ba6514ff3e2154c080ca9152c34eb92b660bec99",
+      "payload_sha256": "2944e1e00d9bf6a8fa6ae966988bd4ed0ec0a1349f616cdc92b7a386bc2b4992",
+      "primary_key": {
+        "columns_in_order": [
+          "c_u5f_entry_u5f_code",
+          "c_u5f_entry_u5f_type"
+        ]
+      },
+      "columns": [
+        {
+          "target_column": "c_u5f_entry_u5f_code",
+          "source_name": "c_entry_code",
+          "column_identity": "b01454ba08ef67451622f33040b4515cd9f6596bd700b3da614b99a4d7460f4d",
+          "pg_type": "bigint",
+          "nullable": false,
+          "source_notnull": true
+        },
+        {
+          "target_column": "c_u5f_entry_u5f_type",
+          "source_name": "c_entry_type",
+          "column_identity": "92088afa2730825c55a47abba3f6a68d820c9b55e210c5ad0d3157df888363d7",
+          "pg_type": "text",
+          "nullable": false,
+          "source_notnull": true
+        }
+      ]
+    },
+    "STATUS_CODE_TYPE_REL": {
+      "source_object_id": "59be367ff156869f66c1dabfd8f28da344e80ffd94cd826851a734020ec04180",
+      "target_schema": "cbdb",
+      "target_table": "cbdb__status_u5f_code_u5f_type_u5f_rel",
+      "expected_rows": 285,
+      "source_canonical_sha256": "86aea2e03e4766399097f2e1d76cd693b4a19291c4246fd802bbce8d8ffd6090",
+      "payload_sha256": "52189ed1bd45bf6a9c837e3c07376db0d385a712d78e630714f8c04c84590ac8",
+      "primary_key": {
+        "columns_in_order": [
+          "c_u5f_status_u5f_code",
+          "c_u5f_status_u5f_type_u5f_code"
+        ]
+      },
+      "columns": [
+        {
+          "target_column": "c_u5f_status_u5f_code",
+          "source_name": "c_status_code",
+          "column_identity": "f3d251499dc33c1b0b29fc44955cd7aef0874f697de9576f22fc13323c645d57",
+          "pg_type": "bigint",
+          "nullable": false,
+          "source_notnull": true
+        },
+        {
+          "target_column": "c_u5f_status_u5f_type_u5f_code",
+          "source_name": "c_status_type_code",
+          "column_identity": "3b46986354690a78b275de5cda617117ff2f996e4e0829fe68401552c0a9dc99",
+          "pg_type": "text",
+          "nullable": false,
+          "source_notnull": true
+        }
+      ]
+    }
+  }
+}

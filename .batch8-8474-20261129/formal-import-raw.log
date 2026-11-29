@@ -1,0 +1,44 @@
+# formal-import-raw.log —— 八表正式导入原始输出
+
+来源：a02 执行会话回报，经 lead 收盒核对；命令在 32 主机 Linux shell 经 docker run 执行
+
+固定提交：f1e93749d4953568625cbad916441a120b274b50
+目标：pg32b:5433/xiangrugu，仅本批八表，同一事务，共 8474 行
+镜像：xiangrugu@sha256:2ba6c23602bc1e176607ab8d56fa53f0110b6a33ac2fff25f205837626350d03
+正式入口摘要硬校验：2395d8519283de83f0f1ea4d30bc853d27c54ef429669fcae9d03ecb563f1b18
+
+以下正文为原始输出，未改写、未美化、未补全。
+
+--- STEP2: entry digest check ---
+/opt/mydocker/xiangrugu/data/var/b-batch/batch8-8474/load-batch8-8474-formal.py: 成功
+DIGEST_CHECK_RC=0
+--- mount path visibility check (container view == host view) ---
+-rw-r--r-- 1 root root 12129 Nov 29 14:56 /data/var/b-batch/batch8-8474/load-batch8-8474-formal.py
+MOUNT_LS_RC=0
+--- STEP3: preflight-only (no writes) ---
+{"phase": "preflight", "outcome": "PASSED", "observed": {"current_database": "xiangrugu", "in_session_port": "5432", "session_user": "xrg_loader", "current_user": "xrg_loader", "superuser_flag": "0", "marker_rows": 1, "instance_marker": "3d93fc7741f66f1f01aa250b25c4959addfe4c84df22ecbd0d0f82c13920c1fc", "absent:cbdb__events_u5f_data": "ABSENT", "absent:cbdb__assoc_u5f_code_u5f_type_u5f_rel": "ABSENT", "absent:cbdb__kinship_u5f_codes": "ABSENT", "absent:cbdb__ethnicity_u5f_tribe_u5f_codes": "ABSENT", "absent:cbdb__biog_u5f_inst_u5f_data": "ABSENT", "absent:cbdb__nian_u5f_hao": "ABSENT", "absent:cbdb__social_u5f_institution_u5f_name_u5f_codes": "ABSENT", "absent:cbdb__office_u5f_type_u5f_tree": "ABSENT"}, "endpoint": {"connect_host": "pg32b", "connect_port": 5433, "dbname": "xiangrugu", "role": "xrg_loader"}}
+{"phase": "stop", "mode": "preflight_only", "writes_performed": false, "outcome": "NO_WRITE_PREFLIGHT_OK"}
+PREFLIGHT_EXIT=0
+
+--- 正式导入（第 4 步，唯一一次）---
+/opt/mydocker/xiangrugu/data/var/b-batch/batch8-8474/load-batch8-8474-formal.py: 成功
+===== FORMAL IMPORT START =====
+{"phase": "preflight", "outcome": "PASSED", "observed": {"current_database": "xiangrugu", "in_session_port": "5432", "session_user": "xrg_loader", "current_user": "xrg_loader", "superuser_flag": "0", "marker_rows": 1, "instance_marker": "3d93fc7741f66f1f01aa250b25c4959addfe4c84df22ecbd0d0f82c13920c1fc", "absent:cbdb__events_u5f_data": "ABSENT", "absent:cbdb__assoc_u5f_code_u5f_type_u5f_rel": "ABSENT", "absent:cbdb__kinship_u5f_codes": "ABSENT", "absent:cbdb__ethnicity_u5f_tribe_u5f_codes": "ABSENT", "absent:cbdb__biog_u5f_inst_u5f_data": "ABSENT", "absent:cbdb__nian_u5f_hao": "ABSENT", "absent:cbdb__social_u5f_institution_u5f_name_u5f_codes": "ABSENT", "absent:cbdb__office_u5f_type_u5f_tree": "ABSENT"}, "endpoint": {"connect_host": "pg32b", "connect_port": 5433, "dbname": "xiangrugu", "role": "xrg_loader"}}
+{"phase": "load", "outcome": "COMMITTED", "pre_commit_counts": {"EVENTS_DATA": 427, "ASSOC_CODE_TYPE_REL": 463, "KINSHIP_CODES": 488, "ETHNICITY_TRIBE_CODES": 498, "BIOG_INST_DATA": 571, "NIAN_HAO": 682, "SOCIAL_INSTITUTION_NAME_CODES": 2603, "OFFICE_TYPE_TREE": 2742}, "statements_sent": 8, "create_schema_emitted": false}
+===== FORMAL IMPORT END =====
+FORMAL_IMPORT_EXIT=0
+stderr：（无输出）
+
+--- 事后独立只读核对（仅 SELECT，不重跑导入）---
+DB=xiangrugu
+MARKER=3d93fc7741f66f1f01aa250b25c4959addfe4c84df22ecbd0d0f82c13920c1fc
+cbdb__events_u5f_data                          rows=427   expect=427   OK pk=['c_u5f_personid', 'c_u5f_sequence', 'c_u5f_event_u5f_code']
+cbdb__assoc_u5f_code_u5f_type_u5f_rel          rows=463   expect=463   OK pk=['c_u5f_assoc_u5f_code', 'c_u5f_assoc_u5f_type_u5f_code']
+cbdb__kinship_u5f_codes                        rows=488   expect=488   OK pk=['c_u5f_kincode']
+cbdb__ethnicity_u5f_tribe_u5f_codes            rows=498   expect=498   OK pk=['c_u5f_ethnicity_u5f_code']
+cbdb__biog_u5f_inst_u5f_data                   rows=571   expect=571   OK pk=['c_u5f_bi_u5f_role_u5f_code', 'c_u5f_inst_u5f_code', 'c_u5f_inst_u5f_name_u5f_code', 'c_u5f_personid']
+cbdb__nian_u5f_hao                             rows=682   expect=682   OK pk=['c_u5f_nianhao_u5f_id']
+cbdb__social_u5f_institution_u5f_name_u5f_codes rows=2603  expect=2603  OK pk=['c_u5f_inst_u5f_name_u5f_code']
+cbdb__office_u5f_type_u5f_tree                 rows=2742  expect=2742  OK pk=['c_u5f_office_u5f_type_u5f_node_u5f_id']
+TOTAL_ROWS=8474 EXPECT=8474 OK
+POSTVERIFY_EXIT=0

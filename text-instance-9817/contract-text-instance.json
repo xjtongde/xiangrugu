@@ -1,0 +1,340 @@
+{
+  "version": 1,
+  "release_id": "2026-11-29-text-instance-9817",
+  "batch_dir": "text-instance-9817",
+  "out_dir_on_container": "/data/var-b-ti",
+  "source_member_rule_id": "m007906",
+  "source_member_rel_path": "harvard/cbdb/cbdb_20260919.sqlite3",
+  "source_file_sha256": "bde1bb8eece3820d9e236c1d6b0f07d847d339669d4a85d79cd7252d58d83400",
+  "source_file_size": 586485760,
+  "total_expected_rows": 9817,
+  "tables": {
+    "TEXT_INSTANCE_DATA": {
+      "source_object_id": "2397e261469baf0ec4ad0d8c66a115db836b5ac87237f1d318ad84da3f4d508d",
+      "target_schema": "cbdb",
+      "target_table": "cbdb__text_u5f_instance_u5f_data",
+      "expected_rows": 9817,
+      "source_canonical_sha256": "8d0d31e5c3a228bdf01d39a4366154060f30dae79e672ca494278d4339dbc79e",
+      "payload_sha256": "0be73b0122a52e34206f61ec2a2feb6c1651ea262b7e3d557cb691eed8f19f2b",
+      "primary_key": {
+        "columns_in_order": [
+          "c_u5f_textid",
+          "c_u5f_text_u5f_edition_u5f_id",
+          "c_u5f_text_u5f_instance_u5f_id"
+        ]
+      },
+      "columns": [
+        {
+          "target_column": "c_u5f_textid",
+          "source_name": "c_textid",
+          "column_identity": "685b61c278f8b716bef4116ef2b581aa281accc718f69b7ca3adada191447cd6",
+          "pg_type": "bigint",
+          "nullable": false,
+          "source_notnull": true,
+          "source_ordinal": 0,
+          "source_pk_ordinal": 1
+        },
+        {
+          "target_column": "c_u5f_text_u5f_edition_u5f_id",
+          "source_name": "c_text_edition_id",
+          "column_identity": "2d0f1a42b1fb04dd8f6489f9ebc4e7c8c2a697b76fb78884ff2e2c58f6f21c00",
+          "pg_type": "bigint",
+          "nullable": false,
+          "source_notnull": true,
+          "source_ordinal": 1,
+          "source_pk_ordinal": 2
+        },
+        {
+          "target_column": "c_u5f_text_u5f_instance_u5f_id",
+          "source_name": "c_text_instance_id",
+          "column_identity": "7c5d230fad9ba1e6bfb248bfd8c96e333377e37e6055c045164888a0f44494ed",
+          "pg_type": "bigint",
+          "nullable": false,
+          "source_notnull": true,
+          "source_ordinal": 2,
+          "source_pk_ordinal": 3
+        },
+        {
+          "target_column": "c_u5f_instance_u5f_title_u5f_chn",
+          "source_name": "c_instance_title_chn",
+          "column_identity": "5d7d2cc1074dd22ed7c7ce229dfdf039622f501b78225ff1e73ebd3e97e63691",
+          "pg_type": "text",
+          "nullable": true,
+          "source_notnull": false,
+          "source_ordinal": 3,
+          "source_pk_ordinal": 0
+        },
+        {
+          "target_column": "c_u5f_instance_u5f_title",
+          "source_name": "c_instance_title",
+          "column_identity": "8e88bf7950b964b79358f8f8c02ebb04310603a42bc1acbe9ffc65f8166b3de7",
+          "pg_type": "text",
+          "nullable": true,
+          "source_notnull": false,
+          "source_ordinal": 4,
+          "source_pk_ordinal": 0
+        },
+        {
+          "target_column": "c_u5f_instance_u5f_title_u5f_trans",
+          "source_name": "c_instance_title_trans",
+          "column_identity": "c2f2e066a813f42bad8e9ace861a60eee613803d82f19bb508ca8ba887b0b474",
+          "pg_type": "text",
+          "nullable": true,
+          "source_notnull": false,
+          "source_ordinal": 5,
+          "source_pk_ordinal": 0
+        },
+        {
+          "target_column": "c_u5f_part_u5f_of_u5f_instance",
+          "source_name": "c_part_of_instance",
+          "column_identity": "f967a518cb89b220c3a26aa80910135025e3078ef76cdc0104a1763a51622465",
+          "pg_type": "bigint",
+          "nullable": true,
+          "source_notnull": false,
+          "source_ordinal": 6,
+          "source_pk_ordinal": 0
+        },
+        {
+          "target_column": "c_u5f_part_u5f_of_u5f_instance_u5f_notes",
+          "source_name": "c_part_of_instance_notes",
+          "column_identity": "942e648d91a6c44e40d41ee85fe21605fab6202ee45efd00f44e1e6340feccd0",
+          "pg_type": "text",
+          "nullable": true,
+          "source_notnull": false,
+          "source_ordinal": 7,
+          "source_pk_ordinal": 0
+        },
+        {
+          "target_column": "c_u5f_pub_u5f_country",
+          "source_name": "c_pub_country",
+          "column_identity": "90fadba197f3f3c0e97a83f7ea90e661a9a17cd54e92a7dad4b8159624988bba",
+          "pg_type": "bigint",
+          "nullable": true,
+          "source_notnull": false,
+          "source_ordinal": 8,
+          "source_pk_ordinal": 0
+        },
+        {
+          "target_column": "c_u5f_pub_u5f_dy",
+          "source_name": "c_pub_dy",
+          "column_identity": "69b159d5b6a0f6ba7158019b305d0a7c44fb447529da7dd65bc99d4826025536",
+          "pg_type": "bigint",
+          "nullable": true,
+          "source_notnull": false,
+          "source_ordinal": 9,
+          "source_pk_ordinal": 0
+        },
+        {
+          "target_column": "c_u5f_pub_u5f_year",
+          "source_name": "c_pub_year",
+          "column_identity": "c020c3d29cc32cc703f2c8dbb9b30b579e2f1fa98e0faea4db9cb5e6f07dfc6f",
+          "pg_type": "bigint",
+          "nullable": true,
+          "source_notnull": false,
+          "source_ordinal": 10,
+          "source_pk_ordinal": 0
+        },
+        {
+          "target_column": "c_u5f_pub_u5f_nh_u5f_code",
+          "source_name": "c_pub_nh_code",
+          "column_identity": "ecfe75f239d3d2fbc1bc836ca4c7302eb7b35ccbca2a949f49e3f5829d27d94f",
+          "pg_type": "bigint",
+          "nullable": true,
+          "source_notnull": false,
+          "source_ordinal": 11,
+          "source_pk_ordinal": 0
+        },
+        {
+          "target_column": "c_u5f_pub_u5f_nh_u5f_year",
+          "source_name": "c_pub_nh_year",
+          "column_identity": "ef9a6e30ed99fa2dc458bd6fcc1793c8c7468c76ff984a5ed53fd4817656f267",
+          "pg_type": "bigint",
+          "nullable": true,
+          "source_notnull": false,
+          "source_ordinal": 12,
+          "source_pk_ordinal": 0
+        },
+        {
+          "target_column": "c_u5f_pub_u5f_range_u5f_code",
+          "source_name": "c_pub_range_code",
+          "column_identity": "4ebb92dc6abe4d7d1c3d36b783cefc9c326de235ca7c5156dc473bd2b83e8000",
+          "pg_type": "bigint",
+          "nullable": true,
+          "source_notnull": false,
+          "source_ordinal": 13,
+          "source_pk_ordinal": 0
+        },
+        {
+          "target_column": "c_u5f_pub_u5f_loc",
+          "source_name": "c_pub_loc",
+          "column_identity": "92490becdaaefb6fb4a5c213a6c6acc6c0030df4aff8ce5f6ee8cc7e43f71af6",
+          "pg_type": "text",
+          "nullable": true,
+          "source_notnull": false,
+          "source_ordinal": 14,
+          "source_pk_ordinal": 0
+        },
+        {
+          "target_column": "c_u5f_publisher",
+          "source_name": "c_publisher",
+          "column_identity": "282690952d0a88e62d30ca9862db849f8794d3df9724f591028a80d6a7d12562",
+          "pg_type": "text",
+          "nullable": true,
+          "source_notnull": false,
+          "source_ordinal": 15,
+          "source_pk_ordinal": 0
+        },
+        {
+          "target_column": "c_u5f_print",
+          "source_name": "c_print",
+          "column_identity": "7cf54624964425a7770184b4bc0995155f569f7a8a757239663d47d20ff073ed",
+          "pg_type": "text",
+          "nullable": true,
+          "source_notnull": false,
+          "source_ordinal": 16,
+          "source_pk_ordinal": 0
+        },
+        {
+          "target_column": "c_u5f_pub_u5f_notes",
+          "source_name": "c_pub_notes",
+          "column_identity": "1aaf9336ccd59859014e9483d650b7aaa8be04374629c4c48cba59b73fcc9bc9",
+          "pg_type": "text",
+          "nullable": true,
+          "source_notnull": false,
+          "source_ordinal": 17,
+          "source_pk_ordinal": 0
+        },
+        {
+          "target_column": "c_u5f_source",
+          "source_name": "c_source",
+          "column_identity": "cb86ce3feb0c1b1faadbb6798597551669a42ab2f25f62448a9e774fced345d5",
+          "pg_type": "bigint",
+          "nullable": true,
+          "source_notnull": false,
+          "source_ordinal": 18,
+          "source_pk_ordinal": 0
+        },
+        {
+          "target_column": "c_u5f_pages",
+          "source_name": "c_pages",
+          "column_identity": "fe601327bd942a1b6a5aaf428b13ff54b2458227e6b57d583f1c9034a18e6006",
+          "pg_type": "text",
+          "nullable": true,
+          "source_notnull": false,
+          "source_ordinal": 19,
+          "source_pk_ordinal": 0
+        },
+        {
+          "target_column": "c_u5f_extant",
+          "source_name": "c_extant",
+          "column_identity": "56839e5cf263994aa386f5b76dc0e5b601492e5d2da396992ed41e4c7e1bc61b",
+          "pg_type": "bigint",
+          "nullable": true,
+          "source_notnull": false,
+          "source_ordinal": 20,
+          "source_pk_ordinal": 0
+        },
+        {
+          "target_column": "c_u5f_url_u5f_api",
+          "source_name": "c_url_api",
+          "column_identity": "1407d616f74863793ee60fd7703120226c2a1272b23e7f062e3e3185a5990eb1",
+          "pg_type": "text",
+          "nullable": true,
+          "source_notnull": false,
+          "source_ordinal": 21,
+          "source_pk_ordinal": 0
+        },
+        {
+          "target_column": "c_u5f_url_u5f_homepage",
+          "source_name": "c_url_homepage",
+          "column_identity": "f4545abf10f423b9b5630eadc8ebda475e361462f3007d4b3c8911839e4d1668",
+          "pg_type": "text",
+          "nullable": true,
+          "source_notnull": false,
+          "source_ordinal": 22,
+          "source_pk_ordinal": 0
+        },
+        {
+          "target_column": "c_u5f_notes",
+          "source_name": "c_notes",
+          "column_identity": "dfb24f270c81f9848cd094b7d993ac8d31adc05219d49c0fff5afb3304983d67",
+          "pg_type": "text",
+          "nullable": true,
+          "source_notnull": false,
+          "source_ordinal": 23,
+          "source_pk_ordinal": 0
+        },
+        {
+          "target_column": "c_u5f_number",
+          "source_name": "c_number",
+          "column_identity": "5ac5f5613d5b9186593d42ddf27468cd11c2899545217c8a2170bf143cc50376",
+          "pg_type": "text",
+          "nullable": true,
+          "source_notnull": false,
+          "source_ordinal": 24,
+          "source_pk_ordinal": 0
+        },
+        {
+          "target_column": "c_u5f_counter",
+          "source_name": "c_counter",
+          "column_identity": "b48773dc938c2bd69a05bef79dfafdf38c9b1c3057143f4453fc5373227c609b",
+          "pg_type": "text",
+          "nullable": true,
+          "source_notnull": false,
+          "source_ordinal": 25,
+          "source_pk_ordinal": 0
+        },
+        {
+          "target_column": "c_u5f_title_u5f_alt_u5f_chn",
+          "source_name": "c_title_alt_chn",
+          "column_identity": "e2c2c83844f5aabc32401efb0019d7ee959958c7ea50e16e156386214e226fd7",
+          "pg_type": "text",
+          "nullable": true,
+          "source_notnull": false,
+          "source_ordinal": 26,
+          "source_pk_ordinal": 0
+        },
+        {
+          "target_column": "c_u5f_created_u5f_by",
+          "source_name": "c_created_by",
+          "column_identity": "83a30bcd8dae8fbe178ec43c97868890890303faaa181ec0b5f9846e91496400",
+          "pg_type": "text",
+          "nullable": true,
+          "source_notnull": false,
+          "source_ordinal": 27,
+          "source_pk_ordinal": 0
+        },
+        {
+          "target_column": "c_u5f_modified_u5f_by",
+          "source_name": "c_modified_by",
+          "column_identity": "92eaa6558f36f920bc7e9aba77f4ef5df2cf8466de4ffe8f00f66bb4185eca5d",
+          "pg_type": "text",
+          "nullable": true,
+          "source_notnull": false,
+          "source_ordinal": 28,
+          "source_pk_ordinal": 0
+        },
+        {
+          "target_column": "c_u5f_created_u5f_date",
+          "source_name": "c_created_date",
+          "column_identity": "2c21ceef2f6154bf0e119f4b31ac5e3b7672bda52635ecae77ccfc12b6cbf7b8",
+          "pg_type": "text",
+          "nullable": true,
+          "source_notnull": false,
+          "source_ordinal": 29,
+          "source_pk_ordinal": 0
+        },
+        {
+          "target_column": "c_u5f_modified_u5f_date",
+          "source_name": "c_modified_date",
+          "column_identity": "9f5f87ea3e67fc1237d7e54e3542ca73adefbac5fc7e8d857457143e2eca842a",
+          "pg_type": "text",
+          "nullable": true,
+          "source_notnull": false,
+          "source_ordinal": 30,
+          "source_pk_ordinal": 0
+        }
+      ]
+    }
+  }
+}

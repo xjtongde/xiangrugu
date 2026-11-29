@@ -28,6 +28,7 @@ SAFETY MODEL
 * Row counts must be 4/4/6 BEFORE commit, otherwise rollback.
 * Never creates the schema: it reuses the pre-built `cbdb`.
 """
+import base64
 import hashlib
 import json
 import os
@@ -165,6 +166,294 @@ def canon_digest(schema_obj, rows, cols, count):
     return h.hexdigest()
 
 
+# ------------------------------------------------------------- value readback
+# The readback must recover EXACT values, so it never lets a text format decide
+# what a value is. psql --csv cannot tell a true NULL from an empty string (both
+# arrive as an empty field), and the old code patched that with a per-column
+# `IS NULL` flag column plus concat_ws -- which also meant escaping the flag
+# separator (';') and re-parsing bigints by hand. json_build_array removes the
+# whole class of problems: it renders bigint as a JSON number, keeps NULL as
+# JSON null, keeps "" as "", and json.loads turns each back into the exact Python
+# type the canonical encoder expects (int stays int, None stays None).
+#
+# ESCAPE CONVENTION: the payload TSV escapes only TAB/CR/LF (build-artifacts.py
+# `esc`), so the decode below reverses exactly those three. A literal backslash
+# is NOT an escape character in this payload -- escape_totals over all eight
+# payloads are {backslash:0, tab:1, nl:5, cr:5} -- so a value that reaches the
+# database as the two characters `\N` stays `\N` and is NOT treated as NULL:
+# NULL is decided by the SQL NULL alone (JSON null), never by the text.
+def decode_payload_value(cell):
+    """Unescape one TSV cell exactly as build-artifacts.py escaped it."""
+    out = []
+    i = 0
+    while i < len(cell):
+        ch = cell[i]
+        if ch == "\\" and i + 1 < len(cell):
+            nxt = cell[i + 1]
+            if nxt == "t":
+                out.append("\t")
+                i += 2
+                continue
+            if nxt == "n":
+                out.append("\n")
+                i += 2
+                continue
+            if nxt == "r":
+                out.append("\r")
+                i += 2
+                continue
+        out.append(ch)
+        i += 1
+    return "".join(out)
+
+
+def contract_column_order(e):
+    """Column order for the readback = source ordinal order.
+
+    The contract stores `columns` already sorted by source_ordinal (that is how
+    build-artifacts.py emitted it: `sorted(e['columns'], key=source_ordinal)`) and
+    carries no ordinal field of its own, so array position IS the source ordinal.
+    The PRIMARY KEY is a different order and is read separately from
+    `primary_key.columns_in_order` (BIOG_INST_DATA / POSSESSION_ADDR /
+    APPOINTMENT_CODE_TYPE_REL have their PK order reversed vs column order).
+    """
+    cols = e["columns"]
+    for i, c in enumerate(cols):
+        if c.get("source_ordinal") is not None and c["source_ordinal"] != i:
+            fail(f"column_ordinal_not_positional[{e['target_table']}]: "
+                 f"index {i} carries source_ordinal {c['source_ordinal']}")
+    return cols
+
+
+def readback_rows(session, e):
+    """Return (rows, meta): exact Python values read back through json_build_array.
+
+    THREE transport hazards had to be removed, each proven with a probe in the isolated
+    box rather than assumed:
+
+    1. `PsqlSession` runs psql with `--csv`, which re-quotes any field containing a
+       quote, comma or newline. A JSON array of text values is exactly such a field,
+       so the raw text arrives double-escaped and json.loads mis-parses it. Encoding
+       to base64 INSIDE PostgreSQL makes the payload quote-free and comma-free.
+    2. psql soft-wraps a long result into ~76-character lines (measured: a 2742-row
+       readback arrived as 3411 physical lines). Stripping those newlines restores the
+       exact bytes -- verified by decoding a full 262600-char aggregate losslessly.
+    3. Even base64 is wrapped in CSV double quotes when the value is long, so the
+       leading/trailing quote characters are removed explicitly (and their presence is
+       asserted, so a silent format change cannot slip through).
+
+    The whole table is returned as ONE JSON document (`json_agg`), so there is no
+    per-row framing to corrupt: every element is one array, one element per contract
+    column in source-ordinal order, with int for bigint, JSON null for SQL NULL, "" for
+    the empty string, and the two characters `\\N` for a literal backslash+N. NULL is
+    therefore decided by the database alone, never by payload text or CSV shape.
+
+    ORDER BY is the primary key so a residual mismatch is reported deterministically
+    (first difference = earliest PK row, lowest column index).
+    """
+    cols = contract_column_order(e)
+    rel = qrel(e["target_schema"], e["target_table"], "readback")
+    pkc = e["primary_key"]["columns_in_order"]
+    expr = "json_build_array(%s)" % ", ".join('"%s"' % c["target_column"] for c in cols)
+    order = ", ".join('"%s"' % c for c in pkc)
+    sql = ("SELECT encode(convert_to(j::text, 'UTF8'), 'base64') FROM ("
+           "SELECT json_agg(%s ORDER BY %s) AS j FROM %s) t" % (expr, order, rel))
+    raw = session.query_csv(sql)
+    stream = "".join(ln.strip() for ln in raw.split("\n"))
+    if len(stream) >= 2 and stream.startswith('"') and stream.endswith('"'):
+        stream = stream[1:-1]                      # psql --csv quoted the whole value
+    elif '"' in stream:
+        fail(f"readback_transport[{e['target_table']}]: unexpected quote in base64")
+    if stream.strip() in ("", "null"):
+        rows = []
+    else:
+        rows = [tuple(x) for x in json.loads(base64.b64decode(stream).decode("utf-8"))]
+    meta = {"order_by": pkc, "column_order": [c["target_column"] for c in cols],
+            "transport": "base64(json_agg(json_build_array)), line-wrap repaired",
+            "wire_chars": len(raw)}
+    return rows, meta
+
+
+def contract_schema(e):
+    """Canonical schema object: source_ordinal == position, keyed by column_identity."""
+    cols = contract_column_order(e)
+    return UnorderedSchema(
+        source_object_id=e["source_object_id"],
+        columns=tuple(UnorderedColumn(source_ordinal=i,
+                                     column_key=c["column_identity"],
+                                     pg_type=c["pg_type"],
+                                     allow_null_value=c["nullable"])
+                      for i, c in enumerate(cols)))
+
+
+def expected_rows_from_payload(t, e):
+    """Reconstruct the EXPECTED value rows from the payload using the same decode.
+
+    This is an independent expectation only for locating a difference: the pass/fail
+    decision stays on the adjudicated digest, which is bound to the contract.
+    """
+    cols = contract_column_order(e)
+    ncols = len(cols)
+    rows = []
+    for line in (ART_DIR / ("%s.payload.tsv" % t)).read_bytes().decode("utf-8").split("\n"):
+        if line == "":
+            continue
+        cells = line.split("\t")
+        if len(cells) != ncols:
+            fail(f"payload_field_count[{t}]: {len(cells)} != {ncols}")
+        row = []
+        for c, cell in zip(cols, cells):
+            row.append(None if cell == "\\N" else decode_payload_value(cell))
+        rows.append(tuple(row))
+    return rows
+
+
+def first_difference(t, db_rows, e):
+    """Locate the FIRST differing (row, column) with expected and actual values."""
+    exp = expected_rows_from_payload(t, e)
+    cols = contract_column_order(e)
+    names = [c["target_column"] for c in cols]
+    pk_names = e["primary_key"]["columns_in_order"]
+    pk_idx = [names.index(n) for n in pk_names]
+
+    def pk_of(r):
+        return {names[i]: r[i] for i in pk_idx}
+
+    db_by_pk = {}
+    for r in db_rows:
+        db_by_pk[tuple(r[i] for i in pk_idx)] = r
+    exp_by_pk = {}
+    for r in exp:
+        exp_by_pk[tuple(r[i] for i in pk_idx)] = r
+    for key in sorted(exp_by_pk):
+        if key not in db_by_pk:
+            return {"kind": "row_missing_in_db", "pk": dict(zip(pk_names, key))}
+        have = db_by_pk[key]
+        want = exp_by_pk[key]
+        for i, name in enumerate(names):
+            if type(have[i]) is not type(want[i]) or have[i] != want[i]:
+                return {"kind": "value_mismatch", "pk": dict(zip(pk_names, key)),
+                        "table": t, "column": name, "column_index": i,
+                        "expect": repr(want[i]), "expect_type": type(want[i]).__name__,
+                        "actual": repr(have[i]), "actual_type": type(have[i]).__name__}
+    for key in sorted(db_by_pk):
+        if key not in exp_by_pk:
+            return {"kind": "row_unexpected_in_db", "pk": dict(zip(pk_names, key))}
+    return None
+
+
+# ------------------------------------------------------- task 2: four-value test
+# Runs BEFORE the full batch and uses THE SAME readback_rows() as the batch itself
+# (that is the point: the verification tool must be the shipped one). The scratch
+# table lives in `cbdb` -- the only schema the whitelist admits -- under a name that
+# is registered into ALLOWED for the duration of the test only, then removed in a
+# finally block. Adding a scratch schema instead would have meant widening the
+# whitelist check, i.e. loosening the guard that protects the real targets.
+SELFTEST_SCHEMA = "cbdb"
+SELFTEST_TABLE = "zz_xrg_selftest_four_values_a02"
+SELFTEST_CASE = {
+    # label -> (contract pg_type, python value to write, python value expected back)
+    "text_with_tab_cr_lf": ("text", "\t\r\n", "\t\r\n"),
+    "null": ("text", None, None),
+    "empty_string": ("text", "", ""),
+    "literal_backslash_N": ("text", "\\N", "\\N"),
+    "bigint_negative": ("bigint", -10000, -10000),
+}
+
+
+def selftest(host):
+    """Four-value (plus a bigint control) round-trip through readback_rows()."""
+    pw = pathlib.Path(os.environ.get("DICT3_PW_FILE", "/data-var-bb/.pw")).read_text().strip()
+    env = dict(os.environ, PGPASSWORD=pw)
+    s = L.PsqlSession(["psql", "-X", "-q", "-tA", "--csv", "-v", "ON_ERROR_STOP=1",
+                       "-h", host, "-p", EXPECT_PORT, "-U", EXPECT_ROLE, "-d", EXPECT_DBNAME],
+                      env=env)
+    # a synthetic contract entry with the same shape the real ones have
+    e = {
+        "source_object_id": "0" * 64,
+        "target_schema": SELFTEST_SCHEMA,
+        "target_table": SELFTEST_TABLE,
+        "columns": [],
+        "primary_key": {"columns_in_order": []},
+    }
+    for i, (label, (pg_type, _v, _w)) in enumerate(SELFTEST_CASE.items()):
+        e["columns"].append({"target_column": "c%02d_%s" % (i, label),
+                             "column_identity": ("%064x" % (i + 1)),
+                             "pg_type": pg_type, "nullable": True})
+    names = [c["target_column"] for c in e["columns"]]
+    e["primary_key"]["columns_in_order"] = [names[4]]     # bigint control as PK
+    results = {}
+    # register the scratch table for the duration of the test ONLY
+    ALLOWED[SELFTEST_TABLE] = {"schema": SELFTEST_SCHEMA, "table": SELFTEST_TABLE,
+                               "rows": 1, "payload_sha": None}
+    meta_out = {}
+    try:
+        assert_target(SELFTEST_SCHEMA, SELFTEST_TABLE, "selftest-register")
+        s.execute('DROP TABLE IF EXISTS "%s"."%s" CASCADE'
+                  % (SELFTEST_SCHEMA, SELFTEST_TABLE))
+        ddl = ['CREATE TABLE "%s"."%s" (' % (SELFTEST_SCHEMA, SELFTEST_TABLE)]
+        ddl.append(",\n".join('  "%s" %s' % (c["target_column"], c["pg_type"])
+                              for c in e["columns"]))
+        ddl.append(")")
+        s.execute("\n".join(ddl))
+        vals = []
+        for c in e["columns"]:
+            vals.append(SELFTEST_CASE[c["target_column"].split("_", 1)[1]][1])
+        # The probe values are written with COPY text format -- the SAME path the real
+        # loader uses for the payload -- not as quoted SQL literals. A SQL literal
+        # needs its own backslash layer (`'\\\\N'` in psql standard_conforming_strings
+        # yields TWO backslashes), and an earlier attempt at this test therefore stored
+        # `\\N` instead of `\N` and reported a false failure of the readback. COPY with
+        # NULL '\N' has exactly one rule: an unescaped \N is NULL, \\N is a literal
+        # backslash followed by N. Escape the test values accordingly.
+        def copy_escape(v):
+            return (v.replace("\\", "\\\\").replace("\t", "\\t")
+                     .replace("\n", "\\n").replace("\r", "\\r"))
+
+        cells = []
+        for v in vals:
+            if v is None:
+                cells.append("\\N")
+            elif isinstance(v, str):
+                cells.append(copy_escape(v))
+            else:
+                cells.append(str(v))
+        payload = ("\t".join(cells) + "\n").encode("utf-8")
+        copy_target = '"%s"."%s"' % (SELFTEST_SCHEMA, SELFTEST_TABLE)
+        s.copy_from(copy_target, payload)
+        # ground truth straight from the server: byte lengths, so no quoting layer can
+        # make a wrong-looking assertion pass for the wrong reason
+        truth = s.query_csv(
+            "SELECT " + ", ".join(
+                "coalesce(octet_length(convert_to(\"%s\"::text,'UTF8'))::text,'NULL')"
+                % c["target_column"] for c in e["columns"]) + " FROM " + copy_target)
+        rows, meta = readback_rows(s, e)       # <-- the shipped readback
+        if len(rows) != 1:
+            fail(f"selftest_row_count: expected 1, got {len(rows)}")
+        got = rows[0]
+        for i, (label, (_t, _v, want)) in enumerate(SELFTEST_CASE.items()):
+            have = got[i]
+            ok = (have == want and type(have) is type(want))
+            results[label] = {"want": repr(want), "want_type": type(want).__name__,
+                              "got": repr(have), "got_type": type(have).__name__,
+                              "ok": ok}
+        meta_out = dict(meta)
+        meta_out["stored_octet_lengths"] = truth.strip()
+    finally:
+        try:
+            s.execute('DROP TABLE IF EXISTS "%s"."%s" CASCADE'
+                      % (SELFTEST_SCHEMA, SELFTEST_TABLE))
+        except Exception:                              # noqa: BLE001
+            pass
+        ALLOWED.pop(SELFTEST_TABLE, None)
+        s.close()
+    passed = bool(results) and all(r["ok"] for r in results.values())
+    print(json.dumps({"phase": "selftest_four_values", "results": results,
+                      "readback": meta_out,
+                      "verdict": "PASS" if passed else "FAIL"}, ensure_ascii=False))
+    return 0 if passed else 1
+
+
 def main():
     case = sys.argv[1] if len(sys.argv) > 1 else "A"
     host = sys.argv[2]
@@ -280,48 +569,9 @@ def main():
             detail[t] = {"present": False}
             ok = False
             continue
-        rel = qrel(e["target_schema"], tb, "readback")
-        sel = ", ".join('"%s"' % c["target_column"] for c in e["columns"])
-        # psql --csv cannot tell a true NULL from an empty-string cell: both arrive as an
-        # empty field, so we must ask the DATABASE. Flags are joined with ';' not ',' because
-        # the result travels through csv.reader, which would split a comma-separated flag
-        # string into extra columns and shift every value by one (this silently corrupted the
-        # readback digest for tables containing NULLs). Inner parens matter too:
-        # `x IS NULL::text` parses as `IS (NULL::text)` and is constant false.
-        nflag = ", ".join("((%s) IS NULL)::text" % c for c in sel.split(", "))
-        rows = r.query_rows("SELECT %s, concat_ws(';', %s) AS __nullflags FROM %s"
-                            % (sel, nflag, rel))
-        ncol = len(e["columns"])
-        fixed = []
-        for rr in rows:
-            flags = (rr[ncol] or "").split(";") if len(rr) > ncol else []
-            body = rr[:ncol]
-            fixed.append([None if (i < len(flags) and flags[i] == "true") else body[i]
-                          for i in range(len(body))])
-        rows = fixed
-        cols = tuple(UnorderedColumn(source_ordinal=i, column_key=c["column_identity"],
-                                     pg_type=c["pg_type"], allow_null_value=c["nullable"])
-                     for i, c in enumerate(e["columns"]))
-        sch = UnorderedSchema(source_object_id=e["source_object_id"], columns=cols)
-        vals = []
-        for row in rows:
-            v = []
-            for i, c in enumerate(e["columns"]):
-                x = row[i] if i < len(row) else None
-                # 🔴 NULL and empty string are DIFFERENT values. psql --csv yields an
-                # unquoted empty field for both a true NULL and an empty-string cell, so
-                # collapsing "" to None here made any NOT NULL column holding "" raise
-                # unsupported_type (unordered_values L82) and would have silently mismatched
-                # otherwise. The adjudicated digest keeps "" as a str (verified independently).
-                # Distinguish them from the database itself, not from the CSV text:
-                if x is None:
-                    v.append(None)
-                elif c["pg_type"] == "bigint":
-                    v.append(int(x))
-                else:
-                    v.append(x)
-            vals.append(tuple(v))
-        dig = canon_digest(sch, vals, e["columns"], len(vals))
+        rows, meta = readback_rows(r, e)          # exact values via json_build_array
+        sch = contract_schema(e)
+        dig = canon_digest(sch, rows, e["columns"], len(rows))
         match = dig == ADJUDICATED[t]
         pk = r.query_csv("SELECT a.attname FROM pg_index i JOIN pg_attribute a "
                          "ON a.attrelid=i.indrelid AND a.attnum=ANY(i.indkey) "
@@ -332,15 +582,23 @@ def main():
                          "FROM information_schema.columns WHERE table_schema='%s' "
                          "AND table_name='%s' AND is_nullable='NO'"
                          % (e["target_schema"], tb)).strip()
-        good = (len(rows) == ALLOWED[t]["rows"] and match
-                # PsqlSession.query_csv joins MULTIPLE RESULT ROWS with "\n" (loader L434),
-                # so a composite PK comes back newline-separated, not comma-separated.
-                # Comparing against ",".join(...) silently failed for every composite PK;
-                # earlier batches had only single-column PKs and passed by coincidence.
-                and [x for x in pk.split("\n") if x] == e["primary_key"]["columns_in_order"])
+        # PsqlSession.query_csv joins MULTIPLE RESULT ROWS with "\n" (loader L434),
+        # so a composite PK comes back newline-separated, not comma-separated.
+        # Comparing against ",".join(...) silently failed for every composite PK;
+        # earlier batches had only single-column PKs and passed by coincidence.
+        pk_actual = [x for x in pk.split("\n") if x]
+        pk_expect = e["primary_key"]["columns_in_order"]
+        pk_ok = pk_actual == pk_expect
+        # residual value difference, reported as a concrete (row, column, expect, actual)
+        first_diff = None
+        if not match:
+            first_diff = first_difference(t, rows, e)
+        good = (len(rows) == ALLOWED[t]["rows"] and match and pk_ok)
         detail[t] = {"rows": len(rows), "expect": ALLOWED[t]["rows"],
                      "canonical_db": dig, "matches_adjudicated": match,
-                     "pk": pk, "notnull_cols": nn, "ok": good}
+                     "pk_actual": pk_actual, "pk_expect": pk_expect, "pk_ok": pk_ok,
+                     "notnull_cols": nn, "order_by": meta["order_by"],
+                     "first_difference": first_diff, "ok": good}
         ok &= good
     print(json.dumps({"phase": "readback", "case": case, "detail": detail,
                       "verdict": "PASS" if ok else "FAIL"}, ensure_ascii=False))
@@ -349,6 +607,9 @@ def main():
 
 if __name__ == "__main__":
     try:
+        if len(sys.argv) > 1 and sys.argv[1] == "--selftest":
+            # task 2: four-value round-trip through the SAME readback_rows()
+            sys.exit(selftest(sys.argv[2]))
         rc = main()
     except GateError as ge:
         print(json.dumps({"phase": "gate", "outcome": "REFUSED", "reason": str(ge)},

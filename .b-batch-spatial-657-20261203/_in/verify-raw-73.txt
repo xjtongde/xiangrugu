@@ -1,0 +1,14 @@
+{"table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___bad62dd5", "records_src": 79, "records_live": 79, "encoding": "utf-8", "differences": [], "attr_rows_checked": 79, "geom_rows_checked": 79, "vertices_checked": 22418, "parts_checked": 142, "fields_compared": 6, "stopped_early": null, "ok": true}
+=== verified=1 ok=1 bad=0 ===
+{"table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___cd442878", "records_src": 160, "records_live": 160, "encoding": "ascii", "differences": [], "attr_rows_checked": 160, "geom_rows_checked": 160, "vertices_checked": 34683, "parts_checked": 455, "fields_compared": 3, "stopped_early": null, "ok": true}
+=== verified=1 ok=1 bad=0 ===
+{"table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___8dffe524", "records_src": 160, "records_live": 160, "encoding": "ascii", "differences": [], "attr_rows_checked": 160, "geom_rows_checked": 160, "vertices_checked": 34683, "parts_checked": 455, "fields_compared": 3, "stopped_early": null, "ok": true}
+=== verified=1 ok=1 bad=0 ===
+{"table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___f12e736a", "records_src": 160, "records_live": 160, "encoding": "ascii", "differences": [], "attr_rows_checked": 160, "geom_rows_checked": 160, "vertices_checked": 34683, "parts_checked": 455, "fields_compared": 3, "stopped_early": null, "ok": true}
+=== verified=1 ok=1 bad=0 ===
+{"table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___90da5369", "records_src": 160, "records_live": 160, "encoding": "ascii", "differences": [], "attr_rows_checked": 160, "geom_rows_checked": 160, "vertices_checked": 34683, "parts_checked": 455, "fields_compared": 3, "stopped_early": null, "ok": true}
+=== verified=1 ok=1 bad=0 ===
+{"table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___d2e2ec88", "records_src": 37, "records_live": 37, "encoding": "utf-8", "differences": [], "attr_rows_checked": 37, "geom_rows_checked": 37, "vertices_checked": 279, "parts_checked": 37, "fields_compared": 6, "stopped_early": null, "ok": true}
+=== verified=1 ok=1 bad=0 ===
+{"table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___c41678da", "records_src": 5, "records_live": 5, "encoding": "utf-8", "differences": [], "attr_rows_checked": 5, "geom_rows_checked": 5, "vertices_checked": 75, "parts_checked": 5, "fields_compared": 6, "stopped_early": null, "ok": true}
+=== verified=1 ok=1 bad=0 ===

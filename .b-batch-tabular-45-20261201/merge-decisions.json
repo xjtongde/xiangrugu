@@ -1,11 +1,12 @@
 {
  "decisions": [
   {
-   "kind": "single",
-   "keep": "chinaw_master_beta_csv_u5f_71ba_28e7e301",
+   "kind": "mirror_of_loaded",
+   "keep": null,
    "drop": [],
    "sha": "a8ebb6df603f01d33db4decebdfbc829a034abc2232b0022e219532569bdf6db",
-   "sheet": "TABLE"
+   "sheet": "TABLE",
+   "mirror_of": "chinaw_master_beta_csv_u5f_60ca_35f67948"
   },
   {
    "kind": "single",
@@ -300,10 +301,10 @@
   "xtra_geo_source_xlsx_u5f_602d_7dd46c0c"
  ],
  "mirror_of_loaded": {
-  "chinawbeta_field_definitions_txt_d5ee0bcc_6dbbb1e6": "chinawbeta_field_definitions_txt_b4292093_94e271ce"
+  "chinawbeta_field_definitions_txt_d5ee0bcc_6dbbb1e6": "chinawbeta_field_definitions_txt_b4292093_94e271ce",
+  "chinaw_master_beta_csv_u5f_71ba_28e7e301": "chinaw_master_beta_csv_u5f_60ca_35f67948"
  },
  "final": [
-  "chinaw_master_beta_csv_u5f_71ba_28e7e301",
   "majorchinaperiods_lex_2015_12_21_ods_a1f4c030_d302b588",
   "manshu_index_stanford_links_ods_eadb680d_870a6cfb",
   "ngia_dsg_codes_2017_03_15_ods_b18efa3f_6bd60cdd",
@@ -334,5 +335,12 @@
   "xtra_contributors_xlsx_u5f_9756_16d8f600",
   "xtra_date_rules_xlsx_df2b9f5f_71d63aa1",
   "xtra_geo_source_xlsx_e9c83d99_9d82ba50"
- ]
+ ],
+ "dispositions": {
+  "final_loadable": 30,
+  "dropped_internal_mirror": 13,
+  "mirror_of_loaded": 2,
+  "total": 45,
+  "closed": true
+ }
 }

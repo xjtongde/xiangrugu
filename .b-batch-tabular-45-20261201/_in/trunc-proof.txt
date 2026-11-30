@@ -1,0 +1,25 @@
+=== majorchinaperiods  (sheet 'Sheet1') ===
+  row elements in XML: 55
+  sum(number-rows-repeated) = expanded rows BEFORE cap: 1048576
+  row elements with repeat>1 and NON-blank content: 0  []
+  row elements TRUNCATED (repeat > 4096): 1
+     elem 53: repeat 1048522 -> 4096 | blank=True | first cell value-type=None text=''
+  expanded rows AFTER cap: 4150
+  rows dropped by cap: 1044426 (all blank: True)
+
+=== ngia_dsg  (sheet 'ngia_dsg_codes_2017-03-15') ===
+  row elements in XML: 632
+  sum(number-rows-repeated) = expanded rows BEFORE cap: 632
+  row elements with repeat>1 and NON-blank content: 0  []
+  row elements TRUNCATED (repeat > 4096): 0
+  expanded rows AFTER cap: 632
+  rows dropped by cap: 0 (all blank: True)
+
+=== manshu_ods  (sheet 'Sheet1') ===
+  row elements in XML: 61
+  sum(number-rows-repeated) = expanded rows BEFORE cap: 61
+  row elements with repeat>1 and NON-blank content: 0  []
+  row elements TRUNCATED (repeat > 4096): 0
+  expanded rows AFTER cap: 61
+  rows dropped by cap: 0 (all blank: True)
+

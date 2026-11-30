@@ -1,0 +1,24 @@
+{
+ "chinaw_master_beta_xls_u5f_1f56_f9b85183": {
+  "rows": 2403,
+  "set_difference": 0,
+  "N_positions": 2709,
+  "N_wrong": 1358,
+  "N_in_table": 2709,
+  "empty": 4926,
+  "null": 0,
+  "order_preserved": false,
+  "ok": false
+ },
+ "thdl_admareas_rev022401_xls_u5f_022a_b8028baf": {
+  "rows": 165,
+  "set_difference": 0,
+  "N_positions": 316,
+  "N_wrong": 0,
+  "N_in_table": 316,
+  "empty": 1693,
+  "null": 0,
+  "order_preserved": true,
+  "ok": true
+ }
+}

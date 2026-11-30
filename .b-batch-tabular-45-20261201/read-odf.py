@@ -339,7 +339,10 @@ def main():
             payload_rows = []
             for r in padded:
                 payload_rows.append("\t".join(
-                    ("\\N" if esc(v) == "\\N" else esc(v)) for v in r))
+                    # esc() doubles backslashes first, so this branch cannot be
+                    # reached with any input; see build-workbooks.py for the test
+                    # and the reason it is written out plainly.
+                    esc(v) for v in r))
             payload = ("\n".join(payload_rows) + "\n").encode("utf-8")
             path = os.path.join(OUT, name + ".payload.tsv")
             with open(path, "wb") as f:

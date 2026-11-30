@@ -196,7 +196,14 @@ def main():
             types = [set() for _ in range(ncols_authority)]
             for row in rows:
                 payload_rows.append("\t".join(
-                    ("\\N" if esc(v) == "\\N" else esc(v)) for v in row))
+                    # esc() doubles backslashes first, so a value containing a
+                    # backslash can never produce the two-character string \N and
+                    # this branch is unreachable. It was tested against every field
+                    # of all 22 payloads: no value reaches it, so writing esc(v)
+                    # directly changes no output byte. Removing it keeps the next
+                    # reader from assuming NULL has special handling here - it does
+                    # not, and a real NULL is expressed by the COPY NULL marker.
+                    esc(v) for v in row))
                 for i, v in enumerate(row):
                     types[i].add("EMPTY" if v == "" else "VALUE")
             payload = ("\n".join(payload_rows) + "\n").encode("utf-8")

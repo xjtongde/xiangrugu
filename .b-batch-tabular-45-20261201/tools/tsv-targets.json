@@ -1,0 +1,52 @@
+[
+ {
+  "name": "v3_ts_cnty_pts_gb_txt_d2cda36a_6e6d7b4b",
+  "chain": "harvard-full/doi_10_7910/DVN/HIMIVE/V3_Data_Archive.zip!shapefiles/v3_time_cnty_pts_gb.ZIP/v3_ts_cnty_pts_gb.txt",
+  "sheet": "TABLE",
+  "ncols": 24,
+  "rows_auth": 2812,
+  "encoding": "latin-1",
+  "delimiter": ",",
+  "bom": false
+ },
+ {
+  "name": "v4_1911_twn_pts_gbk_txt_u5f_2927_f1d47118",
+  "chain": "harvard-full/doi_10_7910/DVN/PDGOZ0/V4_Data_Archive.zip!shapefiles/v4_1911_twn_pts_gbk.zip/v4_1911_twn_pts_gbk.txt",
+  "sheet": "TABLE",
+  "ncols": 30,
+  "rows_auth": 38599,
+  "encoding": "latin-1",
+  "delimiter": ",",
+  "bom": false
+ },
+ {
+  "name": "v4_1911_twn_pts_txt_u5f_657b_39e8ffc5",
+  "chain": "harvard-full/doi_10_7910/DVN/PDGOZ0/V4_Data_Archive.zip!mapinfo/v4_1911_twn_pts_prc.zip/v4_1911_twn_pts.txt",
+  "sheet": "TABLE",
+  "ncols": 29,
+  "rows_auth": 38599,
+  "encoding": "latin-1",
+  "delimiter": ",",
+  "bom": false
+ },
+ {
+  "name": "v4_time_cnty_pts_gbk_txt_dda42ad6_9b27ac84",
+  "chain": "harvard-full/doi_10_7910/DVN/PDGOZ0/V4_Data_Archive.zip!shapefiles/v4_time_cnty_pts_gbk.zip/v4_time_cnty_pts_gbk.txt",
+  "sheet": "TABLE",
+  "ncols": 25,
+  "rows_auth": 4891,
+  "encoding": "latin-1",
+  "delimiter": ",",
+  "bom": false
+ },
+ {
+  "name": "v4_time_cnty_pts_txt_u5f_8096_ecca25ba",
+  "chain": "harvard-full/doi_10_7910/DVN/PDGOZ0/V4_Data_Archive.zip!mapinfo/v4_time_cnty_pts_prc.zip/v4_time_cnty_pts.txt",
+  "sheet": "TABLE",
+  "ncols": 23,
+  "rows_auth": 5004,
+  "encoding": "latin-1",
+  "delimiter": ",",
+  "bom": false
+ }
+]

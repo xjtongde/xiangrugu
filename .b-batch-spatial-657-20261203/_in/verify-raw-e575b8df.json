@@ -1,0 +1,2 @@
+{"table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___e575b8df", "records_src": 186130, "records_live": 186130, "encoding": "ascii", "differences": [{"kind": "geometry_type", "want": "MULTILINESTRING", "got": ["LINESTRING"]}], "attr_rows_checked": 186130, "geom_rows_checked": 186130, "vertices_checked": 7931468, "parts_checked": 186130, "fields_compared": 8, "stopped_early": null, "ok": false}
+=== verified=1 ok=0 bad=1 ===

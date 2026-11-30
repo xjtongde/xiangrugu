@@ -1,0 +1,18 @@
+{
+ "tables": 27,
+ "rows": 103998,
+ "rows_expected": 103998,
+ "mismatched_tables": [],
+ "literal_N": {
+  "chinaw_master_beta_xls_u5f_1f56_f9b85183": {
+   "expected": 2709,
+   "n_string_cells": 2709
+  },
+  "thdl_admareas_rev022401_xls_u5f_022a_b8028baf": {
+   "expected": 316,
+   "n_string_cells": 316
+  }
+ },
+ "literal_N_total": 3025,
+ "null_cells": 0
+}

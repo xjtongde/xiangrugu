@@ -1,0 +1,11 @@
+{
+ "table": "chinaw_master_beta_xls_u5f_1f56_f9b85183",
+ "rows": 2403,
+ "cols": 159,
+ "numeric_cells": 151041,
+ "integer_cells": 134695,
+ "non_integer_cells": 16346,
+ "dot0_violations": 0,
+ "roundtrip_failures": 0,
+ "verdict": "PASS"
+}

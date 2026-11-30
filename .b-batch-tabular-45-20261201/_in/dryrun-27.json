@@ -1,0 +1,207 @@
+{
+ "gates": {
+  "1_target_instance": {
+   "password_container": "xrg-iso-tab45-pg",
+   "container_id": "5c9222d2e32f208e0393987171632df26d3305e74449a49c977ce7c9a07bc220",
+   "host_port": 5442,
+   "mapping": "127.0.0.1:5442",
+   "port_served_by_this_container": true
+  },
+  "2_identity": {
+   "current_user": "postgres",
+   "session_user": "postgres",
+   "dbname": "xiangrugu",
+   "internal_port": "5432",
+   "server_addr": "172.17.0.8/32",
+   "is_superuser": "true",
+   "declared_connect_user": "postgres",
+   "declared_expect_superuser": "true"
+  },
+  "3_artefacts": {
+   "contract_sha256": "cca3213713d355e9d7091f0c0e93a435696894c9fecfadc1930af8a696bdd2ec",
+   "tables": 27,
+   "payload": {
+    "chgis_tmpl_28apr_xls_e255f902_fa4c1c4d": {
+     "sha256": "898560835f2da9920226dc4c3339896a4198b5a07b7d5403e41c357eeebb463d",
+     "match": true
+    },
+    "chgis_tmpl_28apr_xls_u5f_0603_7779403f": {
+     "sha256": "898560835f2da9920226dc4c3339896a4198b5a07b7d5403e41c357eeebb463d",
+     "match": true
+    },
+    "china_chron_fields_xls_d2e20aa4_fd87fc89": {
+     "sha256": "db1682235a9cb81b889c8f27ac569d42ca9324fcb8da2a92aacbfc675378099f",
+     "match": true
+    },
+    "china_chron_xls_u5f_3b64_7ed45e0b": {
+     "sha256": "c59eee249cf3a8f665d9c1e388636158f25a6fcf27534bb2f208d5f07adf49f1",
+     "match": true
+    },
+    "chinaw_master_beta_xls_u5f_1f56_f9b85183": {
+     "sha256": "1f6264d25395f68369e74a129f5c5ba5cfabaf53075c440d891a220c77aba03f",
+     "match": true
+    },
+    "codebook_tibet_monasteries_20120629_xls_b101ab96_16bd6ea9": {
+     "sha256": "525fbf8a385aecd99823089a80a5196c62b04d644d487b94e143a49e329748f1",
+     "match": true
+    },
+    "gazetteers_beta_xls_u5f_2073_076c1d8a": {
+     "sha256": "86a305e2babd88ef7a577987f5f4825d03e54518b08840a3ba0690b0a0305416",
+     "match": true
+    },
+    "majorchinaperiods_lex_2015_12_21_ods_a1f4c030_d302b588": {
+     "sha256": "db9c7025619ee34d7b2d294585a9b17da2eec072f0fdc09bac7fc8605c55d775",
+     "match": true
+    },
+    "manshu_index_stanford_links_ods_eadb680d_870a6cfb": {
+     "sha256": "e99d5384b9a2c2654db9d89befc478a96b3060dadc93967afb7e972820eb1709",
+     "match": true
+    },
+    "manshu_index_stanford_links_xlsx_u5f_550f_f3865b75": {
+     "sha256": "a5af2db6f7f47e1f7873df67656d6f6f5e377a67cd90f9a1fde716dc2d6ac565",
+     "match": true
+    },
+    "minggarrisonssheet_29jan08_xls_u5f_04e2_564b329b": {
+     "sha256": "388526f0e4051b7dab009a2b3672e213f6c48bb8ebe1e11dda85bcb4295a84d1",
+     "match": true
+    },
+    "minggarrisonssheet_29jan08_xls_u5f_0e26_6517db9f": {
+     "sha256": "8954fb75495c29daba8913e1d3af6a4087cf55825e5f8b1597dc889606b3e287",
+     "match": true
+    },
+    "ngia_dsg_codes_2017_03_15_ods_b18efa3f_6bd60cdd": {
+     "sha256": "a17e11edebb30546ef8c59b20f60f33d738ac788e8772d4a5b478958a0ba6a84",
+     "match": true
+    },
+    "thdl_admareas_rev022401_xls_u5f_022a_b8028baf": {
+     "sha256": "68718f7e969e135ed4ef53f42f1501937f118447051efb68e5cd340562d5e578",
+     "match": true
+    },
+    "tib19pdb_orig_xls_u5f_7f99_c8e24baa": {
+     "sha256": "0399f12a3c5e7bfbff9141c227fc6388dade747817a58c3e9a90e253ab8e83e8",
+     "match": true
+    },
+    "u5f_1999_gb_pop_uce_xls_u5f_002a_a3451e8d": {
+     "sha256": "198b9dc7b0b5f82ed8021632dbfe81345829df80ca98d1b00b1c9923dfe6cd72",
+     "match": true
+    },
+    "v3_ts_cnty_pts_gb_txt_d2cda36a_6e6d7b4b": {
+     "sha256": "e3c6067ce7ef80b506b5824472cd89cb6baca3e956cb3a18df89e7ab591f3bdc",
+     "match": true
+    },
+    "v4_1911_twn_pts_gbk_txt_u5f_2927_f1d47118": {
+     "sha256": "856459fd93936ff06cf49cfd50bfa1c85348af770baabb116f5cd5f026fca000",
+     "match": true
+    },
+    "v4_1911_twn_pts_txt_u5f_657b_39e8ffc5": {
+     "sha256": "315126b65aeabd207ba90f2c42c12770dc62f8a1593acd615ad00f1cff4bf8bb",
+     "match": true
+    },
+    "v4_data_dictionary_xlsx_dd751b18_325ff1b7": {
+     "sha256": "bed990c32f7c6f40a2bbaec083ad337adf5c2d0798dd07b8818ace83c8ddf48a",
+     "match": true
+    },
+    "v4_feature_types_xlsx_u5f_8d81_a853be95": {
+     "sha256": "828f674cff1fdec4eafa7d30ebbf8de784164129c68b2810d84357afb268b114",
+     "match": true
+    },
+    "v4_time_cnty_pts_gbk_txt_dda42ad6_9b27ac84": {
+     "sha256": "9e5168d5e78e30c584811fb8ff3acd7e6cddeef4f005963757b7127b65e5db4b",
+     "match": true
+    },
+    "v4_time_cnty_pts_txt_u5f_8096_ecca25ba": {
+     "sha256": "4769c9b65413ee714ad7fcace57bf952477f7706bf624e1687bb476e637f2625",
+     "match": true
+    },
+    "xtra_change_types_xlsx_u5f_7fad_086fafbf": {
+     "sha256": "e5213ad0101402c85630195ea872270bc1e41ceab523ad1d2eecb5782df9c3a0",
+     "match": true
+    },
+    "xtra_contributors_xlsx_u5f_9756_16d8f600": {
+     "sha256": "e92d6b173d82b3e3d63bdbf2581f7fee72bb0e8035ef24a8585e385102086f13",
+     "match": true
+    },
+    "xtra_date_rules_xlsx_df2b9f5f_71d63aa1": {
+     "sha256": "5940e0bfe16ac694f9158edb6b637cae8717c5606d9178a0069b814f75deb7ca",
+     "match": true
+    },
+    "xtra_geo_source_xlsx_e9c83d99_9d82ba50": {
+     "sha256": "5416ff0e9b5ee2c321cb15fbb9f08e581e6376af7120e38cab2b879cf5552232",
+     "match": true
+    }
+   },
+   "payload_ok": 27
+  },
+  "6_nima_excluded": {
+   "forbidden_substring": "nima_feat_desig",
+   "in_batch": 0
+  },
+  "7_role_switch": {
+   "current_user": "xiangrugu_loader",
+   "session_user": "postgres",
+   "current_user_is_superuser": "false",
+   "required_current_user": "xiangrugu_loader",
+   "required_session_user": "postgres"
+  },
+  "8_schema_privilege": {
+   "current_user": "xiangrugu_loader",
+   "harv_CREATE": "true",
+   "harv_USAGE": "true"
+  },
+  "4_no_name_conflict": {
+   "checked": 27,
+   "existing": [],
+   "count": 0
+  },
+  "5_existing_untouched": {
+   "schema_tables": {
+    "harv": 0,
+    "pg_temp_23": 0,
+    "pg_temp_24": 0,
+    "pg_toast": 0,
+    "pg_toast_temp_23": 0,
+    "pg_toast_temp_24": 0,
+    "public": 22
+   },
+   "harv_rows": 0,
+   "chgis_rows": 0,
+   "baseline_tables": {
+    "harv": 0,
+    "public": 22
+   },
+   "baseline_rows": {
+    "harv": 0,
+    "chgis": 0
+   }
+  }
+ },
+ "baseline": {
+  "tables": {
+   "harv": 0,
+   "public": 22
+  },
+  "rows": {
+   "harv": 0,
+   "chgis": 0
+  },
+  "overridden": true,
+  "production_defaults": {
+   "tables": {
+    "cbdb": 78,
+    "harv": 129,
+    "chgis": 3
+   },
+   "rows": {
+    "harv": 383019,
+    "chgis": 3507
+   }
+  }
+ },
+ "auth": {
+  "method": "scram-sha-256 via published port",
+  "password_channel": "docker inspect -> process env -> docker run -e PGPASSWORD (valueless)",
+  "password_committed": false,
+  "password_in_argv": false
+ },
+ "phase": "dry-run-complete"
+}

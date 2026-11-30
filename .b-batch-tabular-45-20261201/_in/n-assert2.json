@@ -1,0 +1,16 @@
+{
+ "chinaw_master_beta_xls_u5f_1f56_f9b85183": {
+  "payload_N": 2709,
+  "table_N": 2709,
+  "bad_N_cols": [],
+  "bad_other_cols": [],
+  "ok": true
+ },
+ "thdl_admareas_rev022401_xls_u5f_022a_b8028baf": {
+  "payload_N": 316,
+  "table_N": 316,
+  "bad_N_cols": [],
+  "bad_other_cols": [],
+  "ok": true
+ }
+}

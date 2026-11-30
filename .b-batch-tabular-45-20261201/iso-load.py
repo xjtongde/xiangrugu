@@ -99,11 +99,23 @@ def main():
         # payload has to be readable from inside the container, so the file is
         # piped in by docker exec alongside the script.
         # TEXT format, not CSV: the payload already uses backslash escapes for
-        # tab/newline/backslash and \N for NULL, which is exactly what COPY text
-        # format expects. CSV mode would need an ESCAPE character, and E'\\' is
-        # not a valid empty string literal here.
+        # tab/newline/backslash, which is what COPY text format expects.
+        #
+        # The NULL marker is '\N' WITHOUT an E prefix, and that prefix was the whole
+        # bug. In an escape-string literal E'\N', \N is not a recognised escape, so
+        # PostgreSQL collapses it to the single character N. COPY then treats every
+        # field whose text is just "N" as NULL: the marker is one byte 0x4e, not the
+        # two bytes 0x5c 0x4e a NULL marker must be. ChinawMaster.Beta holds 2,709
+        # such fields and thdl_admareas 316, and they were being silently nulled
+        # while every row count and column count still matched.
+        #
+        # A plain '\N' is two literal characters under standard_conforming_strings=on,
+        # confirmed on both the isolated and production instances. Empty fields stay
+        # '' and a genuine NULL still round trips, so empty-string and NULL remain
+        # distinguishable - which this batch depends on, because blank spreadsheet
+        # cells are records carrying empty values, not missing data.
         cp = ("\\copy harv.%s FROM stdin WITH (FORMAT text, DELIMITER E'\\t', "
-              "NULL E'\\N')\n" % n)
+              "NULL '\\N')\n" % n)
         cmd = ("docker exec -i %s psql -U postgres -d xiangrugu -v ON_ERROR_STOP=1"
                % CONTAINER)
         r = subprocess.run(cmd.split(), input=cp.encode("utf-8")

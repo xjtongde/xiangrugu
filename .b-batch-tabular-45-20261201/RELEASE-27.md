@@ -1,0 +1,285 @@
+# 放行包：27 张表 / 103,998 行
+
+本文件是本盒的放行清单。生产库未写入任何一行（`harv` 129 表 / 383,019 行 与基线一致）。
+
+合同 sha256：`3a39f2c7ed40f16ee19b57b486b534ea0828f0cb2680c988240154ff679a4173`
+
+---
+## 一、COPY NULL 标记缺陷（本盒最重要的修正）
+
+### 缺陷
+
+`iso-load.py` 原先使用：
+
+```sql
+\copy harv.<table> FROM stdin WITH (FORMAT text, DELIMITER E'\t', NULL E'\N')
+```
+
+`E'\N'` 是 PostgreSQL 的**转义字符串**字面量，其中 `\N` 不是合法转义序列，
+PostgreSQL 把它退化为**单个字符 `N`**。于是 COPY 的 NULL 标记实际是字母 `N`，
+任何内容恰为 `N` 的字段都被静默读成 NULL。
+
+字节级证据（两个实例一致）：
+
+```
+plain '\N'  -> length 2, hex 5c4e    正确
+E'\N'       -> length 1, hex 4e      缺陷根源：就是字母 N
+standard_conforming_strings = on      隔离实例与生产实例均如此
+```
+
+### 影响面
+
+```
+payload files               : 22
+total fields                : 565,577
+empty fields                : 20,467   (未受影响)
+fields whose text is bare N : 3,025    (被静默读成 NULL)
+
+  chinaw_master_beta_xls_u5f_1f56_f9b85183        2,709
+  thdl_admareas_rev022401_xls_u5f_022a_b8028baf     316
+bare \N tokens             : 0
+```
+
+### 修正
+
+`NULL E'\N'` → `NULL '\N'`（去掉 `E`）。实质改动一行，其余为注释。
+
+### 四值小样验证（新参数）
+
+```
+case             is_null  quote_nullable len   hex
+1_literal_N      false    'N'            1     4e
+2_empty_string   false    ''             0     (空)
+3_real_NULL      true     NULL           -1    3c4e554c4c3e
+4_backslash_N    false    E'\\N'        2     5c4e
+
+4 rows, 4 distinct
+VERDICT: ALL FOUR DISTINCT AND CORRECT
+```
+
+`1_literal_N` 的 hex 是 `4e`（单字节），`4_backslash_N` 是 `5c4e`（两字节），
+两者不同，证明 `N` 与 `\N` 不再混淆。
+
+---
+## 二、重装的 2 张表：逐列全量验证
+
+重装（`TRUNCATE` + 新参数 `COPY`），然后对**每一列**做多重集比对：
+
+```
+chinaw_master_beta_xls_u5f_1f56_f9b85183
+  含 N 的列         : 14 个 [70,78,79,86,87,91,95,103,104,111,112,116,128,129]
+  这些列不匹配      : 0
+  其余列            : 145 个，不匹配 0
+  payload N 总数    : 2,709    表内 N 总数: 2,709
+  VERDICT: PASS
+
+thdl_admareas_rev022401_xls_u5f_022a_b8028baf
+  含 N 的列         : 2 个 [13,17]
+  这些列不匹配      : 0
+  其余列            : 19 个，不匹配 0
+  payload N 总数    : 316      表内 N 总数: 316
+  VERDICT: PASS
+```
+
+行集合等价（以同一途徑重建后双向 EXCEPT）：
+
+```
+chinaw_master_beta_xls : 主表 2,403 / 重建 2,403 / 双向 EXCEPT = 0
+thdl_admareas          : 主表   165 / 重建   165 / 双向 EXCEPT = 0
+```
+
+空串与 NULL 语义未受影响：
+
+```
+空串总数 4,926 / 1,693  重装前后不变
+NULL 总数 2,709 /   316  重装后 0 / 0
+```
+
+### 副作用：大表物理行序被重写
+
+`chinaw_master_beta_xls` 重装后物理写入顺序与 payload 顺序不同（第 177 位起分岔），
+`thdl_admareas` 顺序保持一致。行集合等价已证明，**数据正确性无影响**，
+但任何依赖行序的下游逻辑对这 2 张表不能假设按源文件顺序。其余 20 张未重装，行序保持原状。
+
+---
+## 三、5 个 TSV：csv.reader 读取并装载
+
+### 分隔符
+
+5 个对象的权威 `delimiter` 全部是 `,`，不是制表符，尽管命名含 `txt`/`tsv`。
+按制表符切分每行只会得到 1 列，全部失败。
+
+### `41,376` 假警报
+
+首次扫描用 `str.split(',')`，在 3 个文件各发现 3 行"多 1 列"。字节级检查确认：
+
+```
+context bytes: b'7,"41,376","...'
+char before value: '"'
+char after  value: '"'
+```
+
+**该值在源中被正确加了引号**，`split` 忽略引号才把它切开。这是 CSV 的正确用法，
+不是源缺陷。改用 `csv.reader` 后：
+
+```
+5 个文件 全部：单一列宽 == 权威列数；rows-1 == 权威行数
+含分隔符的字段：3 个（正是那 3 处 "41,376"）
+```
+
+### 引号转义检查
+
+```
+"" 出现总数                : 178,248
+  作为空字段 ""            : 178,248
+  作为真正的引号转义       : 0
+解析后含引号字符的字段      : 0
+```
+
+源数据不使用 `""` 转义，`csv.reader` 默认参数即可。
+
+### 装载结果
+
+```
+表                                           权威行   实装行   列数  NULL
+v3_ts_cnty_pts_gb_txt_d2cda36a_6e6d7b4b       2,812    2,812    24    0
+v4_1911_twn_pts_gbk_txt_u5f_2927_f1d47118    38,599   38,599    30    0
+v4_1911_twn_pts_txt_u5f_657b_39e8ffc5        38,599   38,599    29    0
+v4_time_cnty_pts_gbk_txt_dda42ad6_9b27ac84    4,891    4,891    25    0
+v4_time_cnty_pts_txt_u5f_8096_ecca25ba        5,004    5,004    23    0
+--------------------------------------------------------------------------------
+合计                                         89,905   89,905
+全部：row multiset vs payload = 0（IDENTICAL）
+```
+
+### `41,376` 回读验证
+
+```
+v3_ts_cnty_pts_gb_txt      c18 = '41,376' × 3   无 '41'+'376' 相邻对
+v4_time_cnty_pts_gbk_txt   c19 = '41,376' × 3   无
+v4_time_cnty_pts_txt       c17 = '41,376' × 3   无
+v4_1911_twn_pts_* (两个)    该文件无此值
+```
+
+`41,376` 是**单一字段**，未被切开。相邻 `41` + `376...` 对为 0，排除分裂可能。
+
+---
+## 四、放行清单：27 张表 / 103,998 行
+
+| 表 | 载体 | 行数 | 列数 | 权威列名数 |
+|---|---|---|---|---|
+| `chgis_tmpl_28apr_xls_e255f902_fa4c1c4d` | xls | 2407 | 23 | 23 |
+| `chgis_tmpl_28apr_xls_u5f_0603_7779403f` | xls | 2407 | 23 | 23 |
+| `china_chron_fields_xls_d2e20aa4_fd87fc89` | xls | 20 | 2 | 2 |
+| `china_chron_xls_u5f_3b64_7ed45e0b` | xls | 677 | 20 | 20 |
+| `chinaw_master_beta_xls_u5f_1f56_f9b85183` | xls | 2403 | 159 | 159 |
+| `codebook_tibet_monasteries_20120629_xls_b101ab96_16bd6ea9` | xls | 18 | 4 | 4 |
+| `gazetteers_beta_xls_u5f_2073_076c1d8a` | xls | 962 | 10 | 10 |
+| `majorchinaperiods_lex_2015_12_21_ods_a1f4c030_d302b588` | ods | 52 | 13 | 13 |
+| `manshu_index_stanford_links_ods_eadb680d_870a6cfb` | ods | 60 | 10 | 10 |
+| `manshu_index_stanford_links_xlsx_u5f_550f_f3865b75` | xlsx | 60 | 10 | 10 |
+| `minggarrisonssheet_29jan08_xls_u5f_04e2_564b329b` | xls | 375 | 11 | 11 |
+| `minggarrisonssheet_29jan08_xls_u5f_0e26_6517db9f` | xls | 772 | 14 | 14 |
+| `ngia_dsg_codes_2017_03_15_ods_b18efa3f_6bd60cdd` | ods | 631 | 5 | 5 |
+| `thdl_admareas_rev022401_xls_u5f_022a_b8028baf` | xls | 165 | 21 | 21 |
+| `tib19pdb_orig_xls_u5f_7f99_c8e24baa` | xls | 555 | 20 | 20 |
+| `u5f_1999_gb_pop_uce_xls_u5f_002a_a3451e8d` | xls | 2360 | 6 | 6 |
+| `v3_ts_cnty_pts_gb_txt_d2cda36a_6e6d7b4b` | tsv | 2812 | 24 | 24 |
+| `v4_1911_twn_pts_gbk_txt_u5f_2927_f1d47118` | tsv | 38599 | 30 | 30 |
+| `v4_1911_twn_pts_txt_u5f_657b_39e8ffc5` | tsv | 38599 | 29 | 29 |
+| `v4_data_dictionary_xlsx_dd751b18_325ff1b7` | xlsx | 64 | 3 | 3 |
+| `v4_feature_types_xlsx_u5f_8d81_a853be95` | xlsx | 62 | 8 | 8 |
+| `v4_time_cnty_pts_gbk_txt_dda42ad6_9b27ac84` | tsv | 4891 | 25 | 25 |
+| `v4_time_cnty_pts_txt_u5f_8096_ecca25ba` | tsv | 5004 | 23 | 23 |
+| `xtra_change_types_xlsx_u5f_7fad_086fafbf` | xlsx | 25 | 3 | 3 |
+| `xtra_contributors_xlsx_u5f_9756_16d8f600` | xlsx | 5 | 3 | 3 |
+| `xtra_date_rules_xlsx_df2b9f5f_71d63aa1` | xlsx | 7 | 3 | 3 |
+| `xtra_geo_source_xlsx_e9c83d99_9d82ba50` | xlsx | 6 | 3 | 3 |
+
+载体分布：xls 12 / xlsx 7 / ods 3 / tsv 5
+
+**列名全部取自 `object-mapping.json` 的 `fields[].target_name`，无一处自造。**
+30 张表（含 3 个待裁）的权威列名数与其列数全部吻合，0 处不匹配。
+
+---
+## 五、正式装载命令（按 harv 129 表 / 383,019 行基线）
+
+```bash
+# 前置：确认 NULL 标记所需的服务端设置
+docker exec -i pg32b psql -U postgres -d xiangrugu -At -c 'SHOW standard_conforming_strings'
+# 期望：on   若为 off 则 '\N' 也会退化为 N，必须停手
+
+# 建表（列名来自合同，此处以一张为例）
+docker exec -i pg32b psql -U postgres -d xiangrugu -v ON_ERROR_STOP=1 <<'SQL'
+SET ROLE xiangrugu_loader;
+CREATE TABLE harv.<table> (c1 text, c2 text, ...);
+SQL
+
+# 装载：NULL 标记不带 E 前缀
+docker exec -i pg32b psql -U postgres -d xiangrugu -v ON_ERROR_STOP=1 <<SQL
+SET ROLE xiangrugu_loader;
+\copy harv.<table> FROM stdin WITH (FORMAT text, DELIMITER E'\t', NULL '\N')
+SQL
+# payload 由 stdin 送入，见 iso-load.py
+
+# 装载后必须复核
+docker exec -i pg32b psql -U postgres -d xiangrugu -At -c '
+  SELECT count(*) FROM harv.<table>'
+```
+
+**关键参数**：`NULL '\N'`，不带 `E`。这一处若写成 `NULL E'\N'`，所有内容为 `N`
+的字段会被读成 NULL，而行数与列数校验依然全部通过。
+
+---
+## 六、生产只读预检（装载前，两次一致）
+
+```
+schema 表数    cbdb 78  /  harv 129  /  chgis 3  /  public 2
+harv 精确行数  383,019
+chgis 精确行数 3,507
+harv oid 范围  490097 .. 492960
+harv 所有者    129/129  xiangrugu_loader
+本批表名冲突   0 of 27 已存在于生产 harv
+```
+
+---
+## 七、待裁（不阻断本批，未装载）
+
+```
+nima_feat_desig_txt_b283b7f1_16d6ab6c              641 行
+v3_ts_cnty_pts_utf_txt_a829f952_7b3cf198         2,812 行
+v4_time_cnty_pts_utf_txt_u5f_75a6_f52848b7       4,891 行
+                                                 -------
+                                                 8,344 行
+```
+
+留证位置：原字段、原字节、记录位置见上一批交付文档。
+
+### 新增待裁：单字符 `N` 的语义
+
+```
+观察：chinaw_master_beta_xls 2,709 个、thdl_admareas 316 个单字符 'N'
+      chinaw_master_beta 中分布在 14 列：
+      [70,78,79,86,87,91,95,103,104,111,112,116,128,129]
+      thdl_admareas 中分布在 2 列：[13,17]
+本批：按字符串原样装载
+待裁：'N' 是否为缺失值标记 —— 需用 chinawbeta_field_definitions 的 159 列定义佐证
+```
+
+---
+## 八、本盒验证脚本的 4 次错误（记录）
+
+| # | 错误 | 后果 |
+|---|---|---|
+| 1 | `dump_cells` key 用 `col:row`，payload 用 `row:col` | 首轮全部对不上 |
+| 2 | 重装后把"before"当基准，但表已重装过 | 报"0 处变化、2,709 处意外 N"，自相矛盾 |
+| 3 | `ORDER BY ctid` 但 SELECT `ctid::text`，按文本字典序排 | 误判 page 顺序异常 |
+| 4 | 用 c1 做行身份，但 thdl 表 c1 只有 6 个不同值 | 316 个里误报 306 个 |
+
+每一次都先查数据真值再改脚本，未据错误结论改动数据。
+最终采用的**逐列多重集比对**不依赖行序、不依赖行身份、不依赖快照时序。
+
+另有一处判断错误：首次扫描 TSV 用 `str.split(',')` 得出"源数据有漏引号"，
+若据此按权威列数截断就会丢掉 `41,376` 这个值。字节级复查后确认为假警报。
+
+---

@@ -1,0 +1,74 @@
+[
+ {
+  "name": "chgis_tmpl_28apr_xls_e255f902_fa4c1c4d",
+  "chain": "harvard-full/doi_10_7910/DVN/HIMIVE/V3_Data_Archive.zip!shapefiles/chgis_tmpl_pts_utf.ZIP/CHGIS_TMPL_28apr.xls",
+  "sheet": "temples_mainA_21aprJOIN",
+  "ncols": 23
+ },
+ {
+  "name": "chgis_tmpl_28apr_xls_u5f_0603_7779403f",
+  "chain": "harvard-full/doi_10_7910/DVN/PDGOZ0/V4_Data_Archive.zip!shapefiles/v4_buddhist_pts_utf.zip/CHGIS_TMPL_28apr.xls",
+  "sheet": "temples_mainA_21aprJOIN",
+  "ncols": 23
+ },
+ {
+  "name": "china_chron_fields_xls_d2e20aa4_fd87fc89",
+  "chain": "chgis-v6/China_Periods_ReignDates.zip!china_chron/china_chron_fields.xls",
+  "sheet": "Sheet1",
+  "ncols": 2
+ },
+ {
+  "name": "china_chron_xls_u5f_3b64_7ed45e0b",
+  "chain": "chgis-v6/China_Periods_ReignDates.zip!china_chron/china_chron.xls",
+  "sheet": "Nian_hao_strip3",
+  "ncols": 20
+ },
+ {
+  "name": "chinaw_master_beta_xls_u5f_1f56_f9b85183",
+  "chain": "harvard-full/doi_10_7910/DVN/PDGOZ0/V4_Data_Archive.zip!KML/ChinaW_KML_utf.zip/ChinaW.Master.Beta.xls",
+  "sheet": "ChinaW",
+  "ncols": 159
+ },
+ {
+  "name": "codebook_tibet_monasteries_20120629_xls_b101ab96_16bd6ea9",
+  "chain": "harvard-full/doi_10_7910/DVN/W6PFXR/Tibet_Monasteries_TBRC_V1_2013.zip!CodeBook_Tibet_Monasteries_20120629.xls",
+  "sheet": "Sheet1",
+  "ncols": 4
+ },
+ {
+  "name": "gazetteers_beta_xls_u5f_2073_076c1d8a",
+  "chain": "harvard-full/doi_10_7910/DVN/PDGOZ0/V4_Data_Archive.zip!KML/ChinaW_KML_utf.zip/Gazetteers.Beta.xls",
+  "sheet": "TEMP1",
+  "ncols": 10
+ },
+ {
+  "name": "minggarrisonssheet_29jan08_xls_u5f_04e2_564b329b",
+  "chain": "harvard-full/doi_10_7910/DVN/PDGOZ0/V4_Data_Archive.zip!KML/ming_garrisons_KML.zip/MingGarrisonsSheet_29jan08.xls",
+  "sheet": "Sheet2",
+  "ncols": 11
+ },
+ {
+  "name": "minggarrisonssheet_29jan08_xls_u5f_0e26_6517db9f",
+  "chain": "harvard-full/doi_10_7910/DVN/PDGOZ0/V4_Data_Archive.zip!KML/ming_garrisons_KML.zip/MingGarrisonsSheet_29jan08.xls",
+  "sheet": "Sheet1",
+  "ncols": 14
+ },
+ {
+  "name": "thdl_admareas_rev022401_xls_u5f_022a_b8028baf",
+  "chain": "harvard-full/doi_10_7910/DVN/PRCLTU/THDL_ADMareas_rev022401.xls",
+  "sheet": "THDL_ADMareas",
+  "ncols": 21
+ },
+ {
+  "name": "tib19pdb_orig_xls_u5f_7f99_c8e24baa",
+  "chain": "harvard-full/doi_10_7910/DVN/ELTD3L/RAS_1900_pdb2_gis.ZIP!Tib19pdb_orig.xls",
+  "sheet": "Tib19pdb_orig",
+  "ncols": 20
+ },
+ {
+  "name": "u5f_1999_gb_pop_uce_xls_u5f_002a_a3451e8d",
+  "chain": "harvard-full/doi_10_7910/DVN/EOH3FV/1999_gb_pop_uce.xls",
+  "sheet": "adm3",
+  "ncols": 6
+ }
+]

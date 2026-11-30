@@ -1,0 +1,37 @@
+[
+ {
+  "name": "v3_ts_cnty_pts_gb_txt_d2cda36a_6e6d7b4b",
+  "rows": 2812,
+  "cols": 24,
+  "authority": 2812,
+  "path": "/work/out/tsv-payloads/v3_ts_cnty_pts_gb_txt_d2cda36a_6e6d7b4b.payload.tsv"
+ },
+ {
+  "name": "v4_1911_twn_pts_gbk_txt_u5f_2927_f1d47118",
+  "rows": 38599,
+  "cols": 30,
+  "authority": 38599,
+  "path": "/work/out/tsv-payloads/v4_1911_twn_pts_gbk_txt_u5f_2927_f1d47118.payload.tsv"
+ },
+ {
+  "name": "v4_1911_twn_pts_txt_u5f_657b_39e8ffc5",
+  "rows": 38599,
+  "cols": 29,
+  "authority": 38599,
+  "path": "/work/out/tsv-payloads/v4_1911_twn_pts_txt_u5f_657b_39e8ffc5.payload.tsv"
+ },
+ {
+  "name": "v4_time_cnty_pts_gbk_txt_dda42ad6_9b27ac84",
+  "rows": 4891,
+  "cols": 25,
+  "authority": 4891,
+  "path": "/work/out/tsv-payloads/v4_time_cnty_pts_gbk_txt_dda42ad6_9b27ac84.payload.tsv"
+ },
+ {
+  "name": "v4_time_cnty_pts_txt_u5f_8096_ecca25ba",
+  "rows": 5004,
+  "cols": 23,
+  "authority": 5004,
+  "path": "/work/out/tsv-payloads/v4_time_cnty_pts_txt_u5f_8096_ecca25ba.payload.tsv"
+ }
+]

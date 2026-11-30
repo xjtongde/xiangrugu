@@ -28,6 +28,7 @@ SAFETY MODEL
 * Row counts must be 4/4/6 BEFORE commit, otherwise rollback.
 * Never creates the schema: it reuses the pre-built `cbdb`.
 """
+import base64
 import hashlib
 import json
 import os
@@ -117,6 +118,63 @@ def canon_digest(schema_obj, rows, cols, count):
     h.update(trailer_bytes(count))
     return h.hexdigest()
 
+
+
+def readback_rows(session, e, tb):
+    """Exact values via json_agg -> in-database base64 -> strip/join -> json.loads.
+
+    Same transport as text-instance-9817 (proven there): base64 is computed INSIDE
+    PostgreSQL, so psql --csv cannot re-quote it and psql's ~76-char soft wrapping is
+    repaired by stripping each physical line before joining. Four value classes stay
+    distinct because JSON has separate types: SQL NULL -> None, "" -> "", text -> str,
+    bigint -> int. The earlier CSV route collapsed NULL and "" into the same empty
+    field, which silently turned empty c_notes in KIN_DATA into NULLs.
+
+    ORDER BY is omitted when the source declares no primary key (it would render as
+    `ORDER BY )`, a syntax error). The digest sorts encoded frames, so it does not
+    depend on row order; ordering here is for human-readable output only.
+    """
+    cols = e["columns"]
+    for i, c in enumerate(cols):
+        if c.get("source_ordinal") is not None and c["source_ordinal"] != i:
+            fail(f"column_ordinal_not_positional[{tb}]: index {i} carries "
+                 f"source_ordinal {c['source_ordinal']}")
+    rel = qrel(e["target_schema"], tb, "readback")
+    expr = "json_build_array(%s)" % ", ".join('"%s"' % c["target_column"] for c in cols)
+    pkc = e["primary_key"]["columns_in_order"]
+    order = (" ORDER BY " + ", ".join('"%s"' % c for c in pkc)) if pkc else ""
+    sql = ("SELECT encode(convert_to(j::text, 'UTF8'), 'base64') FROM ("
+           "SELECT json_agg(%s%s) AS j FROM %s) t" % (expr, order, rel))
+    raw = session.query_csv(sql)
+    stream = "".join(ln.strip() for ln in raw.split("\n"))
+    if len(stream) >= 2 and stream.startswith('"') and stream.endswith('"'):
+        stream = stream[1:-1]
+    elif '"' in stream:
+        fail(f"readback_transport[{tb}]: unexpected quote in base64")
+    if stream.strip() in ("", "null"):
+        return []
+    rows = json.loads(base64.b64decode(stream).decode("utf-8"))
+    out = []
+    for n, r in enumerate(rows):
+        if len(r) != len(cols):
+            fail(f"readback_column_count[{tb}]: row {n} has {len(r)} columns, "
+                 f"expected {len(cols)}")
+        v = []
+        for x, c in zip(r, cols):
+            if x is None:
+                v.append(None)
+            elif c["pg_type"] == "bigint":
+                if type(x) is not int:
+                    fail(f"readback_type[{tb}]: column {c['target_column']} expected "
+                         f"bigint, got {type(x).__name__}")
+                v.append(x)
+            else:
+                if type(x) is not str:
+                    fail(f"readback_type[{tb}]: column {c['target_column']} expected "
+                         f"text, got {type(x).__name__}")
+                v.append(x)
+        out.append(tuple(v))
+    return out
 
 def main():
     case = sys.argv[1] if len(sys.argv) > 1 else "A"
@@ -233,26 +291,13 @@ def main():
             detail[t] = {"present": False}
             ok = False
             continue
-        rel = qrel(e["target_schema"], tb, "readback")
-        sel = ", ".join('"%s"' % c["target_column"] for c in e["columns"])
-        rows = r.query_rows("SELECT %s FROM %s" % (sel, rel))
+        vals = readback_rows(r, e, tb)
         cols = tuple(UnorderedColumn(source_ordinal=i, column_key=c["column_identity"],
                                      pg_type=c["pg_type"], allow_null_value=c["nullable"])
                      for i, c in enumerate(e["columns"]))
         sch = UnorderedSchema(source_object_id=e["source_object_id"], columns=cols)
-        vals = []
-        for row in rows:
-            v = []
-            for i, c in enumerate(e["columns"]):
-                x = row[i] if i < len(row) else ""
-                if x == "" or x is None:
-                    v.append(None)
-                elif c["pg_type"] == "bigint":
-                    v.append(int(x))
-                else:
-                    v.append(x)
-            vals.append(tuple(v))
         dig = canon_digest(sch, vals, e["columns"], len(vals))
+        rows = vals
         match = dig == ADJUDICATED[t]
         pk = r.query_csv("SELECT a.attname FROM pg_index i JOIN pg_attribute a "
                          "ON a.attrelid=i.indrelid AND a.attnum=ANY(i.indkey) "

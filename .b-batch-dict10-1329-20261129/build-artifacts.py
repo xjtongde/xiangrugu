@@ -74,6 +74,17 @@ def load_mapping():
     return json.loads(raw)
 
 
+def esc(s):
+    """Escape the bytes that would otherwise break the line-oriented TSV.
+
+    The backslash must be escaped FIRST and by itself: COPY text format treats it as
+    its own escape character, so a value ending in a literal backslash would swallow
+    the following TAB and be read as a shorter row (ALTNAME_DATA rowid 114308).
+    """
+    return (s.replace("\\", "\\\\").replace("\t", "\\t")
+             .replace("\n", "\\n").replace("\r", "\\r"))
+
+
 def main():
     mp = load_mapping()
     ents = {}
@@ -126,7 +137,12 @@ def main():
             for v in r:
                 if v is None: cells.append("\\N")
                 elif isinstance(v, bool): cells.append("1" if v else "0")
-                else: cells.append(str(v))
+                else:
+                    s = str(v)
+                    # TAB/CR/LF are escaped so the line-oriented payload cannot be
+                    # broken by a control character inside a value; a value that is
+                    # literally backslash+N must not be read back as NULL.
+                    cells.append("\\\\N" if s == "\\N" else esc(s))
             lines.append("\t".join(cells))
         payload = (("\n".join(lines) + "\n").encode("utf-8") if lines else b"")
         (OUT / ("%s.payload.tsv" % t)).write_bytes(payload)

@@ -6,6 +6,17 @@ its order is code, desc_chn, desc -- not code, desc, desc_chn.
 """
 import sqlite3, hashlib, json, pathlib, sys
 
+def esc(s):
+    """Escape the bytes that would otherwise break the line-oriented TSV.
+
+    The backslash must be escaped FIRST and by itself: COPY text format treats it as
+    its own escape character, so a value ending in a literal backslash would swallow
+    the following TAB and be read as a shorter row (ALTNAME_DATA rowid 114308).
+    """
+    return (s.replace("\\", "\\\\").replace("\t", "\\t")
+             .replace("\n", "\\n").replace("\r", "\\r"))
+
+
 SRC = "file:/src/harvard/cbdb/cbdb_20260919.sqlite3?mode=ro&immutable=1"
 MAP = "/tmp/mapping.json"
 OUT = pathlib.Path("/data/var/b-batch/dict10")
@@ -66,7 +77,9 @@ for e in sorted(ents, key=lambda x: x["source_object_name"]):
         for v in r:
             if v is None: cells.append("\\N")
             elif isinstance(v, bool): cells.append("1" if v else "0")
-            else: cells.append(str(v))
+            else:
+                s = str(v)
+                cells.append("\\\\N" if s == "\\N" else esc(s))
         lines.append("\t".join(cells))
     data = ("\n".join(lines) + "\n").encode("utf-8") if lines else b""
     pf = OUT / f"{t}.payload.tsv"

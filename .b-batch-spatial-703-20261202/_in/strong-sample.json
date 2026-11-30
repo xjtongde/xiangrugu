@@ -1,0 +1,482 @@
+{
+ "big5": [
+  {
+   "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___003e5d67",
+   "fields": [
+    {
+     "field": "H_UNICODE_",
+     "text": "大理"
+    },
+    {
+     "field": "H_UNICODE_",
+     "text": "吐蕃諸部"
+    },
+    {
+     "field": "H_UNICODE_",
+     "text": "黑汗"
+    },
+    {
+     "field": "H_UNICODE_",
+     "text": "于闐"
+    },
+    {
+     "field": "H_UNICODE_",
+     "text": "西州回鵠"
+    }
+   ]
+  },
+  {
+   "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___0048c33c",
+   "fields": [
+    {
+     "field": "H_UNICODE_",
+     "text": "富順監"
+    },
+    {
+     "field": "H_SUP_CHPV",
+     "text": "宋代"
+    },
+    {
+     "field": "H_CHINPROV",
+     "text": "梓州路"
+    },
+    {
+     "field": "H_UNICODE_",
+     "text": "梓州"
+    },
+    {
+     "field": "H_UNICODE_",
+     "text": "遂州"
+    }
+   ]
+  },
+  {
+   "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___00a0ccea",
+   "fields": [
+    {
+     "field": "H_UNICODE_",
+     "text": "湖廣行省"
+    },
+    {
+     "field": "H_SUP_CHPV",
+     "text": "元代"
+    },
+    {
+     "field": "H_CHINPROV",
+     "text": "湖廣"
+    }
+   ]
+  },
+  {
+   "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___02b6937a",
+   "fields": [
+    {
+     "field": "H_UNICODE_",
+     "text": "朵豁剌惕"
+    },
+    {
+     "field": "H_SUP_CHPV",
+     "text": "明代"
+    }
+   ]
+  },
+  {
+   "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___0440c906",
+   "fields": [
+    {
+     "field": "H_UNICODE_",
+     "text": "荊門州"
+    },
+    {
+     "field": "H_SUP_CHPV",
+     "text": "元代"
+    },
+    {
+     "field": "H_CHINPROV",
+     "text": "河南"
+    },
+    {
+     "field": "H_CHIN_DPR",
+     "text": "荊門"
+    },
+    {
+     "field": "H_UNICODE_",
+     "text": "南陽府"
+    }
+   ]
+  },
+  {
+   "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___049f57cf",
+   "fields": [
+    {
+     "field": "H_UNICODE_",
+     "text": "濟南王部"
+    },
+    {
+     "field": "H_SUP_CHPV",
+     "text": "元代"
+    },
+    {
+     "field": "H_CHINPROV",
+     "text": "嶺北"
+    },
+    {
+     "field": "H_CHINCIR",
+     "text": "濟南"
+    },
+    {
+     "field": "H_UNICODE_",
+     "text": "稱海宣慰使司"
+    }
+   ]
+  },
+  {
+   "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___0511b571",
+   "fields": [
+    {
+     "field": "CHARACTER_",
+     "text": "辛集市"
+    },
+    {
+     "field": "H_UNICODE_",
+     "text": "朿鹿"
+    },
+    {
+     "field": "H_SUP_CHPV",
+     "text": "金代"
+    },
+    {
+     "field": "H_CHINPROV",
+     "text": "河北東路"
+    },
+    {
+     "field": "H_CHIN_PRF",
+     "text": "深州"
+    }
+   ]
+  },
+  {
+   "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___05959c2b",
+   "fields": [
+    {
+     "field": "NAME_RUS",
+     "text": "鍊麧錪"
+    },
+    {
+     "field": "NAME_RUS",
+     "text": "秜罾鵰-飹錵"
+    },
+    {
+     "field": "NAME_RUS",
+     "text": "欄骫噊-鶇蠉罾"
+    },
+    {
+     "field": "NAME_RUS",
+     "text": "燥-膧錪"
+    },
+    {
+     "field": "NAME_RUS",
+     "text": "郟-覷贄鳧"
+    }
+   ]
+  },
+  {
+   "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___05ac3c65",
+   "fields": [
+    {
+     "field": "CHARACTER_",
+     "text": "昌平縣"
+    },
+    {
+     "field": "CAPITAL_CH",
+     "text": "昌平鎮"
+    },
+    {
+     "field": "H_UNICODE_",
+     "text": "昌平"
+    },
+    {
+     "field": "H_SUP_CHPV",
+     "text": "唐代"
+    },
+    {
+     "field": "H_CHINPROV",
+     "text": "河北"
+    }
+   ]
+  },
+  {
+   "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___05aecda5",
+   "fields": [
+    {
+     "field": "CHARACTER_",
+     "text": "拉撒市"
+    },
+    {
+     "field": "H_UNICODE_",
+     "text": "吐蕃諸部"
+    },
+    {
+     "field": "CHINP090PV",
+     "text": "西藏"
+    },
+    {
+     "field": "P90PRFCHIN",
+     "text": "拉薩"
+    }
+   ]
+  }
+ ],
+ "gb18030": [
+  {
+   "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___000f0f89",
+   "fields": [
+    {
+     "field": "CNTY_CH",
+     "text": "崇明县"
+    },
+    {
+     "field": "CNTY_CH",
+     "text": "上海市宝山区"
+    },
+    {
+     "field": "CNTY_CH",
+     "text": "嘉定县"
+    },
+    {
+     "field": "CNTY_CH",
+     "text": "川沙县"
+    },
+    {
+     "field": "CNTY_CH",
+     "text": "上海市杨浦区"
+    }
+   ]
+  },
+  {
+   "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___011afb6c",
+   "fields": [
+    {
+     "field": "NAME_CH",
+     "text": "福建经略使"
+    },
+    {
+     "field": "NAME_FT",
+     "text": "福建經略使"
+    },
+    {
+     "field": "PRES_LOC",
+     "text": "福建省福州市老城"
+    },
+    {
+     "field": "TYPE_CH",
+     "text": "方镇"
+    },
+    {
+     "field": "COMPILER",
+     "text": "张修桂"
+    }
+   ]
+  },
+  {
+   "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___01a125d0",
+   "fields": [
+    {
+     "field": "NAME_CH",
+     "text": "盐城县"
+    },
+    {
+     "field": "NAME_FT",
+     "text": "鹽城縣"
+    },
+    {
+     "field": "PRES_LOC",
+     "text": "江苏盐城市治"
+    },
+    {
+     "field": "TYPE_CH",
+     "text": "县"
+    },
+    {
+     "field": "LEV1_CH",
+     "text": "江苏"
+    }
+   ]
+  },
+  {
+   "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___07baa84a",
+   "fields": [
+    {
+     "field": "FULL_NAME",
+     "text": "Xil黨ua Shan"
+    },
+    {
+     "field": "FULL_NAME",
+     "text": "L黡ao Zui"
+    },
+    {
+     "field": "FULL_NAME",
+     "text": "Dongl黨ua Shan"
+    },
+    {
+     "field": "FULL_NAME",
+     "text": "Y黙n-pao Shan"
+    },
+    {
+     "field": "FULL_NAME",
+     "text": "Ta-y黙n Shan"
+    }
+   ]
+  },
+  {
+   "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___08625ecf",
+   "fields": [
+    {
+     "field": "NAME_CH",
+     "text": "西藏"
+    },
+    {
+     "field": "DYN_CH",
+     "text": "清朝"
+    },
+    {
+     "field": "GEOCOMPER",
+     "text": "傅林祥/余慰"
+    },
+    {
+     "field": "CHECKER",
+     "text": "邹逸麟"
+    },
+    {
+     "field": "NAME_CH",
+     "text": "青海"
+    }
+   ]
+  },
+  {
+   "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___08dbddc7",
+   "fields": [
+    {
+     "field": "CNTY_CH",
+     "text": "天镇县"
+    },
+    {
+     "field": "NAME",
+     "text": "Hs黙n-chia-t'a"
+    },
+    {
+     "field": "NAME",
+     "text": "Hs黙n-chia-ko-t'a"
+    },
+    {
+     "field": "CNTY_CH",
+     "text": "阳高县"
+    },
+    {
+     "field": "CNTY_CH",
+     "text": "大同市市辖区"
+    }
+   ]
+  },
+  {
+   "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___0c812c68",
+   "fields": [
+    {
+     "field": "NAME_CH",
+     "text": "直隶"
+    },
+    {
+     "field": "NAME_FT",
+     "text": "直隸"
+    },
+    {
+     "field": "PRES_LOC",
+     "text": "北京市区"
+    },
+    {
+     "field": "TYPE_CH",
+     "text": "省"
+    },
+    {
+     "field": "DYN_CH",
+     "text": "清朝"
+    }
+   ]
+  },
+  {
+   "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___0da6d536",
+   "fields": [
+    {
+     "field": "CNTY_CH",
+     "text": "林县"
+    },
+    {
+     "field": "CNTY_CH",
+     "text": "安阳县"
+    },
+    {
+     "field": "CNTY_CH",
+     "text": "南乐县"
+    },
+    {
+     "field": "CNTY_CH",
+     "text": "台前县"
+    },
+    {
+     "field": "NAME",
+     "text": "K'o-ch'黙n"
+    }
+   ]
+  },
+  {
+   "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___0fceea1f",
+   "fields": [
+    {
+     "field": "NAME_CH",
+     "text": "裴子岩镇"
+    },
+    {
+     "field": "NAME_FT",
+     "text": "裴子巖鎮"
+    },
+    {
+     "field": "TYPE_CH",
+     "text": "村镇"
+    },
+    {
+     "field": "DYN_CH",
+     "text": "清朝"
+    },
+    {
+     "field": "LEN1_CH",
+     "text": "直隶"
+    }
+   ]
+  },
+  {
+   "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___1319d24e",
+   "fields": [
+    {
+     "field": "NAME_CH",
+     "text": "义兴郡"
+    },
+    {
+     "field": "NAME_FT",
+     "text": "義興郡"
+    },
+    {
+     "field": "TYPE_CH",
+     "text": "郡"
+    },
+    {
+     "field": "COMPILER",
+     "text": "邹逸麟"
+    },
+    {
+     "field": "GEOCOMP",
+     "text": "满志敏"
+    }
+   ]
+  }
+ ]
+}

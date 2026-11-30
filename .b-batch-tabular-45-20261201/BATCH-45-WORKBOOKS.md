@@ -75,6 +75,24 @@ xls 15 / ods 3 / tsv 13 / xlsx 13 / csv 1
 第二项的来源是 `shapefiles/ChinaW_pts_gbk.zip/`，已装项来自 `KML/ChinaW_KML_utf.zip/`，
 两者源字节完全相同。它原被列为 bom=None 待裁对象；判定为镜像后该待裁项消解。
 
+### 账目闭环
+
+`merge-decisions.json` 最初写在 `71ba` 镜像判定**之前**，当时 `71ba` 被记为 `kind=single`
+并留在 `final` 里当作可装，而 `mirror_of_loaded` 只有 `d5ee0bcc` 一条。这使
+`final 31 + dropped 13 + mirror_of_loaded 1 = 45` 在算术上仍等于 45，但**分类是错的**：
+一个已判定不装的对象挂在了「可装」数组里。
+
+修正后该文件带显式闭环字段：
+
+```
+final_loadable        30
+dropped_internal_mirror 13
+mirror_of_loaded       2
+total                 45   closed = true
+```
+
+45 个对象每个恰好落在三个处置之一，不存在只靠人读差集才能发现的遗漏。
+
 ## 四、22 个工作簿：隔离装载结果
 
 隔离实例 `xrg-iso-tab45-pg`（127.0.0.1:5442，postgres:18-bookworm，PG 18.4，UTF8），
@@ -193,7 +211,51 @@ harv 所有者  129/129 xiangrugu_loader
 本批 22 表名在 harv 无冲突
 ```
 
-## 九、未完成 / 待裁
+## 九、待裁条目：manshu ods/xlsx 的跨载体差异
+
+```
+对象：manshu_index_stanford_links  ods (30d483d810aa63fe…) / xlsx (4501179ae4e9ad09…)
+差异 1：行序不同
+        ods  物理前 5 行 c1: 121 122 105 103 118
+        xlsx 物理前 5 行 c1:  89  90  91  92  93
+差异 2：浮点文本表示精度不同
+        ods 46.6666  →  xlsx 46.666600000000003
+        ods 40.666   →  xlsx 40.665999999999997
+        c7 差异 38 行、c8 差异 42 行
+数值语义：四舍五入到 4 位后双向 EXCEPT = 0/0，数值集合完全一致
+本批处置：两者独立装载，不合并（已裁定）
+待裁：跨载体比对时以哪个浮点表示为准？是否需要统一口径？
+```
+
+**旧证据缺口**：`carrier_compare.json` 对 manshu 只记了 `row_order_differs: true`，
+**没有记浮点表示差异**。仅凭该字段会得出「只是行序不同」的结论，遗漏 c7/c8 的值文本
+差异。后续跨载体比对应补记 `float_format_differs` 字段。
+
+## 十、ODS 行重复截断的可核验证据
+
+截断逻辑存在误删有值行的风险，故独立取证（`trunc-proof.py`，只读源件）：
+
+| 文件 | XML 行元素 | 展开前总行数 | repeat>1 且非空白的元素 | 被截断元素 | 截断后行数 |
+|---|---|---|---|---|---|
+| majorchinaperiods | 55 | **1,048,576** | **0** | 1（elem 53） | 4,150 |
+| ngia_dsg | 632 | 632 | **0** | 0 | 632 |
+| manshu_ods | 61 | 61 | **0** | 0 | 61 |
+
+被截断的唯一元素，逐属性：
+
+```
+elem 53:  number-rows-repeated = 1048522  ->  截为 4096
+          blank = True
+          first cell value-type = None      （无 value-type，即无值）
+          first cell text       = ''        （空）
+          rows dropped by cap   = 1044426   全部空白
+```
+
+**三个 ODS 中「repeat>1 且非空白」的行元素数量均为 0**，因此截断分支不可能命中任何
+有值行；唯一实际被截断的元素是无 value-type、无文本的尾部 padding。
+`ngia_dsg` 与 `manshu_ods` 的截断计数为 0，未触发该分支。
+
+## 十一、未完成 / 待裁
 
 - **tsv 5 个可装未装**（本盒时间配额用于工作簿）：`v3_ts_cnty_pts_gb`、
   `v4_1911_twn_pts_gbk`、`v4_1911_twn_pts`、`v4_time_cnty_pts_gbk`、`v4_time_cnty_pts`。

@@ -1,0 +1,3 @@
+# The working directory holds per-object build payloads and psql output; it is regenerated
+# on every run and says nothing that the committed evidence files do not already record.
+work/

@@ -1,0 +1,6851 @@
+[
+ {
+  "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___e575b8df",
+  "geom": "geometry(LineString)",
+  "records": 186130,
+  "parts_dist": {
+   "1": 186130
+  },
+  "multi_records": 0,
+  "max_parts": 1
+ },
+ {
+  "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___d9e16f24",
+  "geom": "geometry(Polygon)",
+  "records": 1498,
+  "parts_dist": {
+   "1": 1411,
+   "2": 37,
+   "3": 13,
+   "4": 4,
+   "5": 3,
+   "6": 4,
+   "7": 3,
+   "8": 1,
+   "9": 3,
+   "10": 1,
+   "12": 1,
+   "13": 2,
+   "14": 3,
+   "15": 2,
+   "16": 1,
+   "19": 1,
+   "23": 1,
+   "24": 1,
+   "29": 1,
+   "32": 2,
+   "41": 1,
+   "66": 1,
+   "81": 1
+  },
+  "multi_records": 87,
+  "max_parts": 81
+ },
+ {
+  "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___de6d0a2c",
+  "geom": "geometry(Polygon)",
+  "records": 339,
+  "parts_dist": {
+   "1": 286,
+   "2": 25,
+   "3": 4,
+   "4": 4,
+   "5": 1,
+   "6": 1,
+   "8": 3,
+   "9": 1,
+   "10": 1,
+   "14": 2,
+   "17": 1,
+   "20": 1,
+   "22": 1,
+   "29": 1,
+   "32": 1,
+   "41": 1,
+   "44": 1,
+   "53": 1,
+   "68": 1,
+   "74": 1,
+   "106": 1
+  },
+  "multi_records": 53,
+  "max_parts": 106
+ },
+ {
+  "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___0d350a53",
+  "geom": "geometry(Polygon)",
+  "records": 1,
+  "parts_dist": {
+   "5": 1
+  },
+  "multi_records": 1,
+  "max_parts": 5
+ },
+ {
+  "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___9047446b",
+  "geom": "geometry(Polygon)",
+  "records": 1,
+  "parts_dist": {
+   "62": 1
+  },
+  "multi_records": 1,
+  "max_parts": 62
+ },
+ {
+  "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___135eec69",
+  "geom": "geometry(Polygon)",
+  "records": 1,
+  "parts_dist": {
+   "1": 1
+  },
+  "multi_records": 0,
+  "max_parts": 1
+ },
+ {
+  "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___24ac67e6",
+  "geom": "geometry(Polygon)",
+  "records": 1,
+  "parts_dist": {
+   "27": 1
+  },
+  "multi_records": 1,
+  "max_parts": 27
+ },
+ {
+  "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___34b7c6f8",
+  "geom": "geometry(Polygon)",
+  "records": 1,
+  "parts_dist": {
+   "32": 1
+  },
+  "multi_records": 1,
+  "max_parts": 32
+ },
+ {
+  "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___3e6d680c",
+  "geom": "geometry(Polygon)",
+  "records": 1,
+  "parts_dist": {
+   "289": 1
+  },
+  "multi_records": 1,
+  "max_parts": 289
+ },
+ {
+  "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___5dc0b4a3",
+  "geom": "geometry(Polygon)",
+  "records": 1,
+  "parts_dist": {
+   "2": 1
+  },
+  "multi_records": 1,
+  "max_parts": 2
+ },
+ {
+  "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___d37b3a3b",
+  "geom": "geometry(Polygon)",
+  "records": 1,
+  "parts_dist": {
+   "173": 1
+  },
+  "multi_records": 1,
+  "max_parts": 173
+ },
+ {
+  "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___ada45ad4",
+  "geom": "geometry(Polygon)",
+  "records": 1,
+  "parts_dist": {
+   "1": 1
+  },
+  "multi_records": 0,
+  "max_parts": 1
+ },
+ {
+  "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___425d2528",
+  "geom": "geometry(Polygon)",
+  "records": 1,
+  "parts_dist": {
+   "3": 1
+  },
+  "multi_records": 1,
+  "max_parts": 3
+ },
+ {
+  "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___9bff2c0b",
+  "geom": "geometry(Polygon)",
+  "records": 134,
+  "parts_dist": {
+   "1": 131,
+   "2": 3
+  },
+  "multi_records": 3,
+  "max_parts": 2
+ },
+ {
+  "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___05ac3c65",
+  "geom": "geometry(Polygon)",
+  "records": 160,
+  "parts_dist": {
+   "1": 152,
+   "2": 3,
+   "3": 1,
+   "4": 2,
+   "14": 1,
+   "41": 1
+  },
+  "multi_records": 8,
+  "max_parts": 41
+ },
+ {
+  "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___46a1bfab",
+  "geom": "geometry(Polygon)",
+  "records": 126,
+  "parts_dist": {
+   "1": 125,
+   "2": 1
+  },
+  "multi_records": 1,
+  "max_parts": 2
+ },
+ {
+  "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___807cbb2a",
+  "geom": "geometry(Polygon)",
+  "records": 206,
+  "parts_dist": {
+   "1": 197,
+   "2": 5,
+   "3": 2,
+   "5": 1,
+   "14": 1
+  },
+  "multi_records": 9,
+  "max_parts": 14
+ },
+ {
+  "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___b4dd860b",
+  "geom": "geometry(Polygon)",
+  "records": 31,
+  "parts_dist": {
+   "1": 30,
+   "32": 1
+  },
+  "multi_records": 1,
+  "max_parts": 32
+ },
+ {
+  "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___1d043dda",
+  "geom": "geometry(Polygon)",
+  "records": 259,
+  "parts_dist": {
+   "1": 231,
+   "2": 7,
+   "3": 3,
+   "5": 2,
+   "6": 2,
+   "7": 2,
+   "8": 1,
+   "9": 2,
+   "10": 1,
+   "14": 1,
+   "15": 1,
+   "16": 1,
+   "19": 1,
+   "23": 1,
+   "24": 1,
+   "32": 1,
+   "66": 1
+  },
+  "multi_records": 28,
+  "max_parts": 66
+ },
+ {
+  "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___1796f650",
+  "geom": "geometry(Polygon)",
+  "records": 174,
+  "parts_dist": {
+   "1": 167,
+   "2": 6,
+   "3": 1
+  },
+  "multi_records": 7,
+  "max_parts": 3
+ },
+ {
+  "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___41f93cd8",
+  "geom": "geometry(Polygon)",
+  "records": 191,
+  "parts_dist": {
+   "1": 162,
+   "2": 13,
+   "3": 5,
+   "4": 2,
+   "6": 2,
+   "7": 1,
+   "9": 1,
+   "12": 1,
+   "13": 2,
+   "15": 1,
+   "81": 1
+  },
+  "multi_records": 29,
+  "max_parts": 81
+ },
+ {
+  "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___6d58c393",
+  "geom": "geometry(Polygon)",
+  "records": 58,
+  "parts_dist": {
+   "1": 57,
+   "3": 1
+  },
+  "multi_records": 1,
+  "max_parts": 3
+ },
+ {
+  "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___e1af967b",
+  "geom": "geometry(Polygon)",
+  "records": 160,
+  "parts_dist": {
+   "1": 160
+  },
+  "multi_records": 0,
+  "max_parts": 1
+ },
+ {
+  "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___c33cc0ab",
+  "geom": "geometry(Polygon)",
+  "records": 1,
+  "parts_dist": {
+   "1": 1
+  },
+  "multi_records": 0,
+  "max_parts": 1
+ },
+ {
+  "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___b4919bbc",
+  "geom": "geometry(Polygon)",
+  "records": 1,
+  "parts_dist": {
+   "29": 1
+  },
+  "multi_records": 1,
+  "max_parts": 29
+ },
+ {
+  "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___49550df0",
+  "geom": "geometry(Polygon)",
+  "records": 1,
+  "parts_dist": {
+   "29": 1
+  },
+  "multi_records": 1,
+  "max_parts": 29
+ },
+ {
+  "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___38737d0b",
+  "geom": "geometry(Polygon)",
+  "records": 1,
+  "parts_dist": {
+   "1": 1
+  },
+  "multi_records": 0,
+  "max_parts": 1
+ },
+ {
+  "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___129d4dfc",
+  "geom": "geometry(Polygon)",
+  "records": 1,
+  "parts_dist": {
+   "1": 1
+  },
+  "multi_records": 0,
+  "max_parts": 1
+ },
+ {
+  "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___598b0fd8",
+  "geom": "geometry(Polygon)",
+  "records": 25,
+  "parts_dist": {
+   "1": 21,
+   "2": 4
+  },
+  "multi_records": 4,
+  "max_parts": 2
+ },
+ {
+  "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___aff51ca6",
+  "geom": "geometry(Polygon)",
+  "records": 34,
+  "parts_dist": {
+   "1": 27,
+   "2": 3,
+   "3": 1,
+   "4": 1,
+   "17": 1,
+   "41": 1
+  },
+  "multi_records": 7,
+  "max_parts": 41
+ },
+ {
+  "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___abc52e17",
+  "geom": "geometry(Polygon)",
+  "records": 21,
+  "parts_dist": {
+   "1": 20,
+   "2": 1
+  },
+  "multi_records": 1,
+  "max_parts": 2
+ },
+ {
+  "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___f2a231d8",
+  "geom": "geometry(Polygon)",
+  "records": 31,
+  "parts_dist": {
+   "1": 23,
+   "2": 5,
+   "3": 1,
+   "4": 1,
+   "20": 1
+  },
+  "multi_records": 8,
+  "max_parts": 20
+ },
+ {
+  "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___6b9187f2",
+  "geom": "geometry(Polygon)",
+  "records": 7,
+  "parts_dist": {
+   "1": 6,
+   "32": 1
+  },
+  "multi_records": 1,
+  "max_parts": 32
+ },
+ {
+  "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___fbd8cb74",
+  "geom": "geometry(Polygon)",
+  "records": 59,
+  "parts_dist": {
+   "1": 48,
+   "2": 3,
+   "3": 1,
+   "8": 1,
+   "10": 1,
+   "22": 1,
+   "44": 1,
+   "53": 1,
+   "68": 1,
+   "74": 1
+  },
+  "multi_records": 11,
+  "max_parts": 74
+ },
+ {
+  "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___9417f501",
+  "geom": "geometry(Polygon)",
+  "records": 41,
+  "parts_dist": {
+   "1": 40,
+   "2": 1
+  },
+  "multi_records": 1,
+  "max_parts": 2
+ },
+ {
+  "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___114dadaf",
+  "geom": "geometry(Polygon)",
+  "records": 62,
+  "parts_dist": {
+   "1": 46,
+   "2": 5,
+   "3": 1,
+   "4": 2,
+   "5": 1,
+   "6": 1,
+   "8": 2,
+   "9": 1,
+   "14": 2,
+   "106": 1
+  },
+  "multi_records": 16,
+  "max_parts": 106
+ },
+ {
+  "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___a8b908fa",
+  "geom": "geometry(Polygon)",
+  "records": 21,
+  "parts_dist": {
+   "1": 19,
+   "2": 2
+  },
+  "multi_records": 2,
+  "max_parts": 2
+ },
+ {
+  "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___bf63f4bc",
+  "geom": "geometry(Polygon)",
+  "records": 35,
+  "parts_dist": {
+   "1": 34,
+   "2": 1
+  },
+  "multi_records": 1,
+  "max_parts": 2
+ },
+ {
+  "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___2a98c79b",
+  "geom": "geometry(Polygon)",
+  "records": 1487,
+  "parts_dist": {
+   "1": 1382,
+   "2": 44,
+   "3": 18,
+   "4": 4,
+   "5": 6,
+   "6": 4,
+   "7": 3,
+   "8": 2,
+   "9": 5,
+   "10": 4,
+   "13": 1,
+   "14": 2,
+   "15": 1,
+   "19": 4,
+   "22": 1,
+   "24": 2,
+   "29": 1,
+   "30": 1,
+   "47": 1,
+   "81": 1
+  },
+  "multi_records": 105,
+  "max_parts": 81
+ },
+ {
+  "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___b5832e9c",
+  "geom": "geometry(Polygon)",
+  "records": 38,
+  "parts_dist": {
+   "1": 17,
+   "2": 6,
+   "3": 6,
+   "12": 1,
+   "20": 1,
+   "25": 1,
+   "29": 1,
+   "45": 1,
+   "48": 1,
+   "98": 1,
+   "128": 1,
+   "184": 1
+  },
+  "multi_records": 21,
+  "max_parts": 184
+ },
+ {
+  "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___f83a9196",
+  "geom": "geometry(Polygon)",
+  "records": 410,
+  "parts_dist": {
+   "1": 336,
+   "2": 36,
+   "3": 9,
+   "4": 4,
+   "5": 3,
+   "6": 4,
+   "7": 1,
+   "8": 2,
+   "9": 2,
+   "10": 1,
+   "11": 1,
+   "14": 1,
+   "19": 3,
+   "20": 1,
+   "22": 1,
+   "29": 1,
+   "49": 1,
+   "68": 1,
+   "104": 1,
+   "106": 1
+  },
+  "multi_records": 74,
+  "max_parts": 106
+ },
+ {
+  "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___e0724fb2",
+  "geom": "geometry(Polygon)",
+  "records": 1,
+  "parts_dist": {
+   "1": 1
+  },
+  "multi_records": 0,
+  "max_parts": 1
+ },
+ {
+  "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___3b14778f",
+  "geom": "geometry(Polygon)",
+  "records": 1,
+  "parts_dist": {
+   "98": 1
+  },
+  "multi_records": 1,
+  "max_parts": 98
+ },
+ {
+  "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___cd6a1dab",
+  "geom": "geometry(Polygon)",
+  "records": 1,
+  "parts_dist": {
+   "128": 1
+  },
+  "multi_records": 1,
+  "max_parts": 128
+ },
+ {
+  "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___acbe8674",
+  "geom": "geometry(Polygon)",
+  "records": 1,
+  "parts_dist": {
+   "48": 1
+  },
+  "multi_records": 1,
+  "max_parts": 48
+ },
+ {
+  "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___28cbb0c3",
+  "geom": "geometry(Polygon)",
+  "records": 1,
+  "parts_dist": {
+   "1": 1
+  },
+  "multi_records": 0,
+  "max_parts": 1
+ },
+ {
+  "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___d10bddfa",
+  "geom": "geometry(Polygon)",
+  "records": 1,
+  "parts_dist": {
+   "1": 1
+  },
+  "multi_records": 0,
+  "max_parts": 1
+ },
+ {
+  "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___7368ba6a",
+  "geom": "geometry(Polygon)",
+  "records": 1,
+  "parts_dist": {
+   "1": 1
+  },
+  "multi_records": 0,
+  "max_parts": 1
+ },
+ {
+  "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___0ee2c337",
+  "geom": "geometry(Polygon)",
+  "records": 1,
+  "parts_dist": {
+   "12": 1
+  },
+  "multi_records": 1,
+  "max_parts": 12
+ },
+ {
+  "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___54d53602",
+  "geom": "geometry(Polygon)",
+  "records": 1,
+  "parts_dist": {
+   "3": 1
+  },
+  "multi_records": 1,
+  "max_parts": 3
+ },
+ {
+  "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___1d58c59a",
+  "geom": "geometry(Polygon)",
+  "records": 1,
+  "parts_dist": {
+   "25": 1
+  },
+  "multi_records": 1,
+  "max_parts": 25
+ },
+ {
+  "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___716eedc3",
+  "geom": "geometry(Polygon)",
+  "records": 1,
+  "parts_dist": {
+   "2": 1
+  },
+  "multi_records": 1,
+  "max_parts": 2
+ },
+ {
+  "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___3d9ae9c9",
+  "geom": "geometry(Polygon)",
+  "records": 1,
+  "parts_dist": {
+   "3": 1
+  },
+  "multi_records": 1,
+  "max_parts": 3
+ },
+ {
+  "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___3650db35",
+  "geom": "geometry(Polygon)",
+  "records": 1,
+  "parts_dist": {
+   "2": 1
+  },
+  "multi_records": 1,
+  "max_parts": 2
+ },
+ {
+  "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___2eab8a30",
+  "geom": "geometry(Polygon)",
+  "records": 1,
+  "parts_dist": {
+   "1": 1
+  },
+  "multi_records": 0,
+  "max_parts": 1
+ },
+ {
+  "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___cbed309c",
+  "geom": "geometry(Polygon)",
+  "records": 1,
+  "parts_dist": {
+   "1": 1
+  },
+  "multi_records": 0,
+  "max_parts": 1
+ },
+ {
+  "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___2484891f",
+  "geom": "geometry(Polygon)",
+  "records": 1,
+  "parts_dist": {
+   "1": 1
+  },
+  "multi_records": 0,
+  "max_parts": 1
+ },
+ {
+  "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___45ac4a02",
+  "geom": "geometry(Polygon)",
+  "records": 1,
+  "parts_dist": {
+   "3": 1
+  },
+  "multi_records": 1,
+  "max_parts": 3
+ },
+ {
+  "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___dbc12f7a",
+  "geom": "geometry(Polygon)",
+  "records": 1,
+  "parts_dist": {
+   "3": 1
+  },
+  "multi_records": 1,
+  "max_parts": 3
+ },
+ {
+  "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___e1c7804d",
+  "geom": "geometry(Polygon)",
+  "records": 1,
+  "parts_dist": {
+   "1": 1
+  },
+  "multi_records": 0,
+  "max_parts": 1
+ },
+ {
+  "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___16d4fd80",
+  "geom": "geometry(Polygon)",
+  "records": 1,
+  "parts_dist": {
+   "2": 1
+  },
+  "multi_records": 1,
+  "max_parts": 2
+ },
+ {
+  "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___d76e22d3",
+  "geom": "geometry(Polygon)",
+  "records": 1,
+  "parts_dist": {
+   "184": 1
+  },
+  "multi_records": 1,
+  "max_parts": 184
+ },
+ {
+  "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___e27e8eb6",
+  "geom": "geometry(Polygon)",
+  "records": 1,
+  "parts_dist": {
+   "1": 1
+  },
+  "multi_records": 0,
+  "max_parts": 1
+ },
+ {
+  "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___59e59bd6",
+  "geom": "geometry(Polygon)",
+  "records": 1,
+  "parts_dist": {
+   "1": 1
+  },
+  "multi_records": 0,
+  "max_parts": 1
+ },
+ {
+  "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___3f618aad",
+  "geom": "geometry(Polygon)",
+  "records": 1,
+  "parts_dist": {
+   "1": 1
+  },
+  "multi_records": 0,
+  "max_parts": 1
+ },
+ {
+  "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___c09cf903",
+  "geom": "geometry(Polygon)",
+  "records": 60,
+  "parts_dist": {
+   "1": 56,
+   "2": 4
+  },
+  "multi_records": 4,
+  "max_parts": 2
+ },
+ {
+  "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___83d6ff83",
+  "geom": "geometry(Polygon)",
+  "records": 45,
+  "parts_dist": {
+   "1": 34,
+   "2": 1,
+   "3": 1,
+   "5": 2,
+   "8": 1,
+   "9": 3,
+   "10": 1,
+   "24": 2
+  },
+  "multi_records": 11,
+  "max_parts": 24
+ },
+ {
+  "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___2fa766e7",
+  "geom": "geometry(Polygon)",
+  "records": 40,
+  "parts_dist": {
+   "1": 32,
+   "2": 1,
+   "3": 1,
+   "7": 1,
+   "8": 1,
+   "9": 1,
+   "13": 1,
+   "15": 1,
+   "81": 1
+  },
+  "multi_records": 8,
+  "max_parts": 81
+ },
+ {
+  "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___419f88a1",
+  "geom": "geometry(Polygon)",
+  "records": 69,
+  "parts_dist": {
+   "1": 58,
+   "2": 3,
+   "3": 3,
+   "4": 2,
+   "6": 2,
+   "22": 1
+  },
+  "multi_records": 11,
+  "max_parts": 22
+ },
+ {
+  "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___35b58261",
+  "geom": "geometry(Polygon)",
+  "records": 55,
+  "parts_dist": {
+   "1": 54,
+   "2": 1
+  },
+  "multi_records": 1,
+  "max_parts": 2
+ },
+ {
+  "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___43fb186d",
+  "geom": "geometry(Polygon)",
+  "records": 55,
+  "parts_dist": {
+   "1": 55
+  },
+  "multi_records": 0,
+  "max_parts": 1
+ },
+ {
+  "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___4f3c7a1d",
+  "geom": "geometry(Polygon)",
+  "records": 79,
+  "parts_dist": {
+   "1": 79
+  },
+  "multi_records": 0,
+  "max_parts": 1
+ },
+ {
+  "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___8980e8aa",
+  "geom": "geometry(Polygon)",
+  "records": 37,
+  "parts_dist": {
+   "1": 31,
+   "2": 5,
+   "5": 1
+  },
+  "multi_records": 6,
+  "max_parts": 5
+ },
+ {
+  "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___66f01eb7",
+  "geom": "geometry(Polygon)",
+  "records": 31,
+  "parts_dist": {
+   "1": 30,
+   "10": 1
+  },
+  "multi_records": 1,
+  "max_parts": 10
+ },
+ {
+  "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___e79f6a83",
+  "geom": "geometry(Polygon)",
+  "records": 36,
+  "parts_dist": {
+   "1": 29,
+   "2": 3,
+   "3": 2,
+   "5": 1,
+   "14": 1
+  },
+  "multi_records": 7,
+  "max_parts": 14
+ },
+ {
+  "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___f33acb13",
+  "geom": "geometry(Polygon)",
+  "records": 41,
+  "parts_dist": {
+   "1": 41
+  },
+  "multi_records": 0,
+  "max_parts": 1
+ },
+ {
+  "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___0764de5e",
+  "geom": "geometry(Polygon)",
+  "records": 57,
+  "parts_dist": {
+   "1": 56,
+   "2": 1
+  },
+  "multi_records": 1,
+  "max_parts": 2
+ },
+ {
+  "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___62e59ae8",
+  "geom": "geometry(Polygon)",
+  "records": 33,
+  "parts_dist": {
+   "1": 33
+  },
+  "multi_records": 0,
+  "max_parts": 1
+ },
+ {
+  "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___9c53a581",
+  "geom": "geometry(Polygon)",
+  "records": 22,
+  "parts_dist": {
+   "1": 22
+  },
+  "multi_records": 0,
+  "max_parts": 1
+ },
+ {
+  "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___f7c0dd8f",
+  "geom": "geometry(Polygon)",
+  "records": 48,
+  "parts_dist": {
+   "1": 48
+  },
+  "multi_records": 0,
+  "max_parts": 1
+ },
+ {
+  "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___a1976dd1",
+  "geom": "geometry(Polygon)",
+  "records": 47,
+  "parts_dist": {
+   "1": 45,
+   "2": 2
+  },
+  "multi_records": 2,
+  "max_parts": 2
+ },
+ {
+  "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___65eac4ea",
+  "geom": "geometry(Polygon)",
+  "records": 51,
+  "parts_dist": {
+   "1": 51
+  },
+  "multi_records": 0,
+  "max_parts": 1
+ },
+ {
+  "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___7ee73a80",
+  "geom": "geometry(Polygon)",
+  "records": 30,
+  "parts_dist": {
+   "1": 30
+  },
+  "multi_records": 0,
+  "max_parts": 1
+ },
+ {
+  "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___783cb203",
+  "geom": "geometry(Polygon)",
+  "records": 54,
+  "parts_dist": {
+   "1": 54
+  },
+  "multi_records": 0,
+  "max_parts": 1
+ },
+ {
+  "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___d0fae48c",
+  "geom": "geometry(Polygon)",
+  "records": 40,
+  "parts_dist": {
+   "1": 40
+  },
+  "multi_records": 0,
+  "max_parts": 1
+ },
+ {
+  "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___792dc4a1",
+  "geom": "geometry(Polygon)",
+  "records": 79,
+  "parts_dist": {
+   "1": 62,
+   "2": 2,
+   "3": 4,
+   "6": 2,
+   "7": 2,
+   "9": 1,
+   "10": 1,
+   "19": 3,
+   "30": 1,
+   "47": 1
+  },
+  "multi_records": 17,
+  "max_parts": 47
+ },
+ {
+  "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___416c4e30",
+  "geom": "geometry(Polygon)",
+  "records": 45,
+  "parts_dist": {
+   "1": 43,
+   "2": 2
+  },
+  "multi_records": 2,
+  "max_parts": 2
+ },
+ {
+  "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___a6653fc0",
+  "geom": "geometry(Polygon)",
+  "records": 87,
+  "parts_dist": {
+   "1": 82,
+   "2": 3,
+   "3": 2
+  },
+  "multi_records": 5,
+  "max_parts": 3
+ },
+ {
+  "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___736f3659",
+  "geom": "geometry(Polygon)",
+  "records": 57,
+  "parts_dist": {
+   "1": 52,
+   "2": 3,
+   "3": 2
+  },
+  "multi_records": 5,
+  "max_parts": 3
+ },
+ {
+  "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___1120aa4f",
+  "geom": "geometry(Polygon)",
+  "records": 1,
+  "parts_dist": {
+   "2": 1
+  },
+  "multi_records": 1,
+  "max_parts": 2
+ },
+ {
+  "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___ad561d0f",
+  "geom": "geometry(Polygon)",
+  "records": 1,
+  "parts_dist": {
+   "1": 1
+  },
+  "multi_records": 0,
+  "max_parts": 1
+ },
+ {
+  "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___b912eec7",
+  "geom": "geometry(Polygon)",
+  "records": 1,
+  "parts_dist": {
+   "2": 1
+  },
+  "multi_records": 1,
+  "max_parts": 2
+ },
+ {
+  "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___2d75c533",
+  "geom": "geometry(Polygon)",
+  "records": 1,
+  "parts_dist": {
+   "1": 1
+  },
+  "multi_records": 0,
+  "max_parts": 1
+ },
+ {
+  "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___003e5d67",
+  "geom": "geometry(Polygon)",
+  "records": 7,
+  "parts_dist": {
+   "1": 5,
+   "2": 2
+  },
+  "multi_records": 2,
+  "max_parts": 2
+ },
+ {
+  "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___0bc96d6e",
+  "geom": "geometry(Polygon)",
+  "records": 7,
+  "parts_dist": {
+   "1": 5,
+   "2": 2
+  },
+  "multi_records": 2,
+  "max_parts": 2
+ },
+ {
+  "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___db15c215",
+  "geom": "geometry(Polygon)",
+  "records": 101,
+  "parts_dist": {
+   "1": 79,
+   "2": 12,
+   "3": 3,
+   "4": 1,
+   "5": 3,
+   "11": 1,
+   "19": 2
+  },
+  "multi_records": 22,
+  "max_parts": 19
+ },
+ {
+  "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___2d8046c8",
+  "geom": "geometry(Polygon)",
+  "records": 1,
+  "parts_dist": {
+   "29": 1
+  },
+  "multi_records": 1,
+  "max_parts": 29
+ },
+ {
+  "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___42281b9e",
+  "geom": "geometry(Polygon)",
+  "records": 1,
+  "parts_dist": {
+   "29": 1
+  },
+  "multi_records": 1,
+  "max_parts": 29
+ },
+ {
+  "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___68008ff0",
+  "geom": "geometry(Polygon)",
+  "records": 1,
+  "parts_dist": {
+   "29": 1
+  },
+  "multi_records": 1,
+  "max_parts": 29
+ },
+ {
+  "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___05aecda5",
+  "geom": "geometry(Polygon)",
+  "records": 1,
+  "parts_dist": {
+   "1": 1
+  },
+  "multi_records": 0,
+  "max_parts": 1
+ },
+ {
+  "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___cfb9d6d1",
+  "geom": "geometry(Polygon)",
+  "records": 1,
+  "parts_dist": {
+   "1": 1
+  },
+  "multi_records": 0,
+  "max_parts": 1
+ },
+ {
+  "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___5c0f9e97",
+  "geom": "geometry(Polygon)",
+  "records": 1,
+  "parts_dist": {
+   "1": 1
+  },
+  "multi_records": 0,
+  "max_parts": 1
+ },
+ {
+  "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___8ed50b7b",
+  "geom": "geometry(Polygon)",
+  "records": 100,
+  "parts_dist": {
+   "1": 90,
+   "2": 4,
+   "3": 1,
+   "4": 1,
+   "5": 2,
+   "10": 1,
+   "19": 1
+  },
+  "multi_records": 10,
+  "max_parts": 19
+ },
+ {
+  "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___e6618708",
+  "geom": "geometry(Polygon)",
+  "records": 1,
+  "parts_dist": {
+   "44": 1
+  },
+  "multi_records": 1,
+  "max_parts": 44
+ },
+ {
+  "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___bec5efe6",
+  "geom": "geometry(Polygon)",
+  "records": 50,
+  "parts_dist": {
+   "1": 40,
+   "2": 4,
+   "3": 1,
+   "4": 1,
+   "5": 2,
+   "11": 1,
+   "19": 1
+  },
+  "multi_records": 10,
+  "max_parts": 19
+ },
+ {
+  "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___bcbdb190",
+  "geom": "geometry(Polygon)",
+  "records": 1,
+  "parts_dist": {
+   "1": 1
+  },
+  "multi_records": 0,
+  "max_parts": 1
+ },
+ {
+  "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___c8843059",
+  "geom": "geometry(Polygon)",
+  "records": 1,
+  "parts_dist": {
+   "1": 1
+  },
+  "multi_records": 0,
+  "max_parts": 1
+ },
+ {
+  "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___0db13897",
+  "geom": "geometry(Polygon)",
+  "records": 1,
+  "parts_dist": {
+   "1": 1
+  },
+  "multi_records": 0,
+  "max_parts": 1
+ },
+ {
+  "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___3dacdf65",
+  "geom": "geometry(Polygon)",
+  "records": 35,
+  "parts_dist": {
+   "1": 31,
+   "2": 1,
+   "3": 1,
+   "4": 1,
+   "14": 1
+  },
+  "multi_records": 4,
+  "max_parts": 14
+ },
+ {
+  "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___0cc4c22a",
+  "geom": "geometry(Polygon)",
+  "records": 1,
+  "parts_dist": {
+   "20": 1
+  },
+  "multi_records": 1,
+  "max_parts": 20
+ },
+ {
+  "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___281ddc67",
+  "geom": "geometry(Polygon)",
+  "records": 2,
+  "parts_dist": {
+   "1": 1,
+   "19": 1
+  },
+  "multi_records": 1,
+  "max_parts": 19
+ },
+ {
+  "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___c985ec43",
+  "geom": "geometry(Polygon)",
+  "records": 49,
+  "parts_dist": {
+   "1": 48,
+   "2": 1
+  },
+  "multi_records": 1,
+  "max_parts": 2
+ },
+ {
+  "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___f0ea5856",
+  "geom": "geometry(Polygon)",
+  "records": 1,
+  "parts_dist": {
+   "2": 1
+  },
+  "multi_records": 1,
+  "max_parts": 2
+ },
+ {
+  "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___cfa6efb4",
+  "geom": "geometry(Polygon)",
+  "records": 31,
+  "parts_dist": {
+   "1": 27,
+   "2": 4
+  },
+  "multi_records": 4,
+  "max_parts": 2
+ },
+ {
+  "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___dd00b8b5",
+  "geom": "geometry(Polygon)",
+  "records": 48,
+  "parts_dist": {
+   "1": 47,
+   "2": 1
+  },
+  "multi_records": 1,
+  "max_parts": 2
+ },
+ {
+  "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___51c55f24",
+  "geom": "geometry(Polygon)",
+  "records": 43,
+  "parts_dist": {
+   "1": 40,
+   "2": 2,
+   "3": 1
+  },
+  "multi_records": 3,
+  "max_parts": 3
+ },
+ {
+  "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___5fa6ddad",
+  "geom": "geometry(Polygon)",
+  "records": 1,
+  "parts_dist": {
+   "3": 1
+  },
+  "multi_records": 1,
+  "max_parts": 3
+ },
+ {
+  "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___ab67395c",
+  "geom": "geometry(Polygon)",
+  "records": 10,
+  "parts_dist": {
+   "1": 7,
+   "2": 1,
+   "3": 2
+  },
+  "multi_records": 3,
+  "max_parts": 3
+ },
+ {
+  "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___d6f46d4f",
+  "geom": "geometry(Polygon)",
+  "records": 54,
+  "parts_dist": {
+   "1": 52,
+   "2": 2
+  },
+  "multi_records": 2,
+  "max_parts": 2
+ },
+ {
+  "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___febc07b7",
+  "geom": "geometry(Polygon)",
+  "records": 1,
+  "parts_dist": {
+   "5": 1
+  },
+  "multi_records": 1,
+  "max_parts": 5
+ },
+ {
+  "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___93efa2f0",
+  "geom": "geometry(Polygon)",
+  "records": 7,
+  "parts_dist": {
+   "1": 3,
+   "2": 3,
+   "5": 1
+  },
+  "multi_records": 4,
+  "max_parts": 5
+ },
+ {
+  "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___70f757a3",
+  "geom": "geometry(Polygon)",
+  "records": 14,
+  "parts_dist": {
+   "1": 11,
+   "2": 3
+  },
+  "multi_records": 3,
+  "max_parts": 2
+ },
+ {
+  "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___77455c02",
+  "geom": "geometry(Polygon)",
+  "records": 8,
+  "parts_dist": {
+   "1": 4,
+   "9": 1,
+   "10": 1,
+   "14": 1,
+   "68": 1
+  },
+  "multi_records": 4,
+  "max_parts": 68
+ },
+ {
+  "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___acdb4531",
+  "geom": "geometry(Polygon)",
+  "records": 14,
+  "parts_dist": {
+   "1": 10,
+   "8": 2,
+   "9": 1,
+   "106": 1
+  },
+  "multi_records": 4,
+  "max_parts": 106
+ },
+ {
+  "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___500d230a",
+  "geom": "geometry(Polygon)",
+  "records": 29,
+  "parts_dist": {
+   "1": 20,
+   "2": 2,
+   "3": 1,
+   "4": 2,
+   "6": 3,
+   "22": 1
+  },
+  "multi_records": 9,
+  "max_parts": 22
+ },
+ {
+  "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___aa4f6d5b",
+  "geom": "geometry(Polygon)",
+  "records": 17,
+  "parts_dist": {
+   "1": 17
+  },
+  "multi_records": 0,
+  "max_parts": 1
+ },
+ {
+  "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___18c848e1",
+  "geom": "geometry(Polygon)",
+  "records": 16,
+  "parts_dist": {
+   "1": 16
+  },
+  "multi_records": 0,
+  "max_parts": 1
+ },
+ {
+  "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___826350ab",
+  "geom": "geometry(Polygon)",
+  "records": 21,
+  "parts_dist": {
+   "1": 21
+  },
+  "multi_records": 0,
+  "max_parts": 1
+ },
+ {
+  "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___2df87b62",
+  "geom": "geometry(Polygon)",
+  "records": 10,
+  "parts_dist": {
+   "1": 4,
+   "2": 4,
+   "3": 1,
+   "6": 1
+  },
+  "multi_records": 6,
+  "max_parts": 6
+ },
+ {
+  "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___90b4c484",
+  "geom": "geometry(Polygon)",
+  "records": 9,
+  "parts_dist": {
+   "1": 8,
+   "2": 1
+  },
+  "multi_records": 1,
+  "max_parts": 2
+ },
+ {
+  "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___c5b170bd",
+  "geom": "geometry(Polygon)",
+  "records": 9,
+  "parts_dist": {
+   "1": 6,
+   "3": 1,
+   "4": 1,
+   "20": 1
+  },
+  "multi_records": 3,
+  "max_parts": 20
+ },
+ {
+  "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___2d704082",
+  "geom": "geometry(Polygon)",
+  "records": 8,
+  "parts_dist": {
+   "1": 7,
+   "2": 1
+  },
+  "multi_records": 1,
+  "max_parts": 2
+ },
+ {
+  "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___e60e6cec",
+  "geom": "geometry(Polygon)",
+  "records": 11,
+  "parts_dist": {
+   "1": 9,
+   "2": 2
+  },
+  "multi_records": 2,
+  "max_parts": 2
+ },
+ {
+  "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___094d831f",
+  "geom": "geometry(Polygon)",
+  "records": 8,
+  "parts_dist": {
+   "1": 8
+  },
+  "multi_records": 0,
+  "max_parts": 1
+ },
+ {
+  "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___e2e09cba",
+  "geom": "geometry(Polygon)",
+  "records": 1,
+  "parts_dist": {
+   "1": 1
+  },
+  "multi_records": 0,
+  "max_parts": 1
+ },
+ {
+  "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___fcb0be24",
+  "geom": "geometry(Polygon)",
+  "records": 10,
+  "parts_dist": {
+   "1": 10
+  },
+  "multi_records": 0,
+  "max_parts": 1
+ },
+ {
+  "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___7ed59288",
+  "geom": "geometry(Polygon)",
+  "records": 10,
+  "parts_dist": {
+   "1": 9,
+   "2": 1
+  },
+  "multi_records": 1,
+  "max_parts": 2
+ },
+ {
+  "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___5a1bed38",
+  "geom": "geometry(Polygon)",
+  "records": 8,
+  "parts_dist": {
+   "1": 8
+  },
+  "multi_records": 0,
+  "max_parts": 1
+ },
+ {
+  "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___730e1690",
+  "geom": "geometry(Polygon)",
+  "records": 8,
+  "parts_dist": {
+   "1": 8
+  },
+  "multi_records": 0,
+  "max_parts": 1
+ },
+ {
+  "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___e1e1b206",
+  "geom": "geometry(Polygon)",
+  "records": 17,
+  "parts_dist": {
+   "1": 17
+  },
+  "multi_records": 0,
+  "max_parts": 1
+ },
+ {
+  "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___b4949b68",
+  "geom": "geometry(Polygon)",
+  "records": 11,
+  "parts_dist": {
+   "1": 9,
+   "2": 2
+  },
+  "multi_records": 2,
+  "max_parts": 2
+ },
+ {
+  "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___3b1cb3fe",
+  "geom": "geometry(Polygon)",
+  "records": 14,
+  "parts_dist": {
+   "1": 6,
+   "2": 2,
+   "3": 2,
+   "7": 1,
+   "19": 1,
+   "49": 1,
+   "104": 1
+  },
+  "multi_records": 8,
+  "max_parts": 104
+ },
+ {
+  "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___48349f14",
+  "geom": "geometry(Polygon)",
+  "records": 15,
+  "parts_dist": {
+   "1": 15
+  },
+  "multi_records": 0,
+  "max_parts": 1
+ },
+ {
+  "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___920c128e",
+  "geom": "geometry(Polygon)",
+  "records": 2,
+  "parts_dist": {
+   "1": 2
+  },
+  "multi_records": 0,
+  "max_parts": 1
+ },
+ {
+  "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___3f5542af",
+  "geom": "geometry(Polygon)",
+  "records": 19,
+  "parts_dist": {
+   "1": 16,
+   "2": 3
+  },
+  "multi_records": 3,
+  "max_parts": 2
+ },
+ {
+  "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___0048c33c",
+  "geom": "geometry(Polygon)",
+  "records": 14,
+  "parts_dist": {
+   "1": 12,
+   "2": 1,
+   "3": 1
+  },
+  "multi_records": 2,
+  "max_parts": 3
+ },
+ {
+  "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___34182e13",
+  "geom": "geometry(Polygon)",
+  "records": 1458,
+  "parts_dist": {
+   "1": 1372,
+   "2": 32,
+   "3": 11,
+   "4": 4,
+   "5": 5,
+   "6": 4,
+   "7": 4,
+   "8": 2,
+   "9": 5,
+   "10": 2,
+   "11": 1,
+   "12": 1,
+   "13": 1,
+   "14": 2,
+   "15": 1,
+   "19": 3,
+   "23": 1,
+   "24": 2,
+   "29": 2,
+   "30": 1,
+   "47": 1,
+   "81": 1
+  },
+  "multi_records": 86,
+  "max_parts": 81
+ },
+ {
+  "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___81396515",
+  "geom": "geometry(Polygon)",
+  "records": 44,
+  "parts_dist": {
+   "1": 27,
+   "2": 4,
+   "3": 1,
+   "5": 2,
+   "9": 1,
+   "19": 1,
+   "27": 1,
+   "29": 1,
+   "33": 1,
+   "41": 1,
+   "48": 1,
+   "98": 1,
+   "127": 1,
+   "168": 1
+  },
+  "multi_records": 17,
+  "max_parts": 168
+ },
+ {
+  "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___83ec2b32",
+  "geom": "geometry(Polygon)",
+  "records": 398,
+  "parts_dist": {
+   "1": 340,
+   "2": 25,
+   "3": 5,
+   "4": 5,
+   "5": 1,
+   "6": 4,
+   "7": 1,
+   "8": 2,
+   "9": 2,
+   "10": 1,
+   "14": 1,
+   "15": 1,
+   "17": 1,
+   "19": 1,
+   "22": 1,
+   "29": 1,
+   "31": 1,
+   "34": 1,
+   "49": 1,
+   "68": 1,
+   "104": 1,
+   "106": 1
+  },
+  "multi_records": 58,
+  "max_parts": 106
+ },
+ {
+  "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___dd903db9",
+  "geom": "geometry(Polygon)",
+  "records": 64,
+  "parts_dist": {
+   "1": 64
+  },
+  "multi_records": 0,
+  "max_parts": 1
+ },
+ {
+  "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___5229fb57",
+  "geom": "geometry(Polygon)",
+  "records": 47,
+  "parts_dist": {
+   "1": 36,
+   "2": 1,
+   "3": 1,
+   "5": 2,
+   "8": 1,
+   "9": 3,
+   "10": 1,
+   "24": 2
+  },
+  "multi_records": 11,
+  "max_parts": 24
+ },
+ {
+  "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___56665d8f",
+  "geom": "geometry(Polygon)",
+  "records": 39,
+  "parts_dist": {
+   "1": 32,
+   "2": 1,
+   "7": 1,
+   "8": 1,
+   "9": 1,
+   "13": 1,
+   "15": 1,
+   "81": 1
+  },
+  "multi_records": 7,
+  "max_parts": 81
+ },
+ {
+  "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___4b78a7ee",
+  "geom": "geometry(Polygon)",
+  "records": 79,
+  "parts_dist": {
+   "1": 66,
+   "2": 4,
+   "3": 3,
+   "4": 2,
+   "5": 1,
+   "6": 1,
+   "11": 1,
+   "12": 1
+  },
+  "multi_records": 13,
+  "max_parts": 12
+ },
+ {
+  "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___6407b40d",
+  "geom": "geometry(Polygon)",
+  "records": 20,
+  "parts_dist": {
+   "1": 15,
+   "2": 4,
+   "30": 1
+  },
+  "multi_records": 5,
+  "max_parts": 30
+ },
+ {
+  "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___0d9a8a8c",
+  "geom": "geometry(Polygon)",
+  "records": 32,
+  "parts_dist": {
+   "1": 32
+  },
+  "multi_records": 0,
+  "max_parts": 1
+ },
+ {
+  "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___cc1e0d23",
+  "geom": "geometry(Polygon)",
+  "records": 64,
+  "parts_dist": {
+   "1": 63,
+   "2": 1
+  },
+  "multi_records": 1,
+  "max_parts": 2
+ },
+ {
+  "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___3793500e",
+  "geom": "geometry(Polygon)",
+  "records": 38,
+  "parts_dist": {
+   "1": 38
+  },
+  "multi_records": 0,
+  "max_parts": 1
+ },
+ {
+  "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___3f152f13",
+  "geom": "geometry(Polygon)",
+  "records": 43,
+  "parts_dist": {
+   "1": 43
+  },
+  "multi_records": 0,
+  "max_parts": 1
+ },
+ {
+  "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___295cfad2",
+  "geom": "geometry(Polygon)",
+  "records": 56,
+  "parts_dist": {
+   "1": 55,
+   "2": 1
+  },
+  "multi_records": 1,
+  "max_parts": 2
+ },
+ {
+  "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___69418145",
+  "geom": "geometry(Polygon)",
+  "records": 14,
+  "parts_dist": {
+   "1": 14
+  },
+  "multi_records": 0,
+  "max_parts": 1
+ },
+ {
+  "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___a728fba1",
+  "geom": "geometry(Polygon)",
+  "records": 58,
+  "parts_dist": {
+   "1": 58
+  },
+  "multi_records": 0,
+  "max_parts": 1
+ },
+ {
+  "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___a78abae8",
+  "geom": "geometry(Polygon)",
+  "records": 59,
+  "parts_dist": {
+   "1": 57,
+   "2": 2
+  },
+  "multi_records": 2,
+  "max_parts": 2
+ },
+ {
+  "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___936abc8c",
+  "geom": "geometry(Polygon)",
+  "records": 66,
+  "parts_dist": {
+   "1": 64,
+   "2": 1,
+   "3": 1
+  },
+  "multi_records": 2,
+  "max_parts": 3
+ },
+ {
+  "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___1c046ed6",
+  "geom": "geometry(Polygon)",
+  "records": 43,
+  "parts_dist": {
+   "1": 30,
+   "2": 1,
+   "3": 1,
+   "6": 1,
+   "7": 3,
+   "9": 1,
+   "10": 1,
+   "19": 3,
+   "23": 1,
+   "47": 1
+  },
+  "multi_records": 13,
+  "max_parts": 47
+ },
+ {
+  "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___f592430f",
+  "geom": "geometry(Polygon)",
+  "records": 38,
+  "parts_dist": {
+   "1": 34,
+   "2": 2,
+   "3": 1,
+   "6": 1
+  },
+  "multi_records": 4,
+  "max_parts": 6
+ },
+ {
+  "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___cc5f5b3d",
+  "geom": "geometry(Polygon)",
+  "records": 1,
+  "parts_dist": {
+   "1": 1
+  },
+  "multi_records": 0,
+  "max_parts": 1
+ },
+ {
+  "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___05cd9a2a",
+  "geom": "geometry(Polygon)",
+  "records": 1,
+  "parts_dist": {
+   "1": 1
+  },
+  "multi_records": 0,
+  "max_parts": 1
+ },
+ {
+  "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___c2935582",
+  "geom": "geometry(Polygon)",
+  "records": 1,
+  "parts_dist": {
+   "1": 1
+  },
+  "multi_records": 0,
+  "max_parts": 1
+ },
+ {
+  "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___738852b9",
+  "geom": "geometry(Polygon)",
+  "records": 1,
+  "parts_dist": {
+   "29": 1
+  },
+  "multi_records": 1,
+  "max_parts": 29
+ },
+ {
+  "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___9cf33c3c",
+  "geom": "geometry(Polygon)",
+  "records": 1,
+  "parts_dist": {
+   "29": 1
+  },
+  "multi_records": 1,
+  "max_parts": 29
+ },
+ {
+  "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___19970ad1",
+  "geom": "geometry(Polygon)",
+  "records": 1,
+  "parts_dist": {
+   "29": 1
+  },
+  "multi_records": 1,
+  "max_parts": 29
+ },
+ {
+  "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___77a5f0bf",
+  "geom": "geometry(Polygon)",
+  "records": 1,
+  "parts_dist": {
+   "1": 1
+  },
+  "multi_records": 0,
+  "max_parts": 1
+ },
+ {
+  "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___c87e6b0e",
+  "geom": "geometry(Polygon)",
+  "records": 1,
+  "parts_dist": {
+   "1": 1
+  },
+  "multi_records": 0,
+  "max_parts": 1
+ },
+ {
+  "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___2f36fa88",
+  "geom": "geometry(Polygon)",
+  "records": 1,
+  "parts_dist": {
+   "1": 1
+  },
+  "multi_records": 0,
+  "max_parts": 1
+ },
+ {
+  "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___c5e95958",
+  "geom": "geometry(Polygon)",
+  "records": 1,
+  "parts_dist": {
+   "1": 1
+  },
+  "multi_records": 0,
+  "max_parts": 1
+ },
+ {
+  "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___0a31c7de",
+  "geom": "geometry(Polygon)",
+  "records": 1,
+  "parts_dist": {
+   "1": 1
+  },
+  "multi_records": 0,
+  "max_parts": 1
+ },
+ {
+  "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___4911f350",
+  "geom": "geometry(Polygon)",
+  "records": 1,
+  "parts_dist": {
+   "1": 1
+  },
+  "multi_records": 0,
+  "max_parts": 1
+ },
+ {
+  "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___21545464",
+  "geom": "geometry(Polygon)",
+  "records": 2,
+  "parts_dist": {
+   "1": 2
+  },
+  "multi_records": 0,
+  "max_parts": 1
+ },
+ {
+  "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___0ff7dd42",
+  "geom": "geometry(Polygon)",
+  "records": 2,
+  "parts_dist": {
+   "1": 2
+  },
+  "multi_records": 0,
+  "max_parts": 1
+ },
+ {
+  "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___459e38b0",
+  "geom": "geometry(Polygon)",
+  "records": 2,
+  "parts_dist": {
+   "1": 2
+  },
+  "multi_records": 0,
+  "max_parts": 1
+ },
+ {
+  "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___d1b8aebd",
+  "geom": "geometry(Polygon)",
+  "records": 2,
+  "parts_dist": {
+   "1": 1,
+   "2": 1
+  },
+  "multi_records": 1,
+  "max_parts": 2
+ },
+ {
+  "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___b5822c47",
+  "geom": "geometry(Polygon)",
+  "records": 2,
+  "parts_dist": {
+   "1": 1,
+   "2": 1
+  },
+  "multi_records": 1,
+  "max_parts": 2
+ },
+ {
+  "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___94862fd1",
+  "geom": "geometry(Polygon)",
+  "records": 2,
+  "parts_dist": {
+   "1": 1,
+   "2": 1
+  },
+  "multi_records": 1,
+  "max_parts": 2
+ },
+ {
+  "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___9d3ce79f",
+  "geom": "geometry(Polygon)",
+  "records": 42,
+  "parts_dist": {
+   "1": 36,
+   "2": 6
+  },
+  "multi_records": 6,
+  "max_parts": 2
+ },
+ {
+  "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___74d80da3",
+  "geom": "geometry(Polygon)",
+  "records": 21,
+  "parts_dist": {
+   "1": 16,
+   "2": 1,
+   "4": 1,
+   "5": 1,
+   "6": 1,
+   "29": 1
+  },
+  "multi_records": 5,
+  "max_parts": 29
+ },
+ {
+  "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___ab71a766",
+  "geom": "geometry(Polygon)",
+  "records": 19,
+  "parts_dist": {
+   "1": 19
+  },
+  "multi_records": 0,
+  "max_parts": 1
+ },
+ {
+  "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___f6fa5819",
+  "geom": "geometry(Polygon)",
+  "records": 28,
+  "parts_dist": {
+   "1": 28
+  },
+  "multi_records": 0,
+  "max_parts": 1
+ },
+ {
+  "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___f85505e6",
+  "geom": "geometry(Polygon)",
+  "records": 17,
+  "parts_dist": {
+   "1": 17
+  },
+  "multi_records": 0,
+  "max_parts": 1
+ },
+ {
+  "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___0511b571",
+  "geom": "geometry(Polygon)",
+  "records": 30,
+  "parts_dist": {
+   "1": 30
+  },
+  "multi_records": 0,
+  "max_parts": 1
+ },
+ {
+  "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___da6d5fe1",
+  "geom": "geometry(Polygon)",
+  "records": 60,
+  "parts_dist": {
+   "1": 59,
+   "2": 1
+  },
+  "multi_records": 1,
+  "max_parts": 2
+ },
+ {
+  "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___84b243ea",
+  "geom": "geometry(Polygon)",
+  "records": 39,
+  "parts_dist": {
+   "1": 39
+  },
+  "multi_records": 0,
+  "max_parts": 1
+ },
+ {
+  "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___46018176",
+  "geom": "geometry(Polygon)",
+  "records": 66,
+  "parts_dist": {
+   "1": 66
+  },
+  "multi_records": 0,
+  "max_parts": 1
+ },
+ {
+  "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___6d1a6f9d",
+  "geom": "geometry(Polygon)",
+  "records": 36,
+  "parts_dist": {
+   "1": 35,
+   "3": 1
+  },
+  "multi_records": 1,
+  "max_parts": 3
+ },
+ {
+  "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___bc5ee135",
+  "geom": "geometry(Polygon)",
+  "records": 18,
+  "parts_dist": {
+   "1": 18
+  },
+  "multi_records": 0,
+  "max_parts": 1
+ },
+ {
+  "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___a5de6213",
+  "geom": "geometry(Polygon)",
+  "records": 108,
+  "parts_dist": {
+   "1": 107,
+   "2": 1
+  },
+  "multi_records": 1,
+  "max_parts": 2
+ },
+ {
+  "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___26c9d94a",
+  "geom": "geometry(Polygon)",
+  "records": 19,
+  "parts_dist": {
+   "1": 18,
+   "2": 1
+  },
+  "multi_records": 1,
+  "max_parts": 2
+ },
+ {
+  "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___9489e3b1",
+  "geom": "geometry(Polygon)",
+  "records": 51,
+  "parts_dist": {
+   "1": 43,
+   "2": 4,
+   "3": 2,
+   "5": 1,
+   "14": 1
+  },
+  "multi_records": 8,
+  "max_parts": 14
+ },
+ {
+  "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___3e28840f",
+  "geom": "geometry(Polygon)",
+  "records": 37,
+  "parts_dist": {
+   "1": 37
+  },
+  "multi_records": 0,
+  "max_parts": 1
+ },
+ {
+  "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___7eaa464c",
+  "geom": "geometry(Polygon)",
+  "records": 9,
+  "parts_dist": {
+   "1": 8,
+   "2": 1
+  },
+  "multi_records": 1,
+  "max_parts": 2
+ },
+ {
+  "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___877d5a86",
+  "geom": "geometry(Polygon)",
+  "records": 37,
+  "parts_dist": {
+   "1": 37
+  },
+  "multi_records": 0,
+  "max_parts": 1
+ },
+ {
+  "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___9d771b4e",
+  "geom": "geometry(Polygon)",
+  "records": 8,
+  "parts_dist": {
+   "1": 8
+  },
+  "multi_records": 0,
+  "max_parts": 1
+ },
+ {
+  "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___a2cb929b",
+  "geom": "geometry(Polygon)",
+  "records": 46,
+  "parts_dist": {
+   "1": 43,
+   "3": 1,
+   "4": 1,
+   "14": 1
+  },
+  "multi_records": 3,
+  "max_parts": 14
+ },
+ {
+  "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___69598662",
+  "geom": "geometry(Polygon)",
+  "records": 1,
+  "parts_dist": {
+   "5": 1
+  },
+  "multi_records": 1,
+  "max_parts": 5
+ },
+ {
+  "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___1d88e4ad",
+  "geom": "geometry(Polygon)",
+  "records": 1,
+  "parts_dist": {
+   "41": 1
+  },
+  "multi_records": 1,
+  "max_parts": 41
+ },
+ {
+  "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___17a43097",
+  "geom": "geometry(Polygon)",
+  "records": 1,
+  "parts_dist": {
+   "1": 1
+  },
+  "multi_records": 0,
+  "max_parts": 1
+ },
+ {
+  "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___b8cecee2",
+  "geom": "geometry(Polygon)",
+  "records": 1,
+  "parts_dist": {
+   "1": 1
+  },
+  "multi_records": 0,
+  "max_parts": 1
+ },
+ {
+  "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___cd20aaf0",
+  "geom": "geometry(Polygon)",
+  "records": 1,
+  "parts_dist": {
+   "1": 1
+  },
+  "multi_records": 0,
+  "max_parts": 1
+ },
+ {
+  "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___9f85239a",
+  "geom": "geometry(Polygon)",
+  "records": 1,
+  "parts_dist": {
+   "1": 1
+  },
+  "multi_records": 0,
+  "max_parts": 1
+ },
+ {
+  "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___9eec0abe",
+  "geom": "geometry(Polygon)",
+  "records": 1,
+  "parts_dist": {
+   "1": 1
+  },
+  "multi_records": 0,
+  "max_parts": 1
+ },
+ {
+  "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___aedbd075",
+  "geom": "geometry(Polygon)",
+  "records": 1,
+  "parts_dist": {
+   "1": 1
+  },
+  "multi_records": 0,
+  "max_parts": 1
+ },
+ {
+  "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___345bb80d",
+  "geom": "geometry(Polygon)",
+  "records": 1,
+  "parts_dist": {
+   "1": 1
+  },
+  "multi_records": 0,
+  "max_parts": 1
+ },
+ {
+  "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___88fec31d",
+  "geom": "geometry(Polygon)",
+  "records": 1,
+  "parts_dist": {
+   "1": 1
+  },
+  "multi_records": 0,
+  "max_parts": 1
+ },
+ {
+  "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___c54b447a",
+  "geom": "geometry(Polygon)",
+  "records": 1,
+  "parts_dist": {
+   "1": 1
+  },
+  "multi_records": 0,
+  "max_parts": 1
+ },
+ {
+  "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___15fcdbda",
+  "geom": "geometry(Polygon)",
+  "records": 1,
+  "parts_dist": {
+   "5": 1
+  },
+  "multi_records": 1,
+  "max_parts": 5
+ },
+ {
+  "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___98aed026",
+  "geom": "geometry(Polygon)",
+  "records": 1,
+  "parts_dist": {
+   "1": 1
+  },
+  "multi_records": 0,
+  "max_parts": 1
+ },
+ {
+  "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___d9450a61",
+  "geom": "geometry(Polygon)",
+  "records": 1,
+  "parts_dist": {
+   "27": 1
+  },
+  "multi_records": 1,
+  "max_parts": 27
+ },
+ {
+  "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___9dee36f8",
+  "geom": "geometry(Polygon)",
+  "records": 1,
+  "parts_dist": {
+   "1": 1
+  },
+  "multi_records": 0,
+  "max_parts": 1
+ },
+ {
+  "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___b450f36d",
+  "geom": "geometry(Polygon)",
+  "records": 1,
+  "parts_dist": {
+   "1": 1
+  },
+  "multi_records": 0,
+  "max_parts": 1
+ },
+ {
+  "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___e9cfd594",
+  "geom": "geometry(Polygon)",
+  "records": 1,
+  "parts_dist": {
+   "2": 1
+  },
+  "multi_records": 1,
+  "max_parts": 2
+ },
+ {
+  "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___5a9a1586",
+  "geom": "geometry(Polygon)",
+  "records": 1,
+  "parts_dist": {
+   "1": 1
+  },
+  "multi_records": 0,
+  "max_parts": 1
+ },
+ {
+  "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___4a8cc441",
+  "geom": "geometry(Polygon)",
+  "records": 1,
+  "parts_dist": {
+   "19": 1
+  },
+  "multi_records": 1,
+  "max_parts": 19
+ },
+ {
+  "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___e80fc08c",
+  "geom": "geometry(Polygon)",
+  "records": 23,
+  "parts_dist": {
+   "1": 17,
+   "2": 1,
+   "5": 2,
+   "19": 1,
+   "27": 1,
+   "41": 1
+  },
+  "multi_records": 6,
+  "max_parts": 41
+ },
+ {
+  "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___d7d4a91d",
+  "geom": "geometry(Polygon)",
+  "records": 15,
+  "parts_dist": {
+   "1": 11,
+   "2": 4
+  },
+  "multi_records": 4,
+  "max_parts": 2
+ },
+ {
+  "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___0aab6e31",
+  "geom": "geometry(Polygon)",
+  "records": 8,
+  "parts_dist": {
+   "1": 5,
+   "4": 1,
+   "5": 1,
+   "34": 1
+  },
+  "multi_records": 3,
+  "max_parts": 34
+ },
+ {
+  "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___1513f4cd",
+  "geom": "geometry(Polygon)",
+  "records": 4,
+  "parts_dist": {
+   "1": 3,
+   "2": 1
+  },
+  "multi_records": 1,
+  "max_parts": 2
+ },
+ {
+  "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___933de29f",
+  "geom": "geometry(Polygon)",
+  "records": 6,
+  "parts_dist": {
+   "1": 5,
+   "2": 1
+  },
+  "multi_records": 1,
+  "max_parts": 2
+ },
+ {
+  "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___ae8e0db1",
+  "geom": "geometry(Polygon)",
+  "records": 6,
+  "parts_dist": {
+   "1": 6
+  },
+  "multi_records": 0,
+  "max_parts": 1
+ },
+ {
+  "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___351b69bd",
+  "geom": "geometry(Polygon)",
+  "records": 9,
+  "parts_dist": {
+   "1": 9
+  },
+  "multi_records": 0,
+  "max_parts": 1
+ },
+ {
+  "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___06c4752f",
+  "geom": "geometry(Polygon)",
+  "records": 12,
+  "parts_dist": {
+   "1": 12
+  },
+  "multi_records": 0,
+  "max_parts": 1
+ },
+ {
+  "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___d2e3bdb9",
+  "geom": "geometry(Polygon)",
+  "records": 13,
+  "parts_dist": {
+   "1": 13
+  },
+  "multi_records": 0,
+  "max_parts": 1
+ },
+ {
+  "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___a9a1ec9e",
+  "geom": "geometry(Polygon)",
+  "records": 12,
+  "parts_dist": {
+   "1": 12
+  },
+  "multi_records": 0,
+  "max_parts": 1
+ },
+ {
+  "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___1a132551",
+  "geom": "geometry(Polygon)",
+  "records": 7,
+  "parts_dist": {
+   "1": 7
+  },
+  "multi_records": 0,
+  "max_parts": 1
+ },
+ {
+  "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___a185c601",
+  "geom": "geometry(Polygon)",
+  "records": 7,
+  "parts_dist": {
+   "1": 7
+  },
+  "multi_records": 0,
+  "max_parts": 1
+ },
+ {
+  "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___7116da61",
+  "geom": "geometry(Polygon)",
+  "records": 22,
+  "parts_dist": {
+   "1": 21,
+   "2": 1
+  },
+  "multi_records": 1,
+  "max_parts": 2
+ },
+ {
+  "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___2e004355",
+  "geom": "geometry(Polygon)",
+  "records": 6,
+  "parts_dist": {
+   "1": 6
+  },
+  "multi_records": 0,
+  "max_parts": 1
+ },
+ {
+  "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___cbb370e7",
+  "geom": "geometry(Polygon)",
+  "records": 13,
+  "parts_dist": {
+   "1": 8,
+   "2": 1,
+   "3": 1,
+   "4": 1,
+   "6": 1,
+   "15": 1
+  },
+  "multi_records": 5,
+  "max_parts": 15
+ },
+ {
+  "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___8d99163b",
+  "geom": "geometry(Polygon)",
+  "records": 10,
+  "parts_dist": {
+   "1": 9,
+   "2": 1
+  },
+  "multi_records": 1,
+  "max_parts": 2
+ },
+ {
+  "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___d68ad705",
+  "geom": "geometry(Polygon)",
+  "records": 8,
+  "parts_dist": {
+   "1": 7,
+   "2": 1
+  },
+  "multi_records": 1,
+  "max_parts": 2
+ },
+ {
+  "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___d7cf3db3",
+  "geom": "geometry(Polygon)",
+  "records": 16,
+  "parts_dist": {
+   "1": 15,
+   "2": 1
+  },
+  "multi_records": 1,
+  "max_parts": 2
+ },
+ {
+  "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___090ce276",
+  "geom": "geometry(Polygon)",
+  "records": 2,
+  "parts_dist": {
+   "1": 2
+  },
+  "multi_records": 0,
+  "max_parts": 1
+ },
+ {
+  "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___bb48ff3a",
+  "geom": "geometry(Polygon)",
+  "records": 14,
+  "parts_dist": {
+   "1": 11,
+   "2": 1,
+   "3": 1,
+   "17": 1
+  },
+  "multi_records": 3,
+  "max_parts": 17
+ },
+ {
+  "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___9a8eb267",
+  "geom": "geometry(Polygon)",
+  "records": 16,
+  "parts_dist": {
+   "1": 14,
+   "2": 1,
+   "3": 1
+  },
+  "multi_records": 2,
+  "max_parts": 3
+ },
+ {
+  "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___0c75d388",
+  "geom": "geometry(Polygon)",
+  "records": 8,
+  "parts_dist": {
+   "1": 4,
+   "9": 1,
+   "10": 1,
+   "14": 1,
+   "68": 1
+  },
+  "multi_records": 4,
+  "max_parts": 68
+ },
+ {
+  "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___10f6519d",
+  "geom": "geometry(Polygon)",
+  "records": 14,
+  "parts_dist": {
+   "1": 10,
+   "8": 2,
+   "9": 1,
+   "106": 1
+  },
+  "multi_records": 4,
+  "max_parts": 106
+ },
+ {
+  "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___14554701",
+  "geom": "geometry(Polygon)",
+  "records": 28,
+  "parts_dist": {
+   "1": 19,
+   "2": 2,
+   "3": 1,
+   "4": 2,
+   "6": 3,
+   "22": 1
+  },
+  "multi_records": 9,
+  "max_parts": 22
+ },
+ {
+  "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___41601f7d",
+  "geom": "geometry(Polygon)",
+  "records": 9,
+  "parts_dist": {
+   "1": 6,
+   "2": 2,
+   "31": 1
+  },
+  "multi_records": 3,
+  "max_parts": 31
+ },
+ {
+  "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___08396a5b",
+  "geom": "geometry(Polygon)",
+  "records": 9,
+  "parts_dist": {
+   "1": 9
+  },
+  "multi_records": 0,
+  "max_parts": 1
+ },
+ {
+  "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___a1770931",
+  "geom": "geometry(Polygon)",
+  "records": 15,
+  "parts_dist": {
+   "1": 14,
+   "2": 1
+  },
+  "multi_records": 1,
+  "max_parts": 2
+ },
+ {
+  "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___b633b408",
+  "geom": "geometry(Polygon)",
+  "records": 10,
+  "parts_dist": {
+   "1": 10
+  },
+  "multi_records": 0,
+  "max_parts": 1
+ },
+ {
+  "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___95efddd2",
+  "geom": "geometry(Polygon)",
+  "records": 9,
+  "parts_dist": {
+   "1": 9
+  },
+  "multi_records": 0,
+  "max_parts": 1
+ },
+ {
+  "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___db53d356",
+  "geom": "geometry(Polygon)",
+  "records": 11,
+  "parts_dist": {
+   "1": 10,
+   "2": 1
+  },
+  "multi_records": 1,
+  "max_parts": 2
+ },
+ {
+  "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___bc54e603",
+  "geom": "geometry(Polygon)",
+  "records": 7,
+  "parts_dist": {
+   "1": 6,
+   "2": 1
+  },
+  "multi_records": 1,
+  "max_parts": 2
+ },
+ {
+  "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___6428cc60",
+  "geom": "geometry(Polygon)",
+  "records": 18,
+  "parts_dist": {
+   "1": 17,
+   "2": 1
+  },
+  "multi_records": 1,
+  "max_parts": 2
+ },
+ {
+  "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___acc9905f",
+  "geom": "geometry(Polygon)",
+  "records": 17,
+  "parts_dist": {
+   "1": 16,
+   "2": 1
+  },
+  "multi_records": 1,
+  "max_parts": 2
+ },
+ {
+  "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___28deac49",
+  "geom": "geometry(Polygon)",
+  "records": 15,
+  "parts_dist": {
+   "1": 15
+  },
+  "multi_records": 0,
+  "max_parts": 1
+ },
+ {
+  "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___887f3c67",
+  "geom": "geometry(Polygon)",
+  "records": 7,
+  "parts_dist": {
+   "1": 4,
+   "19": 1,
+   "49": 1,
+   "104": 1
+  },
+  "multi_records": 3,
+  "max_parts": 104
+ },
+ {
+  "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___2e5c28a4",
+  "geom": "geometry(Polygon)",
+  "records": 8,
+  "parts_dist": {
+   "1": 3,
+   "2": 2,
+   "3": 1,
+   "4": 1,
+   "7": 1
+  },
+  "multi_records": 5,
+  "max_parts": 7
+ },
+ {
+  "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___a38f46bf",
+  "geom": "geometry(Polygon)",
+  "records": 1476,
+  "parts_dist": {
+   "1": 1390,
+   "2": 35,
+   "3": 10,
+   "4": 3,
+   "5": 6,
+   "6": 4,
+   "7": 3,
+   "8": 2,
+   "9": 5,
+   "10": 2,
+   "11": 1,
+   "12": 1,
+   "13": 1,
+   "14": 2,
+   "15": 1,
+   "19": 2,
+   "24": 2,
+   "25": 1,
+   "29": 1,
+   "30": 1,
+   "37": 1,
+   "66": 1,
+   "77": 1
+  },
+  "multi_records": 86,
+  "max_parts": 77
+ },
+ {
+  "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___7b39f76a",
+  "geom": "geometry(Polygon)",
+  "records": 281,
+  "parts_dist": {
+   "1": 222,
+   "2": 23,
+   "3": 9,
+   "4": 2,
+   "5": 2,
+   "6": 5,
+   "7": 1,
+   "8": 2,
+   "9": 2,
+   "10": 1,
+   "14": 1,
+   "19": 3,
+   "22": 1,
+   "29": 1,
+   "32": 1,
+   "41": 1,
+   "49": 1,
+   "68": 1,
+   "104": 1,
+   "106": 1
+  },
+  "multi_records": 59,
+  "max_parts": 106
+ },
+ {
+  "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___4c22249c",
+  "geom": "geometry(Polygon)",
+  "records": 17,
+  "parts_dist": {
+   "1": 7,
+   "2": 1,
+   "3": 1,
+   "4": 1,
+   "29": 1,
+   "33": 1,
+   "43": 1,
+   "44": 1,
+   "48": 1,
+   "127": 1,
+   "273": 1
+  },
+  "multi_records": 10,
+  "max_parts": 273
+ },
+ {
+  "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___5c3a7404",
+  "geom": "geometry(Polygon)",
+  "records": 1,
+  "parts_dist": {
+   "1": 1
+  },
+  "multi_records": 0,
+  "max_parts": 1
+ },
+ {
+  "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___2e23357f",
+  "geom": "geometry(Polygon)",
+  "records": 1,
+  "parts_dist": {
+   "1": 1
+  },
+  "multi_records": 0,
+  "max_parts": 1
+ },
+ {
+  "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___be8337f0",
+  "geom": "geometry(Polygon)",
+  "records": 9,
+  "parts_dist": {
+   "1": 8,
+   "2": 1
+  },
+  "multi_records": 1,
+  "max_parts": 2
+ },
+ {
+  "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___98322cc1",
+  "geom": "geometry(Polygon)",
+  "records": 1,
+  "parts_dist": {
+   "1": 1
+  },
+  "multi_records": 0,
+  "max_parts": 1
+ },
+ {
+  "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___3d36998c",
+  "geom": "geometry(Polygon)",
+  "records": 1,
+  "parts_dist": {
+   "1": 1
+  },
+  "multi_records": 0,
+  "max_parts": 1
+ },
+ {
+  "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___0afbb0fa",
+  "geom": "geometry(Polygon)",
+  "records": 56,
+  "parts_dist": {
+   "1": 46,
+   "2": 3,
+   "3": 1,
+   "4": 1,
+   "5": 1,
+   "6": 3,
+   "22": 1
+  },
+  "multi_records": 10,
+  "max_parts": 22
+ },
+ {
+  "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___0440c906",
+  "geom": "geometry(Polygon)",
+  "records": 20,
+  "parts_dist": {
+   "1": 18,
+   "2": 1,
+   "32": 1
+  },
+  "multi_records": 2,
+  "max_parts": 32
+ },
+ {
+  "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___966ec2f7",
+  "geom": "geometry(Polygon)",
+  "records": 27,
+  "parts_dist": {
+   "1": 21,
+   "2": 2,
+   "8": 2,
+   "9": 1,
+   "106": 1
+  },
+  "multi_records": 6,
+  "max_parts": 106
+ },
+ {
+  "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___e8458d27",
+  "geom": "geometry(Polygon)",
+  "records": 33,
+  "parts_dist": {
+   "1": 21,
+   "2": 2,
+   "3": 2,
+   "7": 1,
+   "9": 1,
+   "10": 1,
+   "14": 1,
+   "19": 1,
+   "49": 1,
+   "68": 1,
+   "104": 1
+  },
+  "multi_records": 12,
+  "max_parts": 104
+ },
+ {
+  "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___049f57cf",
+  "geom": "geometry(Polygon)",
+  "records": 4,
+  "parts_dist": {
+   "1": 4
+  },
+  "multi_records": 0,
+  "max_parts": 1
+ },
+ {
+  "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___16cb56bc",
+  "geom": "geometry(Polygon)",
+  "records": 7,
+  "parts_dist": {
+   "1": 4,
+   "2": 1,
+   "6": 1,
+   "41": 1
+  },
+  "multi_records": 3,
+  "max_parts": 41
+ },
+ {
+  "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___3aa82486",
+  "geom": "geometry(Polygon)",
+  "records": 14,
+  "parts_dist": {
+   "1": 9,
+   "2": 3,
+   "3": 1,
+   "4": 1
+  },
+  "multi_records": 5,
+  "max_parts": 4
+ },
+ {
+  "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___2057028b",
+  "geom": "geometry(Polygon)",
+  "records": 34,
+  "parts_dist": {
+   "1": 33,
+   "2": 1
+  },
+  "multi_records": 1,
+  "max_parts": 2
+ },
+ {
+  "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___a933f21d",
+  "geom": "geometry(Polygon)",
+  "records": 1,
+  "parts_dist": {
+   "2": 1
+  },
+  "multi_records": 1,
+  "max_parts": 2
+ },
+ {
+  "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___5597cc85",
+  "geom": "geometry(Polygon)",
+  "records": 35,
+  "parts_dist": {
+   "1": 32,
+   "2": 3
+  },
+  "multi_records": 3,
+  "max_parts": 2
+ },
+ {
+  "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___53ca6f73",
+  "geom": "geometry(Polygon)",
+  "records": 36,
+  "parts_dist": {
+   "1": 22,
+   "2": 5,
+   "3": 5,
+   "5": 1,
+   "6": 1,
+   "19": 2
+  },
+  "multi_records": 14,
+  "max_parts": 19
+ },
+ {
+  "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___31791b53",
+  "geom": "geometry(Polygon)",
+  "records": 1,
+  "parts_dist": {
+   "1": 1
+  },
+  "multi_records": 0,
+  "max_parts": 1
+ },
+ {
+  "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___91da6bb8",
+  "geom": "geometry(Polygon)",
+  "records": 1,
+  "parts_dist": {
+   "1": 1
+  },
+  "multi_records": 0,
+  "max_parts": 1
+ },
+ {
+  "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___b9b1f0df",
+  "geom": "geometry(Polygon)",
+  "records": 15,
+  "parts_dist": {
+   "1": 14,
+   "2": 1
+  },
+  "multi_records": 1,
+  "max_parts": 2
+ },
+ {
+  "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___840dda22",
+  "geom": "geometry(Polygon)",
+  "records": 1,
+  "parts_dist": {
+   "1": 1
+  },
+  "multi_records": 0,
+  "max_parts": 1
+ },
+ {
+  "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___49da5650",
+  "geom": "geometry(Polygon)",
+  "records": 1,
+  "parts_dist": {
+   "1": 1
+  },
+  "multi_records": 0,
+  "max_parts": 1
+ },
+ {
+  "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___af50a12a",
+  "geom": "geometry(Polygon)",
+  "records": 218,
+  "parts_dist": {
+   "1": 205,
+   "2": 4,
+   "3": 3,
+   "4": 2,
+   "5": 1,
+   "6": 1,
+   "11": 1,
+   "12": 1
+  },
+  "multi_records": 13,
+  "max_parts": 12
+ },
+ {
+  "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___a0dc0854",
+  "geom": "geometry(Polygon)",
+  "records": 187,
+  "parts_dist": {
+   "1": 181,
+   "2": 4,
+   "5": 1,
+   "25": 1
+  },
+  "multi_records": 6,
+  "max_parts": 25
+ },
+ {
+  "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___333a619f",
+  "geom": "geometry(Polygon)",
+  "records": 97,
+  "parts_dist": {
+   "1": 86,
+   "2": 4,
+   "6": 1,
+   "7": 1,
+   "8": 1,
+   "9": 1,
+   "13": 1,
+   "15": 1,
+   "77": 1
+  },
+  "multi_records": 11,
+  "max_parts": 77
+ },
+ {
+  "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___956b47e4",
+  "geom": "geometry(Polygon)",
+  "records": 175,
+  "parts_dist": {
+   "1": 149,
+   "2": 4,
+   "3": 3,
+   "5": 2,
+   "6": 2,
+   "7": 2,
+   "8": 1,
+   "9": 4,
+   "10": 2,
+   "19": 2,
+   "24": 2,
+   "30": 1,
+   "66": 1
+  },
+  "multi_records": 26,
+  "max_parts": 66
+ },
+ {
+  "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___fdf4dd21",
+  "geom": "geometry(Polygon)",
+  "records": 4,
+  "parts_dist": {
+   "1": 4
+  },
+  "multi_records": 0,
+  "max_parts": 1
+ },
+ {
+  "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___5ebd0fb8",
+  "geom": "geometry(Polygon)",
+  "records": 25,
+  "parts_dist": {
+   "1": 21,
+   "2": 1,
+   "3": 1,
+   "5": 1,
+   "37": 1
+  },
+  "multi_records": 4,
+  "max_parts": 37
+ },
+ {
+  "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___a698b05f",
+  "geom": "geometry(Polygon)",
+  "records": 114,
+  "parts_dist": {
+   "1": 110,
+   "2": 4
+  },
+  "multi_records": 4,
+  "max_parts": 2
+ },
+ {
+  "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___db8f50ec",
+  "geom": "geometry(Polygon)",
+  "records": 115,
+  "parts_dist": {
+   "1": 112,
+   "2": 3
+  },
+  "multi_records": 3,
+  "max_parts": 2
+ },
+ {
+  "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___320948c2",
+  "geom": "geometry(Polygon)",
+  "records": 1,
+  "parts_dist": {
+   "29": 1
+  },
+  "multi_records": 1,
+  "max_parts": 29
+ },
+ {
+  "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___5c598532",
+  "geom": "geometry(Polygon)",
+  "records": 1,
+  "parts_dist": {
+   "2": 1
+  },
+  "multi_records": 1,
+  "max_parts": 2
+ },
+ {
+  "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___9ed4ae48",
+  "geom": "geometry(Polygon)",
+  "records": 143,
+  "parts_dist": {
+   "1": 141,
+   "2": 2
+  },
+  "multi_records": 2,
+  "max_parts": 2
+ },
+ {
+  "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___967fca04",
+  "geom": "geometry(Polygon)",
+  "records": 377,
+  "parts_dist": {
+   "1": 363,
+   "2": 7,
+   "3": 3,
+   "4": 1,
+   "5": 1,
+   "14": 2
+  },
+  "multi_records": 14,
+  "max_parts": 14
+ },
+ {
+  "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___be08fbb6",
+  "geom": "geometry(Polygon)",
+  "records": 1,
+  "parts_dist": {
+   "1": 1
+  },
+  "multi_records": 0,
+  "max_parts": 1
+ },
+ {
+  "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___d1b3c673",
+  "geom": "geometry(Polygon)",
+  "records": 1,
+  "parts_dist": {
+   "1": 1
+  },
+  "multi_records": 0,
+  "max_parts": 1
+ },
+ {
+  "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___0b368acb",
+  "geom": "geometry(Polygon)",
+  "records": 1,
+  "parts_dist": {
+   "1": 1
+  },
+  "multi_records": 0,
+  "max_parts": 1
+ },
+ {
+  "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___5f826b40",
+  "geom": "geometry(Polygon)",
+  "records": 1,
+  "parts_dist": {
+   "1": 1
+  },
+  "multi_records": 0,
+  "max_parts": 1
+ },
+ {
+  "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___69aef7c7",
+  "geom": "geometry(Polygon)",
+  "records": 1,
+  "parts_dist": {
+   "1": 1
+  },
+  "multi_records": 0,
+  "max_parts": 1
+ },
+ {
+  "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___00a0ccea",
+  "geom": "geometry(Polygon)",
+  "records": 1,
+  "parts_dist": {
+   "48": 1
+  },
+  "multi_records": 1,
+  "max_parts": 48
+ },
+ {
+  "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___3b0d8bed",
+  "geom": "geometry(Polygon)",
+  "records": 1,
+  "parts_dist": {
+   "33": 1
+  },
+  "multi_records": 1,
+  "max_parts": 33
+ },
+ {
+  "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___4e4c7df0",
+  "geom": "geometry(Polygon)",
+  "records": 1,
+  "parts_dist": {
+   "127": 1
+  },
+  "multi_records": 1,
+  "max_parts": 127
+ },
+ {
+  "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___9b7fb5e2",
+  "geom": "geometry(Polygon)",
+  "records": 1,
+  "parts_dist": {
+   "273": 1
+  },
+  "multi_records": 1,
+  "max_parts": 273
+ },
+ {
+  "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___2009f11e",
+  "geom": "geometry(Polygon)",
+  "records": 1,
+  "parts_dist": {
+   "3": 1
+  },
+  "multi_records": 1,
+  "max_parts": 3
+ },
+ {
+  "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___350ad8e9",
+  "geom": "geometry(Polygon)",
+  "records": 1,
+  "parts_dist": {
+   "44": 1
+  },
+  "multi_records": 1,
+  "max_parts": 44
+ },
+ {
+  "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___987e825c",
+  "geom": "geometry(Polygon)",
+  "records": 1,
+  "parts_dist": {
+   "4": 1
+  },
+  "multi_records": 1,
+  "max_parts": 4
+ },
+ {
+  "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___f0064ba3",
+  "geom": "geometry(Polygon)",
+  "records": 1,
+  "parts_dist": {
+   "1": 1
+  },
+  "multi_records": 0,
+  "max_parts": 1
+ },
+ {
+  "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___4ce541a3",
+  "geom": "geometry(Polygon)",
+  "records": 1,
+  "parts_dist": {
+   "2": 1
+  },
+  "multi_records": 1,
+  "max_parts": 2
+ },
+ {
+  "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___68fc2307",
+  "geom": "geometry(Polygon)",
+  "records": 1,
+  "parts_dist": {
+   "1": 1
+  },
+  "multi_records": 0,
+  "max_parts": 1
+ },
+ {
+  "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___f623811c",
+  "geom": "geometry(Polygon)",
+  "records": 1,
+  "parts_dist": {
+   "43": 1
+  },
+  "multi_records": 1,
+  "max_parts": 43
+ },
+ {
+  "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___2504a30a",
+  "geom": "geometry(Polygon)",
+  "records": 1625,
+  "parts_dist": {
+   "1": 1543,
+   "2": 26,
+   "3": 11,
+   "4": 4,
+   "5": 7,
+   "6": 4,
+   "7": 4,
+   "8": 3,
+   "9": 4,
+   "10": 1,
+   "11": 1,
+   "12": 1,
+   "13": 1,
+   "14": 3,
+   "15": 1,
+   "16": 1,
+   "19": 1,
+   "23": 1,
+   "24": 2,
+   "25": 1,
+   "29": 2,
+   "34": 1,
+   "47": 1,
+   "66": 1
+  },
+  "multi_records": 82,
+  "max_parts": 66
+ },
+ {
+  "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___108ea5f5",
+  "geom": "geometry(Polygon)",
+  "records": 305,
+  "parts_dist": {
+   "1": 259,
+   "2": 15,
+   "3": 4,
+   "4": 2,
+   "5": 2,
+   "6": 1,
+   "7": 1,
+   "8": 3,
+   "9": 3,
+   "10": 1,
+   "12": 2,
+   "14": 1,
+   "19": 1,
+   "21": 1,
+   "22": 1,
+   "25": 1,
+   "27": 1,
+   "29": 2,
+   "44": 1,
+   "68": 1,
+   "104": 1,
+   "106": 1
+  },
+  "multi_records": 46,
+  "max_parts": 106
+ },
+ {
+  "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___6cb2fd96",
+  "geom": "geometry(Polygon)",
+  "records": 26,
+  "parts_dist": {
+   "1": 10,
+   "2": 4,
+   "3": 2,
+   "4": 1,
+   "5": 1,
+   "21": 1,
+   "25": 1,
+   "29": 1,
+   "42": 1,
+   "44": 1,
+   "98": 1,
+   "168": 1,
+   "173": 1
+  },
+  "multi_records": 16,
+  "max_parts": 173
+ },
+ {
+  "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___f6b38acd",
+  "geom": "geometry(Polygon)",
+  "records": 101,
+  "parts_dist": {
+   "1": 101
+  },
+  "multi_records": 0,
+  "max_parts": 1
+ },
+ {
+  "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___d34a3e8f",
+  "geom": "geometry(Polygon)",
+  "records": 162,
+  "parts_dist": {
+   "1": 158,
+   "2": 1,
+   "3": 1,
+   "4": 1,
+   "14": 1
+  },
+  "multi_records": 4,
+  "max_parts": 14
+ },
+ {
+  "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___6a615eda",
+  "geom": "geometry(Polygon)",
+  "records": 22,
+  "parts_dist": {
+   "1": 17,
+   "2": 1,
+   "3": 1,
+   "6": 1,
+   "8": 1,
+   "29": 1
+  },
+  "multi_records": 5,
+  "max_parts": 29
+ },
+ {
+  "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___39b9f1b4",
+  "geom": "geometry(Polygon)",
+  "records": 31,
+  "parts_dist": {
+   "1": 31
+  },
+  "multi_records": 0,
+  "max_parts": 1
+ },
+ {
+  "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___37f2fba0",
+  "geom": "geometry(Polygon)",
+  "records": 7,
+  "parts_dist": {
+   "1": 7
+  },
+  "multi_records": 0,
+  "max_parts": 1
+ },
+ {
+  "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___eab39eb4",
+  "geom": "geometry(Polygon)",
+  "records": 135,
+  "parts_dist": {
+   "1": 134,
+   "2": 1
+  },
+  "multi_records": 1,
+  "max_parts": 2
+ },
+ {
+  "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___5ba76825",
+  "geom": "geometry(Polygon)",
+  "records": 103,
+  "parts_dist": {
+   "1": 95,
+   "2": 4,
+   "3": 2,
+   "5": 1,
+   "14": 1
+  },
+  "multi_records": 8,
+  "max_parts": 14
+ },
+ {
+  "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___5d074aeb",
+  "geom": "geometry(Polygon)",
+  "records": 109,
+  "parts_dist": {
+   "1": 109
+  },
+  "multi_records": 0,
+  "max_parts": 1
+ },
+ {
+  "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___9c43a786",
+  "geom": "geometry(Polygon)",
+  "records": 102,
+  "parts_dist": {
+   "1": 94,
+   "2": 4,
+   "3": 1,
+   "5": 1,
+   "6": 1,
+   "25": 1
+  },
+  "multi_records": 8,
+  "max_parts": 25
+ },
+ {
+  "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___8bd5daca",
+  "geom": "geometry(Polygon)",
+  "records": 5,
+  "parts_dist": {
+   "1": 5
+  },
+  "multi_records": 0,
+  "max_parts": 1
+ },
+ {
+  "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___c94c15d0",
+  "geom": "geometry(Polygon)",
+  "records": 1,
+  "parts_dist": {
+   "5": 1
+  },
+  "multi_records": 1,
+  "max_parts": 5
+ },
+ {
+  "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___0cf623c3",
+  "geom": "geometry(Polygon)",
+  "records": 1,
+  "parts_dist": {
+   "1": 1
+  },
+  "multi_records": 0,
+  "max_parts": 1
+ },
+ {
+  "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___02b6937a",
+  "geom": "geometry(Polygon)",
+  "records": 1,
+  "parts_dist": {
+   "1": 1
+  },
+  "multi_records": 0,
+  "max_parts": 1
+ },
+ {
+  "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___6f9ef575",
+  "geom": "geometry(Polygon)",
+  "records": 8,
+  "parts_dist": {
+   "1": 4,
+   "9": 1,
+   "10": 1,
+   "14": 1,
+   "68": 1
+  },
+  "multi_records": 4,
+  "max_parts": 68
+ },
+ {
+  "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___56c8ac02",
+  "geom": "geometry(Polygon)",
+  "records": 10,
+  "parts_dist": {
+   "1": 2,
+   "7": 1,
+   "8": 2,
+   "9": 2,
+   "12": 1,
+   "22": 1,
+   "106": 1
+  },
+  "multi_records": 8,
+  "max_parts": 106
+ },
+ {
+  "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___b420fed2",
+  "geom": "geometry(Polygon)",
+  "records": 23,
+  "parts_dist": {
+   "1": 20,
+   "2": 3
+  },
+  "multi_records": 3,
+  "max_parts": 2
+ },
+ {
+  "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___10a773c1",
+  "geom": "geometry(Polygon)",
+  "records": 25,
+  "parts_dist": {
+   "1": 23,
+   "2": 2
+  },
+  "multi_records": 2,
+  "max_parts": 2
+ },
+ {
+  "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___f1675b8c",
+  "geom": "geometry(Polygon)",
+  "records": 19,
+  "parts_dist": {
+   "1": 18,
+   "4": 1
+  },
+  "multi_records": 1,
+  "max_parts": 4
+ },
+ {
+  "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___7b7dad70",
+  "geom": "geometry(Polygon)",
+  "records": 7,
+  "parts_dist": {
+   "1": 6,
+   "2": 1
+  },
+  "multi_records": 1,
+  "max_parts": 2
+ },
+ {
+  "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___86f8f22e",
+  "geom": "geometry(Polygon)",
+  "records": 12,
+  "parts_dist": {
+   "1": 9,
+   "2": 1,
+   "3": 1,
+   "19": 1
+  },
+  "multi_records": 3,
+  "max_parts": 19
+ },
+ {
+  "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___bd1c017e",
+  "geom": "geometry(Polygon)",
+  "records": 13,
+  "parts_dist": {
+   "1": 12,
+   "2": 1
+  },
+  "multi_records": 1,
+  "max_parts": 2
+ },
+ {
+  "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___3717f2d2",
+  "geom": "geometry(Polygon)",
+  "records": 22,
+  "parts_dist": {
+   "1": 17,
+   "2": 1,
+   "3": 1,
+   "6": 1,
+   "8": 1,
+   "29": 1
+  },
+  "multi_records": 5,
+  "max_parts": 29
+ },
+ {
+  "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___40098e34",
+  "geom": "geometry(Polygon)",
+  "records": 31,
+  "parts_dist": {
+   "1": 31
+  },
+  "multi_records": 0,
+  "max_parts": 1
+ },
+ {
+  "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___5f500692",
+  "geom": "geometry(Polygon)",
+  "records": 1,
+  "parts_dist": {
+   "1": 1
+  },
+  "multi_records": 0,
+  "max_parts": 1
+ },
+ {
+  "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___421fd0ec",
+  "geom": "geometry(Polygon)",
+  "records": 19,
+  "parts_dist": {
+   "1": 17,
+   "2": 2
+  },
+  "multi_records": 2,
+  "max_parts": 2
+ },
+ {
+  "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___b672c20a",
+  "geom": "geometry(Polygon)",
+  "records": 6,
+  "parts_dist": {
+   "1": 4,
+   "5": 1,
+   "21": 1
+  },
+  "multi_records": 2,
+  "max_parts": 21
+ },
+ {
+  "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___2b18a112",
+  "geom": "geometry(Polygon)",
+  "records": 27,
+  "parts_dist": {
+   "1": 27
+  },
+  "multi_records": 0,
+  "max_parts": 1
+ },
+ {
+  "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___860bd332",
+  "geom": "geometry(Polygon)",
+  "records": 8,
+  "parts_dist": {
+   "1": 7,
+   "2": 1
+  },
+  "multi_records": 1,
+  "max_parts": 2
+ },
+ {
+  "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___4a16dc92",
+  "geom": "geometry(Polygon)",
+  "records": 1,
+  "parts_dist": {
+   "1": 1
+  },
+  "multi_records": 0,
+  "max_parts": 1
+ },
+ {
+  "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___a3802730",
+  "geom": "geometry(Polygon)",
+  "records": 1,
+  "parts_dist": {
+   "29": 1
+  },
+  "multi_records": 1,
+  "max_parts": 29
+ },
+ {
+  "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___8e9ff776",
+  "geom": "geometry(Polygon)",
+  "records": 1,
+  "parts_dist": {
+   "1": 1
+  },
+  "multi_records": 0,
+  "max_parts": 1
+ },
+ {
+  "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___26b1f0d0",
+  "geom": "geometry(Polygon)",
+  "records": 1,
+  "parts_dist": {
+   "3": 1
+  },
+  "multi_records": 1,
+  "max_parts": 3
+ },
+ {
+  "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___fb6d204e",
+  "geom": "geometry(Polygon)",
+  "records": 34,
+  "parts_dist": {
+   "1": 32,
+   "2": 1,
+   "4": 1
+  },
+  "multi_records": 2,
+  "max_parts": 4
+ },
+ {
+  "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___c881e893",
+  "geom": "geometry(Polygon)",
+  "records": 17,
+  "parts_dist": {
+   "1": 13,
+   "2": 1,
+   "3": 1,
+   "12": 1,
+   "27": 1
+  },
+  "multi_records": 4,
+  "max_parts": 27
+ },
+ {
+  "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___cce00a32",
+  "geom": "geometry(Polygon)",
+  "records": 11,
+  "parts_dist": {
+   "1": 7,
+   "2": 1,
+   "25": 1,
+   "44": 1,
+   "104": 1
+  },
+  "multi_records": 4,
+  "max_parts": 104
+ },
+ {
+  "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___2fd86e79",
+  "geom": "geometry(Polygon)",
+  "records": 5,
+  "parts_dist": {
+   "1": 5
+  },
+  "multi_records": 0,
+  "max_parts": 1
+ },
+ {
+  "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___0a7949e7",
+  "geom": "geometry(Polygon)",
+  "records": 2436,
+  "parts_dist": {
+   "0": 2,
+   "1": 2266,
+   "2": 89,
+   "3": 30,
+   "4": 9,
+   "5": 9,
+   "6": 5,
+   "7": 4,
+   "9": 5,
+   "10": 1,
+   "11": 1,
+   "12": 3,
+   "13": 4,
+   "14": 1,
+   "19": 2,
+   "20": 1,
+   "21": 1,
+   "23": 1,
+   "38": 1,
+   "47": 1
+  },
+  "multi_records": 168,
+  "max_parts": 47
+ },
+ {
+  "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___6170dc2e",
+  "geom": "geometry(Polygon)",
+  "records": 1487,
+  "parts_dist": {
+   "1": 1382,
+   "2": 44,
+   "3": 18,
+   "4": 4,
+   "5": 6,
+   "6": 4,
+   "7": 3,
+   "8": 2,
+   "9": 5,
+   "10": 4,
+   "13": 1,
+   "14": 2,
+   "15": 1,
+   "19": 4,
+   "22": 1,
+   "24": 2,
+   "29": 1,
+   "30": 1,
+   "47": 1,
+   "81": 1
+  },
+  "multi_records": 105,
+  "max_parts": 81
+ },
+ {
+  "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___1dd5b936",
+  "geom": "geometry(Polygon)",
+  "records": 38,
+  "parts_dist": {
+   "1": 17,
+   "2": 6,
+   "3": 6,
+   "12": 1,
+   "20": 1,
+   "25": 1,
+   "29": 1,
+   "45": 1,
+   "48": 1,
+   "98": 1,
+   "128": 1,
+   "184": 1
+  },
+  "multi_records": 21,
+  "max_parts": 184
+ },
+ {
+  "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___47f360e7",
+  "geom": "geometry(Polygon)",
+  "records": 410,
+  "parts_dist": {
+   "1": 336,
+   "2": 36,
+   "3": 9,
+   "4": 4,
+   "5": 3,
+   "6": 4,
+   "7": 1,
+   "8": 2,
+   "9": 2,
+   "10": 1,
+   "11": 1,
+   "14": 1,
+   "19": 3,
+   "20": 1,
+   "22": 1,
+   "29": 1,
+   "49": 1,
+   "68": 1,
+   "104": 1,
+   "106": 1
+  },
+  "multi_records": 74,
+  "max_parts": 106
+ },
+ {
+  "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___115099c6",
+  "geom": "geometry(Polygon)",
+  "records": 1458,
+  "parts_dist": {
+   "1": 1372,
+   "2": 32,
+   "3": 11,
+   "4": 4,
+   "5": 5,
+   "6": 4,
+   "7": 4,
+   "8": 2,
+   "9": 5,
+   "10": 2,
+   "11": 1,
+   "12": 1,
+   "13": 1,
+   "14": 2,
+   "15": 1,
+   "19": 3,
+   "23": 1,
+   "24": 2,
+   "29": 2,
+   "30": 1,
+   "47": 1,
+   "81": 1
+  },
+  "multi_records": 86,
+  "max_parts": 81
+ },
+ {
+  "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___789c1e33",
+  "geom": "geometry(Polygon)",
+  "records": 44,
+  "parts_dist": {
+   "1": 27,
+   "2": 4,
+   "3": 1,
+   "5": 2,
+   "9": 1,
+   "19": 1,
+   "27": 1,
+   "29": 1,
+   "33": 1,
+   "41": 1,
+   "48": 1,
+   "98": 1,
+   "127": 1,
+   "168": 1
+  },
+  "multi_records": 17,
+  "max_parts": 168
+ },
+ {
+  "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___3c0ec0b3",
+  "geom": "geometry(Polygon)",
+  "records": 398,
+  "parts_dist": {
+   "1": 340,
+   "2": 25,
+   "3": 5,
+   "4": 5,
+   "5": 1,
+   "6": 4,
+   "7": 1,
+   "8": 2,
+   "9": 2,
+   "10": 1,
+   "14": 1,
+   "15": 1,
+   "17": 1,
+   "19": 1,
+   "22": 1,
+   "29": 1,
+   "31": 1,
+   "34": 1,
+   "49": 1,
+   "68": 1,
+   "104": 1,
+   "106": 1
+  },
+  "multi_records": 58,
+  "max_parts": 106
+ },
+ {
+  "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___300503b3",
+  "geom": "geometry(Polygon)",
+  "records": 206,
+  "parts_dist": {
+   "1": 173,
+   "2": 24,
+   "3": 6,
+   "4": 1,
+   "5": 1,
+   "6": 1
+  },
+  "multi_records": 33,
+  "max_parts": 6
+ },
+ {
+  "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___91b5866f",
+  "geom": "geometry(Polygon)",
+  "records": 9,
+  "parts_dist": {
+   "1": 5,
+   "3": 2,
+   "6": 1,
+   "16": 1
+  },
+  "multi_records": 4,
+  "max_parts": 16
+ },
+ {
+  "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___19e61973",
+  "geom": "geometry(Polygon)",
+  "records": 69,
+  "parts_dist": {
+   "1": 59,
+   "2": 6,
+   "3": 2,
+   "5": 1,
+   "6": 1
+  },
+  "multi_records": 10,
+  "max_parts": 6
+ },
+ {
+  "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___a0ba29c3",
+  "geom": "geometry(Polygon)",
+  "records": 1986,
+  "parts_dist": {
+   "1": 1812,
+   "2": 95,
+   "3": 31,
+   "4": 12,
+   "5": 5,
+   "6": 6,
+   "7": 2,
+   "8": 3,
+   "9": 2,
+   "10": 3,
+   "11": 5,
+   "12": 1,
+   "13": 2,
+   "14": 1,
+   "15": 1,
+   "16": 1,
+   "17": 1,
+   "29": 1,
+   "45": 1,
+   "60": 1
+  },
+  "multi_records": 174,
+  "max_parts": 60
+ },
+ {
+  "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___8f49c691",
+  "geom": "geometry(Polygon)",
+  "records": 381,
+  "parts_dist": {
+   "1": 288,
+   "2": 52,
+   "3": 11,
+   "4": 9,
+   "5": 1,
+   "6": 2,
+   "7": 4,
+   "8": 2,
+   "9": 1,
+   "10": 2,
+   "11": 1,
+   "16": 1,
+   "17": 2,
+   "19": 1,
+   "22": 1,
+   "32": 1,
+   "41": 1,
+   "57": 1
+  },
+  "multi_records": 93,
+  "max_parts": 57
+ },
+ {
+  "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___2ca1cd8b",
+  "geom": "geometry(Polygon)",
+  "records": 27,
+  "parts_dist": {
+   "1": 10,
+   "2": 5,
+   "3": 5,
+   "12": 1,
+   "17": 2,
+   "34": 1,
+   "39": 1,
+   "76": 1,
+   "93": 1
+  },
+  "multi_records": 17,
+  "max_parts": 93
+ },
+ {
+  "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___75a79592",
+  "geom": "geometry(Polygon)",
+  "records": 2420,
+  "parts_dist": {
+   "1": 2272,
+   "2": 80,
+   "3": 19,
+   "4": 13,
+   "5": 4,
+   "6": 3,
+   "7": 6,
+   "8": 5,
+   "9": 5,
+   "10": 2,
+   "11": 2,
+   "13": 1,
+   "14": 1,
+   "15": 3,
+   "18": 1,
+   "19": 1,
+   "33": 1,
+   "83": 1
+  },
+  "multi_records": 148,
+  "max_parts": 83
+ },
+ {
+  "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___9b1dd079",
+  "geom": "geometry(Polygon)",
+  "records": 2975,
+  "parts_dist": {
+   "1": 2933,
+   "2": 42
+  },
+  "multi_records": 42,
+  "max_parts": 2
+ },
+ {
+  "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___4dd6945e",
+  "geom": "geometry(Polygon)",
+  "records": 2975,
+  "parts_dist": {
+   "1": 2933,
+   "2": 42
+  },
+  "multi_records": 42,
+  "max_parts": 2
+ },
+ {
+  "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___ab698157",
+  "geom": "geometry(Polygon)",
+  "records": 2975,
+  "parts_dist": {
+   "1": 2933,
+   "2": 42
+  },
+  "multi_records": 42,
+  "max_parts": 2
+ },
+ {
+  "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___05250c00",
+  "geom": "geometry(Polygon)",
+  "records": 346,
+  "parts_dist": {
+   "1": 282,
+   "2": 27,
+   "3": 3,
+   "4": 5,
+   "5": 3,
+   "6": 4,
+   "7": 3,
+   "8": 1,
+   "9": 1,
+   "10": 1,
+   "11": 1,
+   "12": 3,
+   "16": 2,
+   "17": 1,
+   "19": 2,
+   "20": 1,
+   "22": 1,
+   "26": 1,
+   "27": 1,
+   "33": 1,
+   "44": 1,
+   "124": 1
+  },
+  "multi_records": 64,
+  "max_parts": 124
+ },
+ {
+  "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___5dada61a",
+  "geom": "geometry(Polygon)",
+  "records": 33,
+  "parts_dist": {
+   "1": 21,
+   "4": 1,
+   "11": 1,
+   "12": 1,
+   "14": 1,
+   "19": 1,
+   "27": 1,
+   "40": 1,
+   "43": 1,
+   "53": 1,
+   "87": 1,
+   "89": 1,
+   "125": 1
+  },
+  "multi_records": 12,
+  "max_parts": 125
+ },
+ {
+  "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___cd442878",
+  "geom": "geometry(LineString)",
+  "records": 160,
+  "parts_dist": {
+   "1": 158,
+   "49": 1,
+   "248": 1
+  },
+  "multi_records": 2,
+  "max_parts": 248
+ },
+ {
+  "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___e8702c20",
+  "geom": "geometry(Polygon)",
+  "records": 370,
+  "parts_dist": {
+   "1": 342,
+   "2": 10,
+   "3": 3,
+   "4": 2,
+   "5": 1,
+   "6": 4,
+   "7": 1,
+   "9": 1,
+   "19": 1,
+   "21": 1,
+   "22": 2,
+   "40": 1,
+   "103": 1
+  },
+  "multi_records": 28,
+  "max_parts": 103
+ },
+ {
+  "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___08625ecf",
+  "geom": "geometry(Polygon)",
+  "records": 320,
+  "parts_dist": {
+   "1": 270,
+   "2": 21,
+   "3": 7,
+   "4": 5,
+   "5": 3,
+   "6": 1,
+   "7": 1,
+   "8": 1,
+   "10": 1,
+   "11": 3,
+   "16": 2,
+   "22": 1,
+   "23": 1,
+   "49": 1,
+   "139": 1,
+   "247": 1
+  },
+  "multi_records": 50,
+  "max_parts": 247
+ },
+ {
+  "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___4ab39339",
+  "geom": "geometry(Polygon)",
+  "records": 320,
+  "parts_dist": {
+   "1": 270,
+   "2": 21,
+   "3": 7,
+   "4": 5,
+   "5": 3,
+   "6": 1,
+   "7": 1,
+   "8": 1,
+   "10": 1,
+   "11": 3,
+   "16": 2,
+   "22": 1,
+   "23": 1,
+   "49": 1,
+   "139": 1,
+   "247": 1
+  },
+  "multi_records": 50,
+  "max_parts": 247
+ },
+ {
+  "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___76ade101",
+  "geom": "geometry(Polygon)",
+  "records": 32,
+  "parts_dist": {
+   "1": 15,
+   "2": 3,
+   "4": 2,
+   "6": 1,
+   "8": 1,
+   "9": 1,
+   "11": 1,
+   "12": 1,
+   "17": 1,
+   "24": 1,
+   "29": 1,
+   "38": 2,
+   "49": 1,
+   "247": 1
+  },
+  "multi_records": 17,
+  "max_parts": 247
+ },
+ {
+  "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___dedc3d1a",
+  "geom": "geometry(LineString)",
+  "records": 2778,
+  "parts_dist": {
+   "1": 2617,
+   "2": 116,
+   "3": 24,
+   "4": 9,
+   "5": 3,
+   "6": 1,
+   "7": 1,
+   "8": 2,
+   "12": 1,
+   "31": 1,
+   "49": 1,
+   "73": 1,
+   "104": 1
+  },
+  "multi_records": 161,
+  "max_parts": 104
+ },
+ {
+  "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___8d7088d1",
+  "geom": "geometry(Polygon)",
+  "records": 11,
+  "parts_dist": {
+   "1": 1,
+   "4": 1,
+   "8": 3,
+   "11": 3,
+   "17": 2,
+   "20": 1
+  },
+  "multi_records": 10,
+  "max_parts": 20
+ },
+ {
+  "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___a7ddbf87",
+  "geom": "geometry(Polygon)",
+  "records": 11,
+  "parts_dist": {
+   "1": 1,
+   "4": 1,
+   "8": 3,
+   "11": 3,
+   "17": 2,
+   "20": 1
+  },
+  "multi_records": 10,
+  "max_parts": 20
+ },
+ {
+  "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___c8b2f9ae",
+  "geom": "geometry(Polygon)",
+  "records": 320,
+  "parts_dist": {
+   "1": 270,
+   "2": 21,
+   "3": 7,
+   "4": 5,
+   "5": 3,
+   "6": 1,
+   "7": 1,
+   "8": 1,
+   "10": 1,
+   "11": 3,
+   "16": 2,
+   "22": 1,
+   "23": 1,
+   "49": 1,
+   "139": 1,
+   "247": 1
+  },
+  "multi_records": 50,
+  "max_parts": 247
+ },
+ {
+  "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___4078bee7",
+  "geom": "geometry(Polygon)",
+  "records": 320,
+  "parts_dist": {
+   "1": 270,
+   "2": 21,
+   "3": 7,
+   "4": 5,
+   "5": 3,
+   "6": 1,
+   "7": 1,
+   "8": 1,
+   "10": 1,
+   "11": 3,
+   "16": 2,
+   "22": 1,
+   "23": 1,
+   "49": 1,
+   "139": 1,
+   "247": 1
+  },
+  "multi_records": 50,
+  "max_parts": 247
+ },
+ {
+  "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___70c98c22",
+  "geom": "geometry(Polygon)",
+  "records": 32,
+  "parts_dist": {
+   "1": 15,
+   "2": 3,
+   "4": 2,
+   "6": 1,
+   "8": 1,
+   "9": 1,
+   "11": 1,
+   "12": 1,
+   "17": 1,
+   "24": 1,
+   "29": 1,
+   "38": 2,
+   "49": 1,
+   "247": 1
+  },
+  "multi_records": 17,
+  "max_parts": 247
+ },
+ {
+  "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___ad4a9ea9",
+  "geom": "geometry(Polygon)",
+  "records": 1191,
+  "parts_dist": {
+   "1": 1085,
+   "2": 71,
+   "3": 16,
+   "4": 7,
+   "5": 3,
+   "6": 3,
+   "8": 1,
+   "11": 1,
+   "13": 1,
+   "15": 1,
+   "16": 1,
+   "29": 1
+  },
+  "multi_records": 106,
+  "max_parts": 29
+ },
+ {
+  "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___2162a793",
+  "geom": "geometry(Polygon)",
+  "records": 1191,
+  "parts_dist": {
+   "1": 1085,
+   "2": 71,
+   "3": 16,
+   "4": 7,
+   "5": 3,
+   "6": 3,
+   "8": 1,
+   "11": 1,
+   "13": 1,
+   "15": 1,
+   "16": 1,
+   "29": 1
+  },
+  "multi_records": 106,
+  "max_parts": 29
+ },
+ {
+  "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___5993752c",
+  "geom": "geometry(Polygon)",
+  "records": 202,
+  "parts_dist": {
+   "1": 146,
+   "2": 34,
+   "3": 5,
+   "4": 7,
+   "6": 1,
+   "7": 3,
+   "8": 1,
+   "16": 1,
+   "17": 1,
+   "22": 1,
+   "32": 1,
+   "41": 1
+  },
+  "multi_records": 56,
+  "max_parts": 41
+ },
+ {
+  "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___9690c1dc",
+  "geom": "geometry(Polygon)",
+  "records": 13,
+  "parts_dist": {
+   "1": 2,
+   "2": 3,
+   "3": 2,
+   "12": 1,
+   "17": 2,
+   "35": 1,
+   "46": 1,
+   "76": 1
+  },
+  "multi_records": 11,
+  "max_parts": 76
+ },
+ {
+  "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___c9139ea9",
+  "geom": "geometry(Polygon)",
+  "records": 2016,
+  "parts_dist": {
+   "1": 1436,
+   "2": 237,
+   "3": 76,
+   "4": 64,
+   "5": 14,
+   "6": 22,
+   "7": 11,
+   "8": 13,
+   "9": 4,
+   "10": 17,
+   "11": 13,
+   "12": 10,
+   "13": 5,
+   "14": 8,
+   "15": 14,
+   "16": 4,
+   "17": 12,
+   "18": 5,
+   "19": 8,
+   "20": 10,
+   "21": 10,
+   "22": 4,
+   "23": 7,
+   "24": 2,
+   "25": 1,
+   "26": 1,
+   "29": 4,
+   "31": 1,
+   "42": 1,
+   "44": 1,
+   "51": 1
+  },
+  "multi_records": 580,
+  "max_parts": 51
+ },
+ {
+  "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___39468245",
+  "geom": "geometry(Polygon)",
+  "records": 2016,
+  "parts_dist": {
+   "1": 1436,
+   "2": 237,
+   "3": 76,
+   "4": 64,
+   "5": 14,
+   "6": 22,
+   "7": 11,
+   "8": 13,
+   "9": 4,
+   "10": 17,
+   "11": 13,
+   "12": 10,
+   "13": 5,
+   "14": 8,
+   "15": 14,
+   "16": 4,
+   "17": 12,
+   "18": 5,
+   "19": 8,
+   "20": 10,
+   "21": 10,
+   "22": 4,
+   "23": 7,
+   "24": 2,
+   "25": 1,
+   "26": 1,
+   "29": 4,
+   "31": 1,
+   "42": 1,
+   "44": 1,
+   "51": 1
+  },
+  "multi_records": 580,
+  "max_parts": 51
+ },
+ {
+  "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___e5749c17",
+  "geom": "geometry(Polygon)",
+  "records": 487,
+  "parts_dist": {
+   "1": 156,
+   "2": 52,
+   "3": 59,
+   "4": 20,
+   "5": 4,
+   "6": 4,
+   "7": 9,
+   "8": 14,
+   "9": 1,
+   "10": 2,
+   "11": 15,
+   "12": 8,
+   "13": 14,
+   "14": 8,
+   "17": 5,
+   "19": 5,
+   "20": 1,
+   "21": 2,
+   "22": 4,
+   "23": 2,
+   "29": 2,
+   "30": 4,
+   "31": 8,
+   "32": 8,
+   "33": 6,
+   "34": 5,
+   "35": 18,
+   "36": 3,
+   "37": 10,
+   "38": 4,
+   "39": 4,
+   "40": 7,
+   "41": 2,
+   "42": 1,
+   "44": 2,
+   "45": 6,
+   "46": 2,
+   "47": 1,
+   "48": 5,
+   "49": 1,
+   "52": 1,
+   "53": 1,
+   "55": 1
+  },
+  "multi_records": 331,
+  "max_parts": 55
+ },
+ {
+  "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___6d299c04",
+  "geom": "geometry(Polygon)",
+  "records": 487,
+  "parts_dist": {
+   "1": 156,
+   "2": 52,
+   "3": 59,
+   "4": 20,
+   "5": 4,
+   "6": 4,
+   "7": 9,
+   "8": 14,
+   "9": 1,
+   "10": 2,
+   "11": 15,
+   "12": 8,
+   "13": 14,
+   "14": 8,
+   "17": 5,
+   "19": 5,
+   "20": 1,
+   "21": 2,
+   "22": 4,
+   "23": 2,
+   "29": 2,
+   "30": 4,
+   "31": 8,
+   "32": 8,
+   "33": 6,
+   "34": 5,
+   "35": 18,
+   "36": 3,
+   "37": 10,
+   "38": 4,
+   "39": 4,
+   "40": 7,
+   "41": 2,
+   "42": 1,
+   "44": 2,
+   "45": 6,
+   "46": 2,
+   "47": 1,
+   "48": 5,
+   "49": 1,
+   "52": 1,
+   "53": 1,
+   "55": 1
+  },
+  "multi_records": 331,
+  "max_parts": 55
+ },
+ {
+  "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___38a9f254",
+  "geom": "geometry(LineString)",
+  "records": 72,
+  "parts_dist": {
+   "1": 66,
+   "2": 1,
+   "3": 2,
+   "4": 2,
+   "6": 1
+  },
+  "multi_records": 6,
+  "max_parts": 6
+ },
+ {
+  "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___bad62dd5",
+  "geom": "geometry(LineStringZ)",
+  "records": 79,
+  "parts_dist": {
+   "1": 50,
+   "2": 8,
+   "3": 11,
+   "4": 8,
+   "5": 1,
+   "6": 1
+  },
+  "multi_records": 29,
+  "max_parts": 6
+ },
+ {
+  "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___4bd584dd",
+  "geom": "geometry(Polygon)",
+  "records": 82,
+  "parts_dist": {
+   "1": 82
+  },
+  "multi_records": 0,
+  "max_parts": 1
+ },
+ {
+  "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___8ca7778e",
+  "geom": "geometry(Polygon)",
+  "records": 60,
+  "parts_dist": {
+   "1": 60
+  },
+  "multi_records": 0,
+  "max_parts": 1
+ },
+ {
+  "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___c6f94e35",
+  "geom": "geometry(Polygon)",
+  "records": 489,
+  "parts_dist": {
+   "1": 160,
+   "2": 50,
+   "3": 59,
+   "4": 20,
+   "5": 4,
+   "6": 4,
+   "7": 9,
+   "8": 14,
+   "9": 1,
+   "10": 2,
+   "11": 15,
+   "12": 8,
+   "13": 14,
+   "14": 8,
+   "17": 5,
+   "19": 5,
+   "20": 1,
+   "21": 2,
+   "22": 4,
+   "23": 2,
+   "29": 2,
+   "30": 4,
+   "31": 8,
+   "32": 8,
+   "33": 6,
+   "34": 5,
+   "35": 18,
+   "36": 3,
+   "37": 10,
+   "38": 4,
+   "39": 4,
+   "40": 7,
+   "41": 2,
+   "42": 1,
+   "43": 1,
+   "44": 2,
+   "45": 6,
+   "46": 1,
+   "47": 1,
+   "48": 5,
+   "49": 1,
+   "52": 1,
+   "53": 1,
+   "55": 1
+  },
+  "multi_records": 329,
+  "max_parts": 55
+ },
+ {
+  "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___8dffe524",
+  "geom": "geometry(LineString)",
+  "records": 160,
+  "parts_dist": {
+   "1": 158,
+   "49": 1,
+   "248": 1
+  },
+  "multi_records": 2,
+  "max_parts": 248
+ },
+ {
+  "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___bd99eb1b",
+  "geom": "geometry(LineString)",
+  "records": 5983,
+  "parts_dist": {
+   "1": 5983
+  },
+  "multi_records": 0,
+  "max_parts": 1
+ },
+ {
+  "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___d9891ecb",
+  "geom": "geometry(Polygon)",
+  "records": 370,
+  "parts_dist": {
+   "1": 342,
+   "2": 10,
+   "3": 3,
+   "4": 2,
+   "5": 1,
+   "6": 4,
+   "7": 1,
+   "9": 1,
+   "19": 1,
+   "21": 1,
+   "22": 2,
+   "40": 1,
+   "103": 1
+  },
+  "multi_records": 28,
+  "max_parts": 103
+ },
+ {
+  "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___6d3b8223",
+  "geom": "geometry(Polygon)",
+  "records": 320,
+  "parts_dist": {
+   "1": 270,
+   "2": 21,
+   "3": 7,
+   "4": 5,
+   "5": 3,
+   "6": 1,
+   "7": 1,
+   "8": 1,
+   "10": 1,
+   "11": 3,
+   "16": 2,
+   "22": 1,
+   "23": 1,
+   "49": 1,
+   "139": 1,
+   "247": 1
+  },
+  "multi_records": 50,
+  "max_parts": 247
+ },
+ {
+  "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___35a5f2c7",
+  "geom": "geometry(Polygon)",
+  "records": 32,
+  "parts_dist": {
+   "1": 15,
+   "2": 3,
+   "4": 2,
+   "6": 1,
+   "8": 1,
+   "9": 1,
+   "11": 1,
+   "12": 1,
+   "17": 1,
+   "24": 1,
+   "29": 1,
+   "38": 2,
+   "49": 1,
+   "247": 1
+  },
+  "multi_records": 17,
+  "max_parts": 247
+ },
+ {
+  "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___5747d2eb",
+  "geom": "geometry(Polygon)",
+  "records": 1986,
+  "parts_dist": {
+   "1": 1812,
+   "2": 95,
+   "3": 31,
+   "4": 12,
+   "5": 5,
+   "6": 6,
+   "7": 2,
+   "8": 3,
+   "9": 2,
+   "10": 3,
+   "11": 5,
+   "12": 1,
+   "13": 2,
+   "14": 1,
+   "15": 1,
+   "16": 1,
+   "17": 1,
+   "29": 1,
+   "45": 1,
+   "60": 1
+  },
+  "multi_records": 174,
+  "max_parts": 60
+ },
+ {
+  "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___010fe8f0",
+  "geom": "geometry(Polygon)",
+  "records": 381,
+  "parts_dist": {
+   "1": 288,
+   "2": 52,
+   "3": 11,
+   "4": 9,
+   "5": 1,
+   "6": 2,
+   "7": 4,
+   "8": 2,
+   "9": 1,
+   "10": 2,
+   "11": 1,
+   "16": 1,
+   "17": 2,
+   "19": 1,
+   "22": 1,
+   "32": 1,
+   "41": 1,
+   "57": 1
+  },
+  "multi_records": 93,
+  "max_parts": 57
+ },
+ {
+  "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___523f4fb6",
+  "geom": "geometry(Polygon)",
+  "records": 27,
+  "parts_dist": {
+   "1": 10,
+   "2": 5,
+   "3": 5,
+   "12": 1,
+   "17": 2,
+   "34": 1,
+   "39": 1,
+   "76": 1,
+   "93": 1
+  },
+  "multi_records": 17,
+  "max_parts": 93
+ },
+ {
+  "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___6a2c8e6a",
+  "geom": "geometry(Polygon)",
+  "records": 31,
+  "parts_dist": {
+   "1": 17,
+   "2": 6,
+   "3": 1,
+   "12": 1,
+   "17": 2,
+   "34": 1,
+   "39": 1,
+   "76": 1,
+   "93": 1
+  },
+  "multi_records": 14,
+  "max_parts": 93
+ },
+ {
+  "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___a1b58349",
+  "geom": "geometry(Polygon)",
+  "records": 2438,
+  "parts_dist": {
+   "1": 2293,
+   "2": 80,
+   "3": 17,
+   "4": 14,
+   "5": 5,
+   "6": 2,
+   "7": 5,
+   "8": 5,
+   "9": 4,
+   "10": 2,
+   "11": 1,
+   "13": 1,
+   "14": 1,
+   "15": 3,
+   "18": 1,
+   "19": 1,
+   "22": 1,
+   "33": 1,
+   "83": 1
+  },
+  "multi_records": 145,
+  "max_parts": 83
+ },
+ {
+  "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___e7173719",
+  "geom": "geometry(Polygon)",
+  "records": 346,
+  "parts_dist": {
+   "1": 282,
+   "2": 27,
+   "3": 3,
+   "4": 5,
+   "5": 3,
+   "6": 4,
+   "7": 3,
+   "8": 1,
+   "9": 1,
+   "10": 1,
+   "11": 1,
+   "12": 3,
+   "16": 2,
+   "17": 1,
+   "19": 2,
+   "20": 1,
+   "22": 1,
+   "26": 1,
+   "27": 1,
+   "33": 1,
+   "44": 1,
+   "124": 1
+  },
+  "multi_records": 64,
+  "max_parts": 124
+ },
+ {
+  "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___44b9bbe2",
+  "geom": "geometry(Polygon)",
+  "records": 34,
+  "parts_dist": {
+   "1": 22,
+   "4": 1,
+   "11": 1,
+   "12": 1,
+   "14": 1,
+   "19": 1,
+   "27": 1,
+   "40": 1,
+   "43": 1,
+   "53": 1,
+   "87": 1,
+   "89": 1,
+   "125": 1
+  },
+  "multi_records": 12,
+  "max_parts": 125
+ },
+ {
+  "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___48733e1e",
+  "geom": "geometry(Polygon)",
+  "records": 18,
+  "parts_dist": {
+   "1": 18
+  },
+  "multi_records": 0,
+  "max_parts": 1
+ },
+ {
+  "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___85498f0e",
+  "geom": "geometry(Polygon)",
+  "records": 18,
+  "parts_dist": {
+   "1": 18
+  },
+  "multi_records": 0,
+  "max_parts": 1
+ },
+ {
+  "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___c9ef9cac",
+  "geom": "geometry(Polygon)",
+  "records": 381,
+  "parts_dist": {
+   "1": 288,
+   "2": 52,
+   "3": 11,
+   "4": 9,
+   "5": 1,
+   "6": 2,
+   "7": 4,
+   "8": 2,
+   "9": 1,
+   "10": 2,
+   "11": 1,
+   "16": 1,
+   "17": 2,
+   "19": 1,
+   "22": 1,
+   "32": 1,
+   "41": 1,
+   "57": 1
+  },
+  "multi_records": 93,
+  "max_parts": 57
+ },
+ {
+  "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___51ec5dff",
+  "geom": "geometry(Polygon)",
+  "records": 33,
+  "parts_dist": {
+   "1": 31,
+   "2": 1,
+   "4": 1
+  },
+  "multi_records": 2,
+  "max_parts": 4
+ },
+ {
+  "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___9ce4207f",
+  "geom": "geometry(Polygon)",
+  "records": 33,
+  "parts_dist": {
+   "1": 31,
+   "2": 1,
+   "4": 1
+  },
+  "multi_records": 2,
+  "max_parts": 4
+ },
+ {
+  "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___83991c81",
+  "geom": "geometry(Polygon)",
+  "records": 10,
+  "parts_dist": {
+   "1": 9,
+   "2": 1
+  },
+  "multi_records": 1,
+  "max_parts": 2
+ },
+ {
+  "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___2faeb81a",
+  "geom": "geometry(Polygon)",
+  "records": 10,
+  "parts_dist": {
+   "1": 9,
+   "2": 1
+  },
+  "multi_records": 1,
+  "max_parts": 2
+ },
+ {
+  "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___9e256b5d",
+  "geom": "geometry(Polygon)",
+  "records": 3059,
+  "parts_dist": {
+   "1": 2380,
+   "2": 305,
+   "3": 98,
+   "4": 64,
+   "5": 11,
+   "6": 18,
+   "7": 9,
+   "8": 19,
+   "9": 2,
+   "10": 17,
+   "11": 13,
+   "12": 10,
+   "13": 5,
+   "14": 8,
+   "15": 14,
+   "16": 4,
+   "17": 13,
+   "18": 7,
+   "19": 9,
+   "20": 10,
+   "21": 11,
+   "22": 4,
+   "23": 7,
+   "24": 2,
+   "25": 2,
+   "26": 1,
+   "29": 7,
+   "31": 1,
+   "41": 1,
+   "44": 1,
+   "50": 1,
+   "57": 4,
+   "76": 1
+  },
+  "multi_records": 679,
+  "max_parts": 76
+ },
+ {
+  "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___653f4cd6",
+  "geom": "geometry(Polygon)",
+  "records": 17,
+  "parts_dist": {
+   "1": 17
+  },
+  "multi_records": 0,
+  "max_parts": 1
+ },
+ {
+  "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___f12e736a",
+  "geom": "geometry(LineString)",
+  "records": 160,
+  "parts_dist": {
+   "1": 158,
+   "49": 1,
+   "248": 1
+  },
+  "multi_records": 2,
+  "max_parts": 248
+ },
+ {
+  "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___57bd9b76",
+  "geom": "geometry(LineString)",
+  "records": 5983,
+  "parts_dist": {
+   "1": 5983
+  },
+  "multi_records": 0,
+  "max_parts": 1
+ },
+ {
+  "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___dd5ea25f",
+  "geom": "geometry(Polygon)",
+  "records": 370,
+  "parts_dist": {
+   "1": 342,
+   "2": 10,
+   "3": 3,
+   "4": 2,
+   "5": 1,
+   "6": 4,
+   "7": 1,
+   "9": 1,
+   "19": 1,
+   "21": 1,
+   "22": 2,
+   "40": 1,
+   "103": 1
+  },
+  "multi_records": 28,
+  "max_parts": 103
+ },
+ {
+  "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___7045974b",
+  "geom": "geometry(Polygon)",
+  "records": 320,
+  "parts_dist": {
+   "1": 270,
+   "2": 21,
+   "3": 7,
+   "4": 5,
+   "5": 3,
+   "6": 1,
+   "7": 1,
+   "8": 1,
+   "10": 1,
+   "11": 3,
+   "16": 2,
+   "22": 1,
+   "23": 1,
+   "49": 1,
+   "139": 1,
+   "247": 1
+  },
+  "multi_records": 50,
+  "max_parts": 247
+ },
+ {
+  "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___54e40b0f",
+  "geom": "geometry(Polygon)",
+  "records": 320,
+  "parts_dist": {
+   "1": 270,
+   "2": 21,
+   "3": 7,
+   "4": 5,
+   "5": 3,
+   "6": 1,
+   "7": 1,
+   "8": 1,
+   "10": 1,
+   "11": 3,
+   "16": 2,
+   "22": 1,
+   "23": 1,
+   "49": 1,
+   "139": 1,
+   "247": 1
+  },
+  "multi_records": 50,
+  "max_parts": 247
+ },
+ {
+  "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___d17bd5a6",
+  "geom": "geometry(Polygon)",
+  "records": 32,
+  "parts_dist": {
+   "1": 15,
+   "2": 3,
+   "4": 2,
+   "6": 1,
+   "8": 1,
+   "9": 1,
+   "11": 1,
+   "12": 1,
+   "17": 1,
+   "24": 1,
+   "29": 1,
+   "38": 2,
+   "49": 1,
+   "247": 1
+  },
+  "multi_records": 17,
+  "max_parts": 247
+ },
+ {
+  "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___7dd68c3d",
+  "geom": "geometry(LineString)",
+  "records": 2778,
+  "parts_dist": {
+   "1": 2617,
+   "2": 116,
+   "3": 24,
+   "4": 9,
+   "5": 3,
+   "6": 1,
+   "7": 1,
+   "8": 2,
+   "12": 1,
+   "31": 1,
+   "49": 1,
+   "73": 1,
+   "104": 1
+  },
+  "multi_records": 161,
+  "max_parts": 104
+ },
+ {
+  "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___7a62251d",
+  "geom": "geometry(Polygon)",
+  "records": 1502,
+  "parts_dist": {
+   "1": 1350,
+   "2": 83,
+   "3": 28,
+   "4": 11,
+   "5": 5,
+   "6": 6,
+   "7": 2,
+   "8": 2,
+   "9": 1,
+   "10": 3,
+   "11": 5,
+   "12": 1,
+   "13": 1,
+   "14": 1,
+   "15": 1,
+   "16": 1,
+   "29": 1
+  },
+  "multi_records": 152,
+  "max_parts": 29
+ },
+ {
+  "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___94cebf67",
+  "geom": "geometry(Polygon)",
+  "records": 1502,
+  "parts_dist": {
+   "1": 1350,
+   "2": 83,
+   "3": 28,
+   "4": 11,
+   "5": 5,
+   "6": 6,
+   "7": 2,
+   "8": 2,
+   "9": 1,
+   "10": 3,
+   "11": 5,
+   "12": 1,
+   "13": 1,
+   "14": 1,
+   "15": 1,
+   "16": 1,
+   "29": 1
+  },
+  "multi_records": 152,
+  "max_parts": 29
+ },
+ {
+  "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___f99c1fc0",
+  "geom": "geometry(Polygon)",
+  "records": 267,
+  "parts_dist": {
+   "1": 198,
+   "2": 37,
+   "3": 7,
+   "4": 9,
+   "5": 1,
+   "6": 2,
+   "7": 4,
+   "8": 2,
+   "10": 2,
+   "16": 1,
+   "17": 1,
+   "22": 1,
+   "32": 1,
+   "41": 1
+  },
+  "multi_records": 69,
+  "max_parts": 41
+ },
+ {
+  "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___7943ac79",
+  "geom": "geometry(Polygon)",
+  "records": 267,
+  "parts_dist": {
+   "1": 198,
+   "2": 37,
+   "3": 7,
+   "4": 9,
+   "5": 1,
+   "6": 2,
+   "7": 4,
+   "8": 2,
+   "10": 2,
+   "16": 1,
+   "17": 1,
+   "22": 1,
+   "32": 1,
+   "41": 1
+  },
+  "multi_records": 69,
+  "max_parts": 41
+ },
+ {
+  "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___99cea246",
+  "geom": "geometry(Polygon)",
+  "records": 18,
+  "parts_dist": {
+   "1": 6,
+   "2": 6,
+   "12": 1,
+   "17": 2,
+   "34": 1,
+   "39": 1,
+   "76": 1
+  },
+  "multi_records": 12,
+  "max_parts": 76
+ },
+ {
+  "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___cedb33a4",
+  "geom": "geometry(Polygon)",
+  "records": 18,
+  "parts_dist": {
+   "1": 6,
+   "2": 6,
+   "12": 1,
+   "17": 2,
+   "34": 1,
+   "39": 1,
+   "76": 1
+  },
+  "multi_records": 12,
+  "max_parts": 76
+ },
+ {
+  "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___68270b8d",
+  "geom": "geometry(Polygon)",
+  "records": 34,
+  "parts_dist": {
+   "1": 22,
+   "4": 1,
+   "11": 1,
+   "12": 1,
+   "14": 1,
+   "19": 1,
+   "27": 1,
+   "40": 1,
+   "43": 1,
+   "53": 1,
+   "87": 1,
+   "89": 1,
+   "125": 1
+  },
+  "multi_records": 12,
+  "max_parts": 125
+ },
+ {
+  "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___c5ed8c49",
+  "geom": "geometry(Polygon)",
+  "records": 34,
+  "parts_dist": {
+   "1": 22,
+   "4": 1,
+   "11": 1,
+   "12": 1,
+   "14": 1,
+   "19": 1,
+   "27": 1,
+   "40": 1,
+   "43": 1,
+   "53": 1,
+   "87": 1,
+   "89": 1,
+   "125": 1
+  },
+  "multi_records": 12,
+  "max_parts": 125
+ },
+ {
+  "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___9f99596b",
+  "geom": "geometry(Polygon)",
+  "records": 2975,
+  "parts_dist": {
+   "1": 2933,
+   "2": 42
+  },
+  "multi_records": 42,
+  "max_parts": 2
+ },
+ {
+  "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___4a2f00dc",
+  "geom": "geometry(Polygon)",
+  "records": 2975,
+  "parts_dist": {
+   "1": 2933,
+   "2": 42
+  },
+  "multi_records": 42,
+  "max_parts": 2
+ },
+ {
+  "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___9d437402",
+  "geom": "geometry(Polygon)",
+  "records": 2975,
+  "parts_dist": {
+   "1": 2933,
+   "2": 42
+  },
+  "multi_records": 42,
+  "max_parts": 2
+ },
+ {
+  "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___91e33105",
+  "geom": "geometry(Polygon)",
+  "records": 346,
+  "parts_dist": {
+   "1": 282,
+   "2": 27,
+   "3": 3,
+   "4": 5,
+   "5": 3,
+   "6": 4,
+   "7": 3,
+   "8": 1,
+   "9": 1,
+   "10": 1,
+   "11": 1,
+   "12": 3,
+   "16": 2,
+   "17": 1,
+   "19": 2,
+   "20": 1,
+   "22": 1,
+   "26": 1,
+   "27": 1,
+   "33": 1,
+   "44": 1,
+   "124": 1
+  },
+  "multi_records": 64,
+  "max_parts": 124
+ },
+ {
+  "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___6439a30f",
+  "geom": "geometry(Polygon)",
+  "records": 33,
+  "parts_dist": {
+   "1": 21,
+   "4": 1,
+   "11": 1,
+   "12": 1,
+   "14": 1,
+   "19": 1,
+   "27": 1,
+   "40": 1,
+   "43": 1,
+   "53": 1,
+   "87": 1,
+   "89": 1,
+   "125": 1
+  },
+  "multi_records": 12,
+  "max_parts": 125
+ },
+ {
+  "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___50d308c0",
+  "geom": "geometry(LineString)",
+  "records": 92626,
+  "parts_dist": {
+   "1": 92626
+  },
+  "multi_records": 0,
+  "max_parts": 1
+ },
+ {
+  "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___19fc4ecf",
+  "geom": "geometry(LineString)",
+  "records": 5556,
+  "parts_dist": {
+   "1": 5556
+  },
+  "multi_records": 0,
+  "max_parts": 1
+ },
+ {
+  "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___f0e10b3e",
+  "geom": "geometry(LineString)",
+  "records": 27256,
+  "parts_dist": {
+   "1": 27256
+  },
+  "multi_records": 0,
+  "max_parts": 1
+ },
+ {
+  "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___e3dfbd75",
+  "geom": "geometry(LineString)",
+  "records": 213880,
+  "parts_dist": {
+   "1": 213880
+  },
+  "multi_records": 0,
+  "max_parts": 1
+ },
+ {
+  "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___1319d24e",
+  "geom": "geometry(Polygon)",
+  "records": 2016,
+  "parts_dist": {
+   "1": 1436,
+   "2": 237,
+   "3": 76,
+   "4": 64,
+   "5": 14,
+   "6": 22,
+   "7": 11,
+   "8": 13,
+   "9": 4,
+   "10": 17,
+   "11": 13,
+   "12": 10,
+   "13": 5,
+   "14": 8,
+   "15": 14,
+   "16": 4,
+   "17": 12,
+   "18": 7,
+   "19": 6,
+   "20": 10,
+   "21": 10,
+   "22": 4,
+   "23": 7,
+   "24": 2,
+   "25": 1,
+   "26": 1,
+   "29": 4,
+   "31": 1,
+   "41": 1,
+   "44": 1,
+   "50": 1
+  },
+  "multi_records": 580,
+  "max_parts": 50
+ },
+ {
+  "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___49b4dd11",
+  "geom": "geometry(Polygon)",
+  "records": 2016,
+  "parts_dist": {
+   "1": 1436,
+   "2": 237,
+   "3": 76,
+   "4": 64,
+   "5": 14,
+   "6": 22,
+   "7": 11,
+   "8": 13,
+   "9": 4,
+   "10": 17,
+   "11": 13,
+   "12": 10,
+   "13": 5,
+   "14": 8,
+   "15": 14,
+   "16": 4,
+   "17": 12,
+   "18": 7,
+   "19": 6,
+   "20": 10,
+   "21": 10,
+   "22": 4,
+   "23": 7,
+   "24": 2,
+   "25": 1,
+   "26": 1,
+   "29": 4,
+   "31": 1,
+   "41": 1,
+   "44": 1,
+   "50": 1
+  },
+  "multi_records": 580,
+  "max_parts": 50
+ },
+ {
+  "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___2cf862ff",
+  "geom": "geometry(Polygon)",
+  "records": 489,
+  "parts_dist": {
+   "1": 160,
+   "2": 50,
+   "3": 59,
+   "4": 20,
+   "5": 4,
+   "6": 4,
+   "7": 9,
+   "8": 14,
+   "9": 1,
+   "10": 2,
+   "11": 15,
+   "12": 8,
+   "13": 14,
+   "14": 8,
+   "17": 5,
+   "19": 5,
+   "20": 1,
+   "21": 2,
+   "22": 4,
+   "23": 2,
+   "29": 2,
+   "30": 4,
+   "31": 8,
+   "32": 8,
+   "33": 6,
+   "34": 5,
+   "35": 18,
+   "36": 3,
+   "37": 10,
+   "38": 4,
+   "39": 4,
+   "40": 7,
+   "41": 2,
+   "42": 1,
+   "43": 1,
+   "44": 2,
+   "45": 6,
+   "46": 1,
+   "47": 1,
+   "48": 5,
+   "49": 1,
+   "52": 1,
+   "53": 1,
+   "55": 1
+  },
+  "multi_records": 329,
+  "max_parts": 55
+ },
+ {
+  "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___a8f1aa8a",
+  "geom": "geometry(Polygon)",
+  "records": 489,
+  "parts_dist": {
+   "1": 160,
+   "2": 50,
+   "3": 59,
+   "4": 20,
+   "5": 4,
+   "6": 4,
+   "7": 9,
+   "8": 14,
+   "9": 1,
+   "10": 2,
+   "11": 15,
+   "12": 8,
+   "13": 14,
+   "14": 8,
+   "17": 5,
+   "19": 5,
+   "20": 1,
+   "21": 2,
+   "22": 4,
+   "23": 2,
+   "29": 2,
+   "30": 4,
+   "31": 8,
+   "32": 8,
+   "33": 6,
+   "34": 5,
+   "35": 18,
+   "36": 3,
+   "37": 10,
+   "38": 4,
+   "39": 4,
+   "40": 7,
+   "41": 2,
+   "42": 1,
+   "43": 1,
+   "44": 2,
+   "45": 6,
+   "46": 1,
+   "47": 1,
+   "48": 5,
+   "49": 1,
+   "52": 1,
+   "53": 1,
+   "55": 1
+  },
+  "multi_records": 329,
+  "max_parts": 55
+ },
+ {
+  "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___224c21a3",
+  "geom": "geometry(Polygon)",
+  "records": 11,
+  "parts_dist": {
+   "1": 1,
+   "4": 1,
+   "8": 3,
+   "11": 3,
+   "17": 2,
+   "20": 1
+  },
+  "multi_records": 10,
+  "max_parts": 20
+ },
+ {
+  "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___a7131add",
+  "geom": "geometry(Polygon)",
+  "records": 11,
+  "parts_dist": {
+   "1": 1,
+   "4": 1,
+   "8": 3,
+   "11": 3,
+   "17": 2,
+   "20": 1
+  },
+  "multi_records": 10,
+  "max_parts": 20
+ },
+ {
+  "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___57589169",
+  "geom": "geometry(Polygon)",
+  "records": 77,
+  "parts_dist": {
+   "1": 77
+  },
+  "multi_records": 0,
+  "max_parts": 1
+ },
+ {
+  "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___1cf25c01",
+  "geom": "geometry(Polygon)",
+  "records": 77,
+  "parts_dist": {
+   "1": 77
+  },
+  "multi_records": 0,
+  "max_parts": 1
+ },
+ {
+  "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___2d511950",
+  "geom": "geometry(LineString)",
+  "records": 1043,
+  "parts_dist": {
+   "0": 1,
+   "1": 1042
+  },
+  "multi_records": 0,
+  "max_parts": 1
+ },
+ {
+  "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___4e508d32",
+  "geom": "geometry(LineString)",
+  "records": 5983,
+  "parts_dist": {
+   "1": 5983
+  },
+  "multi_records": 0,
+  "max_parts": 1
+ },
+ {
+  "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___92263d3e",
+  "geom": "geometry(Polygon)",
+  "records": 363,
+  "parts_dist": {
+   "0": 5,
+   "1": 330,
+   "2": 10,
+   "3": 3,
+   "4": 2,
+   "5": 1,
+   "6": 4,
+   "7": 1,
+   "9": 1,
+   "19": 1,
+   "21": 1,
+   "22": 2,
+   "40": 1,
+   "103": 1
+  },
+  "multi_records": 28,
+  "max_parts": 103
+ },
+ {
+  "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___8b26f13f",
+  "geom": "geometry(Polygon)",
+  "records": 320,
+  "parts_dist": {
+   "1": 270,
+   "2": 21,
+   "3": 7,
+   "4": 5,
+   "5": 3,
+   "6": 1,
+   "7": 1,
+   "8": 1,
+   "10": 1,
+   "11": 3,
+   "16": 2,
+   "22": 1,
+   "23": 1,
+   "49": 1,
+   "139": 1,
+   "247": 1
+  },
+  "multi_records": 50,
+  "max_parts": 247
+ },
+ {
+  "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___97b54c9d",
+  "geom": "geometry(Polygon)",
+  "records": 32,
+  "parts_dist": {
+   "1": 15,
+   "2": 3,
+   "4": 2,
+   "6": 1,
+   "8": 1,
+   "9": 1,
+   "11": 1,
+   "12": 1,
+   "17": 1,
+   "24": 1,
+   "29": 1,
+   "38": 2,
+   "49": 1,
+   "247": 1
+  },
+  "multi_records": 17,
+  "max_parts": 247
+ },
+ {
+  "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___c41678da",
+  "geom": "geometry(LineString)",
+  "records": 5,
+  "parts_dist": {
+   "1": 5
+  },
+  "multi_records": 0,
+  "max_parts": 1
+ },
+ {
+  "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___d2e2ec88",
+  "geom": "geometry(LineString)",
+  "records": 37,
+  "parts_dist": {
+   "1": 37
+  },
+  "multi_records": 0,
+  "max_parts": 1
+ },
+ {
+  "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___fe79ddb1",
+  "geom": "geometry(Polygon)",
+  "records": 71,
+  "parts_dist": {
+   "1": 67,
+   "2": 3,
+   "15": 1
+  },
+  "multi_records": 4,
+  "max_parts": 15
+ },
+ {
+  "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___90da5369",
+  "geom": "geometry(LineString)",
+  "records": 160,
+  "parts_dist": {
+   "1": 158,
+   "49": 1,
+   "248": 1
+  },
+  "multi_records": 2,
+  "max_parts": 248
+ },
+ {
+  "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___536a55c3",
+  "geom": "geometry(Polygon)",
+  "records": 370,
+  "parts_dist": {
+   "1": 342,
+   "2": 10,
+   "3": 3,
+   "4": 2,
+   "5": 1,
+   "6": 4,
+   "7": 1,
+   "9": 1,
+   "19": 1,
+   "21": 1,
+   "22": 2,
+   "40": 1,
+   "103": 1
+  },
+  "multi_records": 28,
+  "max_parts": 103
+ },
+ {
+  "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___f89cb491",
+  "geom": "geometry(Polygon)",
+  "records": 320,
+  "parts_dist": {
+   "1": 270,
+   "2": 21,
+   "3": 7,
+   "4": 5,
+   "5": 3,
+   "6": 1,
+   "7": 1,
+   "8": 1,
+   "10": 1,
+   "11": 3,
+   "16": 2,
+   "22": 1,
+   "23": 1,
+   "49": 1,
+   "139": 1,
+   "247": 1
+  },
+  "multi_records": 50,
+  "max_parts": 247
+ },
+ {
+  "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___9b2f2daa",
+  "geom": "geometry(Polygon)",
+  "records": 320,
+  "parts_dist": {
+   "1": 270,
+   "2": 21,
+   "3": 7,
+   "4": 5,
+   "5": 3,
+   "6": 1,
+   "7": 1,
+   "8": 1,
+   "10": 1,
+   "11": 3,
+   "16": 2,
+   "22": 1,
+   "23": 1,
+   "49": 1,
+   "139": 1,
+   "247": 1
+  },
+  "multi_records": 50,
+  "max_parts": 247
+ },
+ {
+  "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___5cda6f8f",
+  "geom": "geometry(Polygon)",
+  "records": 32,
+  "parts_dist": {
+   "1": 15,
+   "2": 3,
+   "4": 2,
+   "6": 1,
+   "8": 1,
+   "9": 1,
+   "11": 1,
+   "12": 1,
+   "17": 1,
+   "24": 1,
+   "29": 1,
+   "38": 2,
+   "49": 1,
+   "247": 1
+  },
+  "multi_records": 17,
+  "max_parts": 247
+ },
+ {
+  "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___0cbca16c",
+  "geom": "geometry(LineString)",
+  "records": 2778,
+  "parts_dist": {
+   "1": 2617,
+   "2": 116,
+   "3": 24,
+   "4": 9,
+   "5": 3,
+   "6": 1,
+   "7": 1,
+   "8": 2,
+   "12": 1,
+   "31": 1,
+   "49": 1,
+   "73": 1,
+   "104": 1
+  },
+  "multi_records": 161,
+  "max_parts": 104
+ },
+ {
+  "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___b2b1ff95",
+  "geom": "geometry(Polygon)",
+  "records": 810,
+  "parts_dist": {
+   "1": 740,
+   "2": 51,
+   "3": 7,
+   "4": 5,
+   "5": 2,
+   "6": 2,
+   "8": 1,
+   "13": 1,
+   "16": 1
+  },
+  "multi_records": 70,
+  "max_parts": 16
+ },
+ {
+  "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___69755ca3",
+  "geom": "geometry(Polygon)",
+  "records": 810,
+  "parts_dist": {
+   "1": 740,
+   "2": 51,
+   "3": 7,
+   "4": 5,
+   "5": 2,
+   "6": 2,
+   "8": 1,
+   "13": 1,
+   "16": 1
+  },
+  "multi_records": 70,
+  "max_parts": 16
+ },
+ {
+  "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___fb079036",
+  "geom": "geometry(Polygon)",
+  "records": 137,
+  "parts_dist": {
+   "1": 97,
+   "2": 23,
+   "3": 4,
+   "4": 6,
+   "6": 1,
+   "7": 2,
+   "8": 1,
+   "16": 1,
+   "17": 1,
+   "22": 1
+  },
+  "multi_records": 40,
+  "max_parts": 22
+ },
+ {
+  "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___6792eaef",
+  "geom": "geometry(Polygon)",
+  "records": 137,
+  "parts_dist": {
+   "1": 97,
+   "2": 23,
+   "3": 4,
+   "4": 6,
+   "6": 1,
+   "7": 2,
+   "8": 1,
+   "16": 1,
+   "17": 1,
+   "22": 1
+  },
+  "multi_records": 40,
+  "max_parts": 22
+ },
+ {
+  "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___509ed16a",
+  "geom": "geometry(Polygon)",
+  "records": 9,
+  "parts_dist": {
+   "1": 1,
+   "2": 2,
+   "3": 2,
+   "12": 1,
+   "17": 1,
+   "35": 1,
+   "46": 1
+  },
+  "multi_records": 8,
+  "max_parts": 46
+ },
+ {
+  "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___ba0e025e",
+  "geom": "geometry(Polygon)",
+  "records": 9,
+  "parts_dist": {
+   "1": 1,
+   "2": 2,
+   "3": 2,
+   "12": 1,
+   "17": 1,
+   "35": 1,
+   "46": 1
+  },
+  "multi_records": 8,
+  "max_parts": 46
+ },
+ {
+  "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___b1033b4a",
+  "geom": "geometry(Polygon)",
+  "records": 82,
+  "parts_dist": {
+   "1": 82
+  },
+  "multi_records": 0,
+  "max_parts": 1
+ },
+ {
+  "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___1e06e8bc",
+  "geom": "geometry(LineString)",
+  "records": 92626,
+  "parts_dist": {
+   "1": 92626
+  },
+  "multi_records": 0,
+  "max_parts": 1
+ },
+ {
+  "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___a29a52ee",
+  "geom": "geometry(LineString)",
+  "records": 27256,
+  "parts_dist": {
+   "1": 27256
+  },
+  "multi_records": 0,
+  "max_parts": 1
+ },
+ {
+  "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___16585efa",
+  "geom": "geometry(Polygon)",
+  "records": 27,
+  "parts_dist": {
+   "1": 24,
+   "2": 3
+  },
+  "multi_records": 3,
+  "max_parts": 2
+ },
+ {
+  "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___9176afec",
+  "geom": "geometry(Polygon)",
+  "records": 463,
+  "parts_dist": {
+   "1": 277,
+   "2": 17,
+   "3": 38,
+   "4": 25,
+   "5": 5,
+   "6": 9,
+   "7": 2,
+   "8": 8,
+   "10": 15,
+   "11": 13,
+   "12": 1,
+   "14": 8,
+   "15": 6,
+   "16": 4,
+   "17": 8,
+   "18": 3,
+   "19": 4,
+   "20": 7,
+   "23": 5,
+   "24": 2,
+   "25": 1,
+   "26": 1,
+   "31": 1,
+   "43": 1,
+   "44": 1,
+   "52": 1
+  },
+  "multi_records": 186,
+  "max_parts": 52
+ },
+ {
+  "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___c3a115df",
+  "geom": "geometry(Polygon)",
+  "records": 463,
+  "parts_dist": {
+   "1": 277,
+   "2": 17,
+   "3": 38,
+   "4": 25,
+   "5": 5,
+   "6": 9,
+   "7": 2,
+   "8": 8,
+   "10": 15,
+   "11": 13,
+   "12": 1,
+   "14": 8,
+   "15": 6,
+   "16": 4,
+   "17": 8,
+   "18": 3,
+   "19": 4,
+   "20": 7,
+   "23": 5,
+   "24": 2,
+   "25": 1,
+   "26": 1,
+   "31": 1,
+   "43": 1,
+   "44": 1,
+   "52": 1
+  },
+  "multi_records": 186,
+  "max_parts": 52
+ },
+ {
+  "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___0c30df97",
+  "geom": "geometry(Polygon)",
+  "records": 162,
+  "parts_dist": {
+   "1": 31,
+   "2": 3,
+   "3": 24,
+   "4": 11,
+   "5": 6,
+   "7": 4,
+   "8": 3,
+   "9": 1,
+   "10": 2,
+   "11": 13,
+   "12": 4,
+   "13": 2,
+   "14": 6,
+   "17": 1,
+   "23": 2,
+   "29": 1,
+   "34": 2,
+   "35": 9,
+   "36": 7,
+   "37": 8,
+   "38": 11,
+   "40": 2,
+   "45": 2,
+   "47": 4,
+   "49": 3
+  },
+  "multi_records": 131,
+  "max_parts": 49
+ },
+ {
+  "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___9cc7e2fa",
+  "geom": "geometry(Polygon)",
+  "records": 11,
+  "parts_dist": {
+   "1": 1,
+   "4": 1,
+   "8": 3,
+   "11": 3,
+   "17": 2,
+   "20": 1
+  },
+  "multi_records": 10,
+  "max_parts": 20
+ },
+ {
+  "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___d45c0485",
+  "geom": "geometry(Polygon)",
+  "records": 11,
+  "parts_dist": {
+   "1": 1,
+   "4": 1,
+   "8": 3,
+   "11": 3,
+   "17": 2,
+   "20": 1
+  },
+  "multi_records": 10,
+  "max_parts": 20
+ },
+ {
+  "table": "harvard_u2f_chgis__v6_u5f_time_u5f_pref_u5f_pgn_u5f_u__37322b38",
+  "geom": "geometry(Polygon)",
+  "records": 3830,
+  "parts_dist": {
+   "1": 2899,
+   "2": 480,
+   "3": 117,
+   "4": 74,
+   "5": 16,
+   "6": 32,
+   "7": 18,
+   "8": 15,
+   "9": 7,
+   "10": 19,
+   "11": 13,
+   "12": 10,
+   "13": 9,
+   "14": 8,
+   "15": 16,
+   "16": 5,
+   "17": 14,
+   "18": 7,
+   "19": 9,
+   "20": 10,
+   "21": 12,
+   "22": 4,
+   "23": 7,
+   "24": 2,
+   "25": 1,
+   "26": 1,
+   "29": 10,
+   "31": 2,
+   "32": 1,
+   "41": 5,
+   "44": 1,
+   "50": 1,
+   "57": 4,
+   "76": 1
+  },
+  "multi_records": 931,
+  "max_parts": 76
+ }
+]

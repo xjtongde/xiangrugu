@@ -1,0 +1,11 @@
+{
+ "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___e575b8df",
+ "src_records": 186130,
+ "src_live": 186130,
+ "problems": [],
+ "db_rows": 186130,
+ "geom_checked": 186130,
+ "geom_bad": 0,
+ "geom_first_bad": null,
+ "parts_checked": true
+}

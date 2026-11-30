@@ -1,0 +1,69 @@
+{
+ "rt_fail": 4256,
+ "rt_exact": 197680,
+ "repr_fail": 0,
+ "worst_rel": 3.68935651260052e-15,
+ "worst_abs": 4.618527782440651e-14,
+ "per_table": {
+  "chgis_tmpl_28apr_xls_e255f902_fa4c1c4d": {
+   "rt_fail": 0,
+   "repr_fail": 0,
+   "max_rel": 0.0
+  },
+  "chgis_tmpl_28apr_xls_u5f_0603_7779403f": {
+   "rt_fail": 0,
+   "repr_fail": 0,
+   "max_rel": 0.0
+  },
+  "china_chron_fields_xls_d2e20aa4_fd87fc89": {
+   "rt_fail": 0,
+   "repr_fail": 0,
+   "max_rel": 0.0
+  },
+  "china_chron_xls_u5f_3b64_7ed45e0b": {
+   "rt_fail": 0,
+   "repr_fail": 0,
+   "max_rel": 0.0
+  },
+  "chinaw_master_beta_xls_u5f_1f56_f9b85183": {
+   "rt_fail": 4256,
+   "repr_fail": 0,
+   "max_rel": 3.68935651260052e-15
+  },
+  "codebook_tibet_monasteries_20120629_xls_b101ab96_16bd6ea9": {
+   "rt_fail": 0,
+   "repr_fail": 0,
+   "max_rel": 0.0
+  },
+  "gazetteers_beta_xls_u5f_2073_076c1d8a": {
+   "rt_fail": 0,
+   "repr_fail": 0,
+   "max_rel": 0.0
+  },
+  "minggarrisonssheet_29jan08_xls_u5f_04e2_564b329b": {
+   "rt_fail": 0,
+   "repr_fail": 0,
+   "max_rel": 0.0
+  },
+  "minggarrisonssheet_29jan08_xls_u5f_0e26_6517db9f": {
+   "rt_fail": 0,
+   "repr_fail": 0,
+   "max_rel": 0.0
+  },
+  "thdl_admareas_rev022401_xls_u5f_022a_b8028baf": {
+   "rt_fail": 0,
+   "repr_fail": 0,
+   "max_rel": 0.0
+  },
+  "tib19pdb_orig_xls_u5f_7f99_c8e24baa": {
+   "rt_fail": 0,
+   "repr_fail": 0,
+   "max_rel": 0.0
+  },
+  "u5f_1999_gb_pop_uce_xls_u5f_002a_a3451e8d": {
+   "rt_fail": 0,
+   "repr_fail": 0,
+   "max_rel": 0.0
+  }
+ }
+}

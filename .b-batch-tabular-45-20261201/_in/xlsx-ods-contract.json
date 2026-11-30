@@ -1,0 +1,406 @@
+{
+ "majorchinaperiods_lex_2015_12_21_ods_a1f4c030_d302b588": {
+  "carrier": "ods",
+  "target_schema": "harv",
+  "target_table": "majorchinaperiods_lex_2015_12_21_ods_a1f4c030_d302b588",
+  "source_chain": "chgis-v6/China_Periods_ReignDates.zip!MajorChinaPeriods_Lex_2015-12-21.ods",
+  "sheet": "Sheet1",
+  "rows_authority": 52,
+  "cols_authority": 13,
+  "source_bytes": 58461,
+  "source_sha256": "98236dffa26794e9052008b7f78038736b87d0f3a8ed8b66fda2dfc6a444e3ce",
+  "parser_stats": {
+   "row_repeat_expanded": 0,
+   "row_repeat_capped": 1,
+   "col_repeat_expanded": 78,
+   "col_repeat_capped": 0,
+   "covered_cells": 0
+  },
+  "tables_in_container": [
+   "Sheet1"
+  ],
+  "parsed_rows_incl_header": 53,
+  "widths": [
+   13
+  ],
+  "header": [
+   "type",
+   "name_en",
+   "name_zh",
+   "name_trad",
+   "name_py",
+   "beg",
+   "end",
+   "per_en",
+   "per_zh",
+   "per_py",
+   "first_cap",
+   "start_x",
+   "start_y"
+  ],
+  "first_row_nonempty": true,
+  "last_row_nonempty": true,
+  "payload_bytes": 6624,
+  "payload_sha256": "db9c7025619ee34d7b2d294585a9b17da2eec072f0fdc09bac7fc8605c55d775",
+  "parsed_rows": 52,
+  "row_match": true,
+  "col_match": true,
+  "ok": true
+ },
+ "manshu_index_stanford_links_ods_eadb680d_870a6cfb": {
+  "carrier": "ods",
+  "target_schema": "harv",
+  "target_table": "manshu_index_stanford_links_ods_eadb680d_870a6cfb",
+  "source_chain": "harvard-full/doi_10_7910/DVN/M7WEFY/Manshu_200K_index_SHP.zip!Manshu_Index_Stanford_links.ods",
+  "sheet": "Sheet1",
+  "rows_authority": 60,
+  "cols_authority": 10,
+  "source_bytes": 87626,
+  "source_sha256": "30d483d810aa63fea773e299911d03ea5654687a4bd089be2087f0ff40522f6a",
+  "parser_stats": {
+   "row_repeat_expanded": 0,
+   "row_repeat_capped": 0,
+   "col_repeat_expanded": 1,
+   "col_repeat_capped": 0,
+   "covered_cells": 0
+  },
+  "tables_in_container": [
+   "Sheet1"
+  ],
+  "parsed_rows_incl_header": 61,
+  "widths": [
+   10
+  ],
+  "header": [
+   "OBJECTID",
+   "Sheet_no",
+   "eng_name",
+   "chin_name",
+   "X1",
+   "X2",
+   "Y1",
+   "Y2",
+   "map_URL",
+   "resource_id"
+  ],
+  "first_row_nonempty": true,
+  "last_row_nonempty": true,
+  "payload_bytes": 6499,
+  "payload_sha256": "e99d5384b9a2c2654db9d89befc478a96b3060dadc93967afb7e972820eb1709",
+  "parsed_rows": 60,
+  "row_match": true,
+  "col_match": true,
+  "ok": true
+ },
+ "manshu_index_stanford_links_xlsx_u5f_550f_f3865b75": {
+  "carrier": "xlsx",
+  "target_schema": "harv",
+  "target_table": "manshu_index_stanford_links_xlsx_u5f_550f_f3865b75",
+  "source_chain": "harvard-full/doi_10_7910/DVN/M7WEFY/Manshu_200K_index_SHP.zip!Manshu_Index_Stanford_links.xlsx",
+  "sheet": "Sheet1",
+  "rows_authority": 60,
+  "cols_authority": 10,
+  "source_bytes": 14048,
+  "source_sha256": "4501179ae4e9ad09ccd025b45df6b1135f9bc914791c9151593adfebe61af868",
+  "parser_stats": {
+   "shared_strings": 308,
+   "inline_str": 0,
+   "rph_skipped": 0,
+   "omitted_cells": 0
+  },
+  "tables_in_container": [
+   "Sheet1"
+  ],
+  "parsed_rows_incl_header": 61,
+  "widths": [
+   10
+  ],
+  "header": [
+   "OBJECTID",
+   "Sheet_no",
+   "eng_name",
+   "chin_name",
+   "X1",
+   "X2",
+   "Y1",
+   "Y2",
+   "map_URL",
+   "resource_id"
+  ],
+  "first_row_nonempty": true,
+  "last_row_nonempty": true,
+  "payload_bytes": 7426,
+  "payload_sha256": "a5af2db6f7f47e1f7873df67656d6f6f5e377a67cd90f9a1fde716dc2d6ac565",
+  "parsed_rows": 60,
+  "row_match": true,
+  "col_match": true,
+  "ok": true
+ },
+ "ngia_dsg_codes_2017_03_15_ods_b18efa3f_6bd60cdd": {
+  "carrier": "ods",
+  "target_schema": "harv",
+  "target_table": "ngia_dsg_codes_2017_03_15_ods_b18efa3f_6bd60cdd",
+  "source_chain": "harvard-full/doi_10_7910/DVN/I4UIKV/ngia_dsg_codes_2017-03-15.zip!ngia_dsg_codes_2017-03-15.ods",
+  "sheet": "ngia_dsg_codes_2017-03-15",
+  "rows_authority": 631,
+  "cols_authority": 5,
+  "source_bytes": 46334,
+  "source_sha256": "aa29f122b8a81ee01fc85f6558d3ac99e9da4a81cf8f63aedc937f3282e63cfe",
+  "parser_stats": {
+   "row_repeat_expanded": 0,
+   "row_repeat_capped": 0,
+   "col_repeat_expanded": 50,
+   "col_repeat_capped": 0,
+   "covered_cells": 0
+  },
+  "tables_in_container": [
+   "ngia_dsg_codes_2017-03-15"
+  ],
+  "parsed_rows_incl_header": 632,
+  "widths": [
+   5
+  ],
+  "header": [
+   "CODE",
+   "NAME",
+   "TEXT",
+   "COLLECTION_GUIDANCE",
+   "FEA_CLASS"
+  ],
+  "first_row_nonempty": true,
+  "last_row_nonempty": true,
+  "payload_bytes": 82979,
+  "payload_sha256": "a17e11edebb30546ef8c59b20f60f33d738ac788e8772d4a5b478958a0ba6a84",
+  "parsed_rows": 631,
+  "row_match": true,
+  "col_match": true,
+  "ok": true
+ },
+ "v4_data_dictionary_xlsx_dd751b18_325ff1b7": {
+  "carrier": "xlsx",
+  "target_schema": "harv",
+  "target_table": "v4_data_dictionary_xlsx_dd751b18_325ff1b7",
+  "source_chain": "harvard-full/doi_10_7910/DVN/PDGOZ0/V4_Data_Archive.zip!metadata/v4_data_dictionary.xlsx",
+  "sheet": "v4_data_dictionary",
+  "rows_authority": 64,
+  "cols_authority": 3,
+  "source_bytes": 11248,
+  "source_sha256": "04c602c6b075206cb1a34c26e1d3df784b34062aead6e4487caf36c1554a3ad0",
+  "parser_stats": {
+   "shared_strings": 0,
+   "inline_str": 195,
+   "rph_skipped": 0,
+   "omitted_cells": 0
+  },
+  "tables_in_container": [
+   "v4_data_dictionary"
+  ],
+  "parsed_rows_incl_header": 65,
+  "widths": [
+   3
+  ],
+  "header": [
+   "field",
+   "filename",
+   "description"
+  ],
+  "first_row_nonempty": true,
+  "last_row_nonempty": true,
+  "payload_bytes": 6919,
+  "payload_sha256": "bed990c32f7c6f40a2bbaec083ad337adf5c2d0798dd07b8818ace83c8ddf48a",
+  "parsed_rows": 64,
+  "row_match": true,
+  "col_match": true,
+  "ok": true
+ },
+ "v4_feature_types_xlsx_u5f_8d81_a853be95": {
+  "carrier": "xlsx",
+  "target_schema": "harv",
+  "target_table": "v4_feature_types_xlsx_u5f_8d81_a853be95",
+  "source_chain": "harvard-full/doi_10_7910/DVN/PDGOZ0/V4_Data_Archive.zip!metadata/v4_feature_types.xlsx",
+  "sheet": "v4_feature_types",
+  "rows_authority": 62,
+  "cols_authority": 8,
+  "source_bytes": 12822,
+  "source_sha256": "bcb4e71203d6d6740d6715d7be320c7293a6635dfbeee746cb1f865fc93c3201",
+  "parser_stats": {
+   "shared_strings": 0,
+   "inline_str": 380,
+   "rph_skipped": 0,
+   "omitted_cells": 0
+  },
+  "tables_in_container": [
+   "v4_feature_types"
+  ],
+  "parsed_rows_incl_header": 63,
+  "widths": [
+   8
+  ],
+  "header": [
+   "order",
+   "feat_pinyin",
+   "feat_chinese",
+   "usage period",
+   "English gloss",
+   "ft_id_num",
+   "usage_status",
+   "source"
+  ],
+  "first_row_nonempty": true,
+  "last_row_nonempty": true,
+  "payload_bytes": 5140,
+  "payload_sha256": "828f674cff1fdec4eafa7d30ebbf8de784164129c68b2810d84357afb268b114",
+  "parsed_rows": 62,
+  "row_match": true,
+  "col_match": true,
+  "ok": true
+ },
+ "xtra_change_types_xlsx_u5f_7fad_086fafbf": {
+  "carrier": "xlsx",
+  "target_schema": "harv",
+  "target_table": "xtra_change_types_xlsx_u5f_7fad_086fafbf",
+  "source_chain": "harvard-full/doi_10_7910/DVN/PDGOZ0/V4_Data_Archive.zip!metadata/xtra_change_types.xlsx",
+  "sheet": "xtra_change_types",
+  "rows_authority": 25,
+  "cols_authority": 3,
+  "source_bytes": 9490,
+  "source_sha256": "c1b558363253512588ae97a6a380e6a1b1b4121ce9bb2541b06c865239334845",
+  "parser_stats": {
+   "shared_strings": 0,
+   "inline_str": 78,
+   "rph_skipped": 0,
+   "omitted_cells": 0
+  },
+  "tables_in_container": [
+   "xtra_change_types"
+  ],
+  "parsed_rows_incl_header": 26,
+  "widths": [
+   3
+  ],
+  "header": [
+   "change_type_english",
+   "change_type_chinese",
+   "usage_status"
+  ],
+  "first_row_nonempty": true,
+  "last_row_nonempty": true,
+  "payload_bytes": 1219,
+  "payload_sha256": "e5213ad0101402c85630195ea872270bc1e41ceab523ad1d2eecb5782df9c3a0",
+  "parsed_rows": 25,
+  "row_match": true,
+  "col_match": true,
+  "ok": true
+ },
+ "xtra_contributors_xlsx_u5f_9756_16d8f600": {
+  "carrier": "xlsx",
+  "target_schema": "harv",
+  "target_table": "xtra_contributors_xlsx_u5f_9756_16d8f600",
+  "source_chain": "harvard-full/doi_10_7910/DVN/PDGOZ0/V4_Data_Archive.zip!metadata/xtra_contributors.xlsx",
+  "sheet": "xtra_contributors",
+  "rows_authority": 5,
+  "cols_authority": 3,
+  "source_bytes": 8860,
+  "source_sha256": "02de48eaa8b732432dbb6cd7b4eafaac06a3aaa088fc23df831db50dbfbbcef9",
+  "parser_stats": {
+   "shared_strings": 0,
+   "inline_str": 18,
+   "rph_skipped": 0,
+   "omitted_cells": 0
+  },
+  "tables_in_container": [
+   "xtra_contributors"
+  ],
+  "parsed_rows_incl_header": 6,
+  "widths": [
+   3
+  ],
+  "header": [
+   "contrib",
+   "organization",
+   "contact"
+  ],
+  "first_row_nonempty": true,
+  "last_row_nonempty": true,
+  "payload_bytes": 351,
+  "payload_sha256": "e92d6b173d82b3e3d63bdbf2581f7fee72bb0e8035ef24a8585e385102086f13",
+  "parsed_rows": 5,
+  "row_match": true,
+  "col_match": true,
+  "ok": true
+ },
+ "xtra_date_rules_xlsx_df2b9f5f_71d63aa1": {
+  "carrier": "xlsx",
+  "target_schema": "harv",
+  "target_table": "xtra_date_rules_xlsx_df2b9f5f_71d63aa1",
+  "source_chain": "harvard-full/doi_10_7910/DVN/PDGOZ0/V4_Data_Archive.zip!metadata/xtra_date_rules.xlsx",
+  "sheet": "xtra_date_rules",
+  "rows_authority": 7,
+  "cols_authority": 3,
+  "source_bytes": 9023,
+  "source_sha256": "b30272d97fc34860d8dca9527eca0581ad8e69f56dfd64246b4f7c9fd7f3d04b",
+  "parser_stats": {
+   "shared_strings": 0,
+   "inline_str": 17,
+   "rph_skipped": 0,
+   "omitted_cells": 0
+  },
+  "tables_in_container": [
+   "xtra_date_rules"
+  ],
+  "parsed_rows_incl_header": 8,
+  "widths": [
+   3
+  ],
+  "header": [
+   "rule_number",
+   "rule_short_name",
+   "rule_eng"
+  ],
+  "first_row_nonempty": true,
+  "last_row_nonempty": true,
+  "payload_bytes": 774,
+  "payload_sha256": "5940e0bfe16ac694f9158edb6b637cae8717c5606d9178a0069b814f75deb7ca",
+  "parsed_rows": 7,
+  "row_match": true,
+  "col_match": true,
+  "ok": true
+ },
+ "xtra_geo_source_xlsx_e9c83d99_9d82ba50": {
+  "carrier": "xlsx",
+  "target_schema": "harv",
+  "target_table": "xtra_geo_source_xlsx_e9c83d99_9d82ba50",
+  "source_chain": "harvard-full/doi_10_7910/DVN/PDGOZ0/V4_Data_Archive.zip!metadata/xtra_geo_source.xlsx",
+  "sheet": "xtra_geo_source",
+  "rows_authority": 6,
+  "cols_authority": 3,
+  "source_bytes": 9013,
+  "source_sha256": "482d2ea53f3f2c195bead96e7d3f00868b468afaec808456e0e81cd95161f07d",
+  "parser_stats": {
+   "shared_strings": 0,
+   "inline_str": 21,
+   "rph_skipped": 0,
+   "omitted_cells": 0
+  },
+  "tables_in_container": [
+   "xtra_geo_source"
+  ],
+  "parsed_rows_incl_header": 7,
+  "widths": [
+   3
+  ],
+  "header": [
+   "geo_src",
+   "description",
+   "contact"
+  ],
+  "first_row_nonempty": true,
+  "last_row_nonempty": true,
+  "payload_bytes": 835,
+  "payload_sha256": "5416ff0e9b5ee2c321cb15fbb9f08e581e6376af7120e38cab2b879cf5552232",
+  "parsed_rows": 6,
+  "row_match": true,
+  "col_match": true,
+  "ok": true
+ }
+}

@@ -1,0 +1,1587 @@
+{
+ "chgis_tmpl_28apr_xls_e255f902_fa4c1c4d": {
+  "target_schema": "harv",
+  "target_table": "chgis_tmpl_28apr_xls_e255f902_fa4c1c4d",
+  "source_chain": "harvard-full/doi_10_7910/DVN/HIMIVE/V3_Data_Archive.zip!shapefiles/chgis_tmpl_pts_utf.ZIP/CHGIS_TMPL_28apr.xls",
+  "sheet": "temples_mainA_21aprJOIN",
+  "source_bytes": 989184,
+  "source_sha256": "c40743ac9c9775217be33b2890a9266ea48bc93c1efccd5c2ca66648f40c1c0e",
+  "header": [
+   "order_id",
+   "name_py",
+   "name_utf",
+   "name_utf_alt",
+   "pt_id",
+   "parent_py",
+   "parent_utf",
+   "parent_alt",
+   "parent_id",
+   "parent_pres_loc",
+   "parent_beg",
+   "parent_end",
+   "xy_type",
+   "x_coord",
+   "y_coord",
+   "index_page#",
+   "index_temp#",
+   "index_site#",
+   "index_location",
+   "index_estab",
+   "index_notes",
+   "compiler",
+   "orig_src"
+  ],
+  "rows_authority": 2407,
+  "row_count": 2407,
+  "row_match": true,
+  "columns": 23,
+  "widths": {
+   "23": 2407
+  },
+  "types": [
+   [
+    "VALUE"
+   ],
+   [
+    "VALUE"
+   ],
+   [
+    "VALUE"
+   ],
+   [
+    "VALUE"
+   ],
+   [
+    "VALUE"
+   ],
+   [
+    "VALUE"
+   ],
+   [
+    "VALUE"
+   ],
+   [
+    "VALUE"
+   ],
+   [
+    "VALUE"
+   ],
+   [
+    "EMPTY",
+    "VALUE"
+   ],
+   [
+    "VALUE"
+   ],
+   [
+    "VALUE"
+   ],
+   [
+    "VALUE"
+   ],
+   [
+    "VALUE"
+   ],
+   [
+    "VALUE"
+   ],
+   [
+    "VALUE"
+   ],
+   [
+    "VALUE"
+   ],
+   [
+    "VALUE"
+   ],
+   [
+    "EMPTY",
+    "VALUE"
+   ],
+   [
+    "EMPTY",
+    "VALUE"
+   ],
+   [
+    "EMPTY",
+    "VALUE"
+   ],
+   [
+    "VALUE"
+   ],
+   [
+    "VALUE"
+   ]
+  ],
+  "payload_bytes": 552517,
+  "payload_sha256": "898560835f2da9920226dc4c3339896a4198b5a07b7d5403e41c357eeebb463d",
+  "ok": true
+ },
+ "chgis_tmpl_28apr_xls_u5f_0603_7779403f": {
+  "target_schema": "harv",
+  "target_table": "chgis_tmpl_28apr_xls_u5f_0603_7779403f",
+  "source_chain": "harvard-full/doi_10_7910/DVN/PDGOZ0/V4_Data_Archive.zip!shapefiles/v4_buddhist_pts_utf.zip/CHGIS_TMPL_28apr.xls",
+  "sheet": "temples_mainA_21aprJOIN",
+  "source_bytes": 989184,
+  "source_sha256": "27db25a5684161882a86d021f17bd80ee4a132990c975583bb8e34422a3c5062",
+  "header": [
+   "order_id",
+   "name_py",
+   "name_utf",
+   "name_utf_alt",
+   "pt_id",
+   "parent_py",
+   "parent_utf",
+   "parent_alt",
+   "parent_id",
+   "parent_pres_loc",
+   "parent_beg",
+   "parent_end",
+   "xy_type",
+   "x_coord",
+   "y_coord",
+   "index_page#",
+   "index_temp#",
+   "index_site#",
+   "index_location",
+   "index_estab",
+   "index_notes",
+   "compiler",
+   "orig_src"
+  ],
+  "rows_authority": 2407,
+  "row_count": 2407,
+  "row_match": true,
+  "columns": 23,
+  "widths": {
+   "23": 2407
+  },
+  "types": [
+   [
+    "VALUE"
+   ],
+   [
+    "VALUE"
+   ],
+   [
+    "VALUE"
+   ],
+   [
+    "VALUE"
+   ],
+   [
+    "VALUE"
+   ],
+   [
+    "VALUE"
+   ],
+   [
+    "VALUE"
+   ],
+   [
+    "VALUE"
+   ],
+   [
+    "VALUE"
+   ],
+   [
+    "EMPTY",
+    "VALUE"
+   ],
+   [
+    "VALUE"
+   ],
+   [
+    "VALUE"
+   ],
+   [
+    "VALUE"
+   ],
+   [
+    "VALUE"
+   ],
+   [
+    "VALUE"
+   ],
+   [
+    "VALUE"
+   ],
+   [
+    "VALUE"
+   ],
+   [
+    "VALUE"
+   ],
+   [
+    "EMPTY",
+    "VALUE"
+   ],
+   [
+    "EMPTY",
+    "VALUE"
+   ],
+   [
+    "EMPTY",
+    "VALUE"
+   ],
+   [
+    "VALUE"
+   ],
+   [
+    "VALUE"
+   ]
+  ],
+  "payload_bytes": 552517,
+  "payload_sha256": "898560835f2da9920226dc4c3339896a4198b5a07b7d5403e41c357eeebb463d",
+  "ok": true
+ },
+ "china_chron_fields_xls_d2e20aa4_fd87fc89": {
+  "target_schema": "harv",
+  "target_table": "china_chron_fields_xls_d2e20aa4_fd87fc89",
+  "source_chain": "chgis-v6/China_Periods_ReignDates.zip!china_chron/china_chron_fields.xls",
+  "sheet": "Sheet1",
+  "source_bytes": 16384,
+  "source_sha256": "00a3a60b375d9acf287192d56469c2fc13333cc80ceb160022a45ea25f3c6406",
+  "header": [
+   "column name",
+   "description"
+  ],
+  "rows_authority": 20,
+  "row_count": 20,
+  "row_match": true,
+  "columns": 2,
+  "widths": {
+   "2": 20
+  },
+  "types": [
+   [
+    "VALUE"
+   ],
+   [
+    "VALUE"
+   ]
+  ],
+  "payload_bytes": 1015,
+  "payload_sha256": "db1682235a9cb81b889c8f27ac569d42ca9324fcb8da2a92aacbfc675378099f",
+  "ok": true
+ },
+ "china_chron_xls_u5f_3b64_7ed45e0b": {
+  "target_schema": "harv",
+  "target_table": "china_chron_xls_u5f_3b64_7ed45e0b",
+  "source_chain": "chgis-v6/China_Periods_ReignDates.zip!china_chron/china_chron.xls",
+  "sheet": "Nian_hao_strip3",
+  "source_bytes": 231424,
+  "source_sha256": "11c07a694dc8a038184b125cdc729674f8830ac53d4392d48db783b88c6af5f2",
+  "header": [
+   "period",
+   "pd_tra",
+   "sub_period",
+   "sub_tra",
+   "begin_yr",
+   "beg_yr_sfx",
+   "end_yr",
+   "end_yr_sfx",
+   "miao_hao",
+   "mh_tra",
+   "xing_ming",
+   "xm_tra",
+   "nian_hao",
+   "nh_tra",
+   "alt_name",
+   "capital_seat",
+   "pres_loc",
+   "x",
+   "y",
+   "pd_id"
+  ],
+  "rows_authority": 677,
+  "row_count": 677,
+  "row_match": true,
+  "columns": 20,
+  "widths": {
+   "20": 677
+  },
+  "types": [
+   [
+    "VALUE"
+   ],
+   [
+    "VALUE"
+   ],
+   [
+    "EMPTY",
+    "VALUE"
+   ],
+   [
+    "EMPTY",
+    "VALUE"
+   ],
+   [
+    "VALUE"
+   ],
+   [
+    "VALUE"
+   ],
+   [
+    "VALUE"
+   ],
+   [
+    "VALUE"
+   ],
+   [
+    "EMPTY",
+    "VALUE"
+   ],
+   [
+    "EMPTY",
+    "VALUE"
+   ],
+   [
+    "EMPTY",
+    "VALUE"
+   ],
+   [
+    "EMPTY",
+    "VALUE"
+   ],
+   [
+    "EMPTY",
+    "VALUE"
+   ],
+   [
+    "EMPTY",
+    "VALUE"
+   ],
+   [
+    "EMPTY",
+    "VALUE"
+   ],
+   [
+    "VALUE"
+   ],
+   [
+    "VALUE"
+   ],
+   [
+    "VALUE"
+   ],
+   [
+    "VALUE"
+   ],
+   [
+    "VALUE"
+   ]
+  ],
+  "payload_bytes": 79876,
+  "payload_sha256": "c59eee249cf3a8f665d9c1e388636158f25a6fcf27534bb2f208d5f07adf49f1",
+  "ok": true
+ },
+ "chinaw_master_beta_xls_u5f_1f56_f9b85183": {
+  "target_schema": "harv",
+  "target_table": "chinaw_master_beta_xls_u5f_1f56_f9b85183",
+  "source_chain": "harvard-full/doi_10_7910/DVN/PDGOZ0/V4_Data_Archive.zip!KML/ChinaW_KML_utf.zip/ChinaW.Master.Beta.xls",
+  "sheet": "ChinaW",
+  "source_bytes": 4828160,
+  "source_sha256": "d1ff9ecb736282af37b371c1d93c0e088c2a3b27ec46d8c93f29828fe65fd656",
+  "header": [
+   "w1 ChinaW ID",
+   "w2  Hanzi name  ",
+   "w3  Pinyin name  ",
+   "w4 CHGIS link",
+   "SYS-ID",
+   "w5 Type of adm. Unit ",
+   "w6   Hanzi type  ",
+   "w7  Pinyin type ",
+   "w8    Adm. Level ",
+   "w9 1820 ",
+   "w10 1893",
+   "w11 Change events",
+   "w12 End-record year  ",
+   "w13 Begin- record year ",
+   "w14 Change Source  ",
+   "w21 Capital ",
+   "w22 Yamen ",
+   "w23 Xian",
+   "w24    Prefectural level unit Hanzi",
+   "w25 Prefectural-level unit pinyin",
+   "w26 Overlapping Mongol/Han jurisdictions",
+   "w31 1820  caps 18P",
+   "w32 1820 caps 18P  assim",
+   "w33  1820 caps 18P regular",
+   "w34 1820 caps all types all China",
+   "w35 1820 caps all China assim",
+   "w36 1820 yamens 18P",
+   "w37 1820 yamens all China",
+   "w38 1820 counties 18P",
+   "w41 1893  caps 18P",
+   "w42 1893 caps 18P  assim",
+   "w43  1893 caps 18P regular",
+   "w44 1893 caps all types all China",
+   "w45 1893 caps all China assim",
+   "w46 1893 yamens 18P",
+   "w47 1893 yamens all China",
+   "w48  1893 counties 18P",
+   "w49 1893 counties all prov",
+   "w51  Adm. Status of capital cities, 1820 ",
+   "w52 Adm Dao in which this unit falls 1820 Hanzi ",
+   "w53 Adm Dao in which this unit falls 1820 Pinyin",
+   "w54 No. of Dao Yamen in this city 1820",
+   "w55 Type of Dao yamens in this city, 1820  ",
+   "w56  Span of control, prefectural level, 1820 ",
+   "w57 Span of control, county level, 1820 ",
+   "w58 Span of control structural types, 1820 ",
+   "w59 Categ. of county units by struc. of pref. unit 1820",
+   "w61  Adm. Status of capital cities, 1893 ",
+   "w62  Adm Dao in which this unit falls 1893 Hanzi ",
+   "w63  Adm Dao in which this unit falls 1893 Pinyin ",
+   "w64 No. of Dao Yamen in this city 1893",
+   "w65 Type of Dao yamens in this city, 1893  ",
+   "w66 Span of control, prefectural level, 1893 ",
+   "w67 Span of control, county level, 1893 ",
+   "w68 Span of control structural types, 1893  ",
+   "w69    Categ. of county units by struc. of pref. unit 1893",
+   "w71 Lat.  of capital cities",
+   "w72 Long. of capital cities",
+   "w73  Late Qing province Hanzi ",
+   "w74  Late Qing province Pinyin ",
+   "w75 Republican province (1936) Hanzi",
+   "w76 Republican province (1936) Pinyin",
+   "w77       PRC   province (2000) Hanzi",
+   "w78         PRC   province (2000) Pinyin",
+   "w79 PRC county-level or SXQ unit (2000)  ",
+   "w80   Guobiao   code            of w79  ",
+   "w101  Circuit PD: 冲 Chong 1820",
+   "w102  Circuit PD: 繁 Fan 1820",
+   "w103  Circuit PD: 疲 Pi 1820",
+   "w104  Circuit PD: 难 Nan 1820",
+   "w105  Circuit PD: Complete  1820 Pinyin",
+   "w106  Circuit PD: Complete  1820 Hanzi",
+   "w107     No of  Circuit PD characters 1820",
+   "w108  Importance rating Circuit posts 1820",
+   "w109  Pref PD: 冲 Chong 1820",
+   "w110  Pref PD: 繁 Fan 1820",
+   "w111 Pref PD: 疲 Pi 1820",
+   "w112  Pref PD: 难 Nan 1820",
+   "w113  Pref PD: Complete  1820 Pinyin",
+   "w114  Pref PD: Complete  1820 Hanzi",
+   "w115     No of  Pref PD characters 1820",
+   "w116  Importance rating Pref posts 1820",
+   "w117  County PD: 冲 Chong 1820",
+   "w118  County PD: 繁 Fan 1820",
+   "w119  County PD:  疲 Pi 1820",
+   "w120  County PD: 难 Nan 1820",
+   "w121  County PD: complete 1820 Pinyin",
+   "w122  County PD: complete 1820 Hanzi",
+   "w123     No. of County PD characters 1820",
+   "w124  Importance rating County posts 1820",
+   "w125  PD characters incl. in all yamens in capital city 1820",
+   "w131  Circuit PD: 冲 Chong 1893",
+   "w132  Circuit PD: 繁 Fan 1893",
+   "w133  Circuit PD:疲 Pi 1893",
+   "w134  Circuit PD: 难 Nan 1893",
+   "w135  Circuit PD: Complete  1893 Pinyin",
+   "w136  Circuit PD: Complete  1893 Hanzi",
+   "w137     No of  Circuit PD characters 1893",
+   "w138  Importance rating Circuit posts 1893",
+   "w139 Pref PD: 冲 Chong 1893",
+   "w140 Pref PD: 繁 Fan 1893",
+   "w141  Pref PD: 疲 Pi 1893",
+   "w142 Pref PD: 难 Nan 1893",
+   "w143 Pref PD Complete 1893 Pinyin ",
+   "w144 Pref PD Complete 1893 Hanzi ",
+   "w145 No of pref PD charac ters 1893 ",
+   "w146 Pref importance rating, 1893 ",
+   "w147 County PD: 冲 Chong 1893",
+   "w148 County PD: 繁 Fan 1893",
+   "w149 County PD: 疲 Pi 1893",
+   "w150 County PD: 难 Nan 1893",
+   "w151 County PD Complete 1893 Pinyin ",
+   "w152 County PD Complete 1893 Hanzi ",
+   "w153  No. of county PD characters 1893 ",
+   "w154 County importance rating 1893 ",
+   "w155 PD characters incl. in all yamens in capital city, 1893",
+   "w161 Trade center 1916  ",
+   "w162 Post Office grade 1916 ",
+   "w163 PO services by number ",
+   "w164 Summary post office codes  ",
+   "w165 Omnibus Trade and PO coding 1916 ",
+   "w166 Est. Population class ",
+   "w170 Presence of wall",
+   "w171 Wall circum in li ",
+   "w172 Wall circum in kilos",
+   "w173 Estimated intramural area in sq. kilos",
+   "w174 No. of gates ",
+   "w175 (if only 2-3 gates) direc. of missing gate ",
+   "w176         (if only 2 gates) direc.of second missing gate",
+   "w177 Wall Height in zhang ",
+   "w178 Height of wall in meters ",
+   "w179 Base thickness in zhang ",
+   "w180 Base thickness in meters",
+   "w181 Top thickness  in zhang ",
+   "w182  Top thickness in meters",
+   "w183 Thickness unspecified  in zhang  ",
+   "w184 Thickness unspecified in meters",
+   "w185 Base thickness reconciled single rel. in zhang",
+   "w186 Base thickness reconciled single rel. in meters",
+   "w187 Construction material of wall ",
+   "w188 No. of gate towers ",
+   "w189 No. of corner towers ",
+   "w190 No. of other towers ",
+   "w191 Total  no. of towers ",
+   "w192 No. of moon walls ",
+   "w193 No. of battlements ",
+   "w194  No. of cannon emplacements ",
+   "w195 No. of sentry posts ",
+   "w196 Presence of moat ",
+   "w197 Depth of moat in zhang ",
+   "w198 Depth of moat in meters ",
+   "w199 Width of moat in zhang ",
+   "w200 Width of moat in meters ",
+   "w201 no. of water gates ",
+   "w301 Physio-graphic Macro-region ",
+   "w302 Frontier situation of capital cities, 1893 ",
+   "w303  Core-periphery dichotomy 19thC ",
+   "w304   Core-periphery dichotomy 16thC ",
+   "w305 Comments"
+  ],
+  "rows_authority": 2403,
+  "row_count": 2403,
+  "row_match": true,
+  "columns": 159,
+  "widths": {
+   "159": 2403
+  },
+  "types": [
+   [
+    "VALUE"
+   ],
+   [
+    "VALUE"
+   ],
+   [
+    "VALUE"
+   ],
+   [
+    "VALUE"
+   ],
+   [
+    "VALUE"
+   ],
+   [
+    "VALUE"
+   ],
+   [
+    "VALUE"
+   ],
+   [
+    "VALUE"
+   ],
+   [
+    "VALUE"
+   ],
+   [
+    "VALUE"
+   ],
+   [
+    "VALUE"
+   ],
+   [
+    "VALUE"
+   ],
+   [
+    "VALUE"
+   ],
+   [
+    "VALUE"
+   ],
+   [
+    "VALUE"
+   ],
+   [
+    "VALUE"
+   ],
+   [
+    "VALUE"
+   ],
+   [
+    "VALUE"
+   ],
+   [
+    "VALUE"
+   ],
+   [
+    "VALUE"
+   ],
+   [
+    "VALUE"
+   ],
+   [
+    "EMPTY",
+    "VALUE"
+   ],
+   [
+    "VALUE"
+   ],
+   [
+    "VALUE"
+   ],
+   [
+    "VALUE"
+   ],
+   [
+    "VALUE"
+   ],
+   [
+    "VALUE"
+   ],
+   [
+    "VALUE"
+   ],
+   [
+    "VALUE"
+   ],
+   [
+    "VALUE"
+   ],
+   [
+    "VALUE"
+   ],
+   [
+    "VALUE"
+   ],
+   [
+    "VALUE"
+   ],
+   [
+    "VALUE"
+   ],
+   [
+    "VALUE"
+   ],
+   [
+    "VALUE"
+   ],
+   [
+    "VALUE"
+   ],
+   [
+    "VALUE"
+   ],
+   [
+    "VALUE"
+   ],
+   [
+    "VALUE"
+   ],
+   [
+    "VALUE"
+   ],
+   [
+    "VALUE"
+   ],
+   [
+    "VALUE"
+   ],
+   [
+    "VALUE"
+   ],
+   [
+    "VALUE"
+   ],
+   [
+    "VALUE"
+   ],
+   [
+    "VALUE"
+   ],
+   [
+    "VALUE"
+   ],
+   [
+    "VALUE"
+   ],
+   [
+    "VALUE"
+   ],
+   [
+    "VALUE"
+   ],
+   [
+    "VALUE"
+   ],
+   [
+    "VALUE"
+   ],
+   [
+    "VALUE"
+   ],
+   [
+    "VALUE"
+   ],
+   [
+    "VALUE"
+   ],
+   [
+    "VALUE"
+   ],
+   [
+    "VALUE"
+   ],
+   [
+    "VALUE"
+   ],
+   [
+    "VALUE"
+   ],
+   [
+    "VALUE"
+   ],
+   [
+    "VALUE"
+   ],
+   [
+    "VALUE"
+   ],
+   [
+    "VALUE"
+   ],
+   [
+    "VALUE"
+   ],
+   [
+    "VALUE"
+   ],
+   [
+    "VALUE"
+   ],
+   [
+    "VALUE"
+   ],
+   [
+    "VALUE"
+   ],
+   [
+    "VALUE"
+   ],
+   [
+    "VALUE"
+   ],
+   [
+    "VALUE"
+   ],
+   [
+    "VALUE"
+   ],
+   [
+    "VALUE"
+   ],
+   [
+    "VALUE"
+   ],
+   [
+    "VALUE"
+   ],
+   [
+    "VALUE"
+   ],
+   [
+    "VALUE"
+   ],
+   [
+    "VALUE"
+   ],
+   [
+    "VALUE"
+   ],
+   [
+    "VALUE"
+   ],
+   [
+    "VALUE"
+   ],
+   [
+    "VALUE"
+   ],
+   [
+    "VALUE"
+   ],
+   [
+    "VALUE"
+   ],
+   [
+    "VALUE"
+   ],
+   [
+    "VALUE"
+   ],
+   [
+    "VALUE"
+   ],
+   [
+    "VALUE"
+   ],
+   [
+    "VALUE"
+   ],
+   [
+    "VALUE"
+   ],
+   [
+    "VALUE"
+   ],
+   [
+    "VALUE"
+   ],
+   [
+    "VALUE"
+   ],
+   [
+    "VALUE"
+   ],
+   [
+    "VALUE"
+   ],
+   [
+    "VALUE"
+   ],
+   [
+    "VALUE"
+   ],
+   [
+    "VALUE"
+   ],
+   [
+    "VALUE"
+   ],
+   [
+    "VALUE"
+   ],
+   [
+    "VALUE"
+   ],
+   [
+    "VALUE"
+   ],
+   [
+    "VALUE"
+   ],
+   [
+    "VALUE"
+   ],
+   [
+    "VALUE"
+   ],
+   [
+    "VALUE"
+   ],
+   [
+    "VALUE"
+   ],
+   [
+    "VALUE"
+   ],
+   [
+    "VALUE"
+   ],
+   [
+    "VALUE"
+   ],
+   [
+    "VALUE"
+   ],
+   [
+    "VALUE"
+   ],
+   [
+    "VALUE"
+   ],
+   [
+    "VALUE"
+   ],
+   [
+    "VALUE"
+   ],
+   [
+    "EMPTY",
+    "VALUE"
+   ],
+   [
+    "EMPTY",
+    "VALUE"
+   ],
+   [
+    "EMPTY",
+    "VALUE"
+   ],
+   [
+    "EMPTY",
+    "VALUE"
+   ],
+   [
+    "EMPTY",
+    "VALUE"
+   ],
+   [
+    "EMPTY",
+    "VALUE"
+   ],
+   [
+    "VALUE"
+   ],
+   [
+    "VALUE"
+   ],
+   [
+    "VALUE"
+   ],
+   [
+    "VALUE"
+   ],
+   [
+    "VALUE"
+   ],
+   [
+    "VALUE"
+   ],
+   [
+    "VALUE"
+   ],
+   [
+    "VALUE"
+   ],
+   [
+    "VALUE"
+   ],
+   [
+    "VALUE"
+   ],
+   [
+    "EMPTY",
+    "VALUE"
+   ],
+   [
+    "VALUE"
+   ],
+   [
+    "VALUE"
+   ],
+   [
+    "VALUE"
+   ],
+   [
+    "VALUE"
+   ],
+   [
+    "VALUE"
+   ],
+   [
+    "VALUE"
+   ],
+   [
+    "VALUE"
+   ],
+   [
+    "VALUE"
+   ],
+   [
+    "VALUE"
+   ],
+   [
+    "VALUE"
+   ],
+   [
+    "VALUE"
+   ],
+   [
+    "VALUE"
+   ],
+   [
+    "VALUE"
+   ],
+   [
+    "VALUE"
+   ],
+   [
+    "VALUE"
+   ],
+   [
+    "VALUE"
+   ],
+   [
+    "VALUE"
+   ],
+   [
+    "VALUE"
+   ],
+   [
+    "VALUE"
+   ],
+   [
+    "VALUE"
+   ],
+   [
+    "VALUE"
+   ],
+   [
+    "VALUE"
+   ],
+   [
+    "VALUE"
+   ],
+   [
+    "EMPTY"
+   ],
+   [
+    "EMPTY"
+   ],
+   [
+    "VALUE"
+   ]
+  ],
+  "payload_bytes": 1301933,
+  "payload_sha256": "a1842a0f7ecf95eb1fdc09ca430b7438e8dc32f62358772de389ac8c3eb989ac",
+  "ok": true
+ },
+ "codebook_tibet_monasteries_20120629_xls_b101ab96_16bd6ea9": {
+  "target_schema": "harv",
+  "target_table": "codebook_tibet_monasteries_20120629_xls_b101ab96_16bd6ea9",
+  "source_chain": "harvard-full/doi_10_7910/DVN/W6PFXR/Tibet_Monasteries_TBRC_V1_2013.zip!CodeBook_Tibet_Monasteries_20120629.xls",
+  "sheet": "Sheet1",
+  "source_bytes": 10752,
+  "source_sha256": "4c9c05a9ade6339c0a605147bd69a2a0665128bf29a8c894d04dd75112eb0e6c",
+  "header": [
+   "FIELD_NAME",
+   "SRC",
+   "DESCRIPTION",
+   "OCCUR_NOTE"
+  ],
+  "rows_authority": 18,
+  "row_count": 18,
+  "row_match": true,
+  "columns": 4,
+  "widths": {
+   "4": 18
+  },
+  "types": [
+   [
+    "VALUE"
+   ],
+   [
+    "VALUE"
+   ],
+   [
+    "VALUE"
+   ],
+   [
+    "VALUE"
+   ]
+  ],
+  "payload_bytes": 2046,
+  "payload_sha256": "525fbf8a385aecd99823089a80a5196c62b04d644d487b94e143a49e329748f1",
+  "ok": true
+ },
+ "gazetteers_beta_xls_u5f_2073_076c1d8a": {
+  "target_schema": "harv",
+  "target_table": "gazetteers_beta_xls_u5f_2073_076c1d8a",
+  "source_chain": "harvard-full/doi_10_7910/DVN/PDGOZ0/V4_Data_Archive.zip!KML/ChinaW_KML_utf.zip/Gazetteers.Beta.xls",
+  "sheet": "TEMP1",
+  "source_bytes": 233472,
+  "source_sha256": "bbf2d21cf0e714238ae40c06a8e24c79e618efb791ebe99873fa17b5f505b36f",
+  "header": [
+   "Gazetteers consulted in preparing the ChinaW dataset",
+   "",
+   "",
+   "",
+   "",
+   "",
+   "39106.0",
+   "",
+   "",
+   ""
+  ],
+  "rows_authority": 962,
+  "row_count": 962,
+  "row_match": true,
+  "columns": 10,
+  "widths": {
+   "10": 962
+  },
+  "types": [
+   [
+    "EMPTY",
+    "VALUE"
+   ],
+   [
+    "EMPTY",
+    "VALUE"
+   ],
+   [
+    "EMPTY",
+    "VALUE"
+   ],
+   [
+    "EMPTY",
+    "VALUE"
+   ],
+   [
+    "EMPTY",
+    "VALUE"
+   ],
+   [
+    "EMPTY",
+    "VALUE"
+   ],
+   [
+    "EMPTY",
+    "VALUE"
+   ],
+   [
+    "EMPTY",
+    "VALUE"
+   ],
+   [
+    "EMPTY",
+    "VALUE"
+   ],
+   [
+    "EMPTY",
+    "VALUE"
+   ]
+  ],
+  "payload_bytes": 81726,
+  "payload_sha256": "86a305e2babd88ef7a577987f5f4825d03e54518b08840a3ba0690b0a0305416",
+  "ok": true
+ },
+ "minggarrisonssheet_29jan08_xls_u5f_04e2_564b329b": {
+  "target_schema": "harv",
+  "target_table": "minggarrisonssheet_29jan08_xls_u5f_04e2_564b329b",
+  "source_chain": "harvard-full/doi_10_7910/DVN/PDGOZ0/V4_Data_Archive.zip!KML/ming_garrisons_KML.zip/MingGarrisonsSheet_29jan08.xls",
+  "sheet": "Sheet2",
+  "source_bytes": 291840,
+  "source_sha256": "740b18d3af1146b7900668921d0dc80bad9e1ee81f12b0a9e32fd611438722e9",
+  "header": [
+   "wei_id",
+   "type_ch",
+   "orig_id",
+   "src",
+   "name_py",
+   "name_ch",
+   "point_id",
+   "latitude",
+   "longitude",
+   "beg_yr",
+   "end_yr"
+  ],
+  "rows_authority": 375,
+  "row_count": 375,
+  "row_match": true,
+  "columns": 11,
+  "widths": {
+   "11": 375
+  },
+  "types": [
+   [
+    "VALUE"
+   ],
+   [
+    "VALUE"
+   ],
+   [
+    "VALUE"
+   ],
+   [
+    "VALUE"
+   ],
+   [
+    "VALUE"
+   ],
+   [
+    "VALUE"
+   ],
+   [
+    "VALUE"
+   ],
+   [
+    "VALUE"
+   ],
+   [
+    "VALUE"
+   ],
+   [
+    "VALUE"
+   ],
+   [
+    "VALUE"
+   ]
+  ],
+  "payload_bytes": 29728,
+  "payload_sha256": "388526f0e4051b7dab009a2b3672e213f6c48bb8ebe1e11dda85bcb4295a84d1",
+  "ok": true
+ },
+ "minggarrisonssheet_29jan08_xls_u5f_0e26_6517db9f": {
+  "target_schema": "harv",
+  "target_table": "minggarrisonssheet_29jan08_xls_u5f_0e26_6517db9f",
+  "source_chain": "harvard-full/doi_10_7910/DVN/PDGOZ0/V4_Data_Archive.zip!KML/ming_garrisons_KML.zip/MingGarrisonsSheet_29jan08.xls",
+  "sheet": "Sheet1",
+  "source_bytes": 291840,
+  "source_sha256": "740b18d3af1146b7900668921d0dc80bad9e1ee81f12b0a9e32fd611438722e9",
+  "header": [
+   "",
+   "",
+   "",
+   "",
+   "PlaceNamePY",
+   "PlaceNameCh",
+   "PointID",
+   "Lat",
+   "Long",
+   "Established",
+   "InMingShiEstdBy",
+   "Commission",
+   "Region",
+   "Source"
+  ],
+  "rows_authority": 772,
+  "row_count": 772,
+  "row_match": true,
+  "columns": 14,
+  "widths": {
+   "14": 772
+  },
+  "types": [
+   [
+    "EMPTY",
+    "VALUE"
+   ],
+   [
+    "VALUE"
+   ],
+   [
+    "VALUE"
+   ],
+   [
+    "EMPTY",
+    "VALUE"
+   ],
+   [
+    "VALUE"
+   ],
+   [
+    "EMPTY",
+    "VALUE"
+   ],
+   [
+    "EMPTY",
+    "VALUE"
+   ],
+   [
+    "EMPTY",
+    "VALUE"
+   ],
+   [
+    "EMPTY",
+    "VALUE"
+   ],
+   [
+    "EMPTY",
+    "VALUE"
+   ],
+   [
+    "EMPTY",
+    "VALUE"
+   ],
+   [
+    "VALUE"
+   ],
+   [
+    "VALUE"
+   ],
+   [
+    "EMPTY",
+    "VALUE"
+   ]
+  ],
+  "payload_bytes": 138647,
+  "payload_sha256": "8954fb75495c29daba8913e1d3af6a4087cf55825e5f8b1597dc889606b3e287",
+  "ok": true
+ },
+ "thdl_admareas_rev022401_xls_u5f_022a_b8028baf": {
+  "target_schema": "harv",
+  "target_table": "thdl_admareas_rev022401_xls_u5f_022a_b8028baf",
+  "source_chain": "harvard-full/doi_10_7910/DVN/PRCLTU/THDL_ADMareas_rev022401.xls",
+  "sheet": "THDL_ADMareas",
+  "source_bytes": 49664,
+  "source_sha256": "eceada46e4056593e708d18c39ba46188b917faf87ce8f729721d4e5aae614a1",
+  "header": [
+   "Prov_ID",
+   "Prov_Name",
+   "Prov_Seat",
+   "Pref_ID",
+   "Pref_Name",
+   "Pref_Seat",
+   "GB_91",
+   "Cnty_Name_91",
+   "Cnty_Seat_ID",
+   "Cnty_Seat_Name",
+   "",
+   "  ",
+   "CG_91-95",
+   "New_Name_95",
+   "GB_95",
+   "",
+   "CG_95-99",
+   "New_Name_99",
+   "GB_99",
+   "",
+   "PY_ALT_99"
+  ],
+  "rows_authority": 165,
+  "row_count": 165,
+  "row_match": true,
+  "columns": 21,
+  "widths": {
+   "21": 165
+  },
+  "types": [
+   [
+    "EMPTY",
+    "VALUE"
+   ],
+   [
+    "EMPTY",
+    "VALUE"
+   ],
+   [
+    "EMPTY",
+    "VALUE"
+   ],
+   [
+    "EMPTY",
+    "VALUE"
+   ],
+   [
+    "EMPTY",
+    "VALUE"
+   ],
+   [
+    "EMPTY",
+    "VALUE"
+   ],
+   [
+    "EMPTY",
+    "VALUE"
+   ],
+   [
+    "EMPTY",
+    "VALUE"
+   ],
+   [
+    "EMPTY",
+    "VALUE"
+   ],
+   [
+    "EMPTY",
+    "VALUE"
+   ],
+   [
+    "EMPTY"
+   ],
+   [
+    "EMPTY"
+   ],
+   [
+    "EMPTY",
+    "VALUE"
+   ],
+   [
+    "EMPTY",
+    "VALUE"
+   ],
+   [
+    "EMPTY",
+    "VALUE"
+   ],
+   [
+    "EMPTY"
+   ],
+   [
+    "EMPTY",
+    "VALUE"
+   ],
+   [
+    "EMPTY",
+    "VALUE"
+   ],
+   [
+    "EMPTY",
+    "VALUE"
+   ],
+   [
+    "EMPTY"
+   ],
+   [
+    "EMPTY",
+    "VALUE"
+   ]
+  ],
+  "payload_bytes": 14112,
+  "payload_sha256": "68718f7e969e135ed4ef53f42f1501937f118447051efb68e5cd340562d5e578",
+  "ok": true
+ },
+ "tib19pdb_orig_xls_u5f_7f99_c8e24baa": {
+  "target_schema": "harv",
+  "target_table": "tib19pdb_orig_xls_u5f_7f99_c8e24baa",
+  "source_chain": "harvard-full/doi_10_7910/DVN/ELTD3L/RAS_1900_pdb2_gis.ZIP!Tib19pdb_orig.xls",
+  "sheet": "Tib19pdb_orig",
+  "source_bytes": 187392,
+  "source_sha256": "9cad43b916c7760ab85cecfb1ea04fd75893a4519de0fc712b44f5354a75ba10",
+  "header": [
+   "Area",
+   "Perimeter",
+   "Mapt9dd_",
+   "Mapt9dd_id",
+   "Id",
+   "Name_rus",
+   "Name_rus_2",
+   "Name_rom",
+   "Name_rom_2",
+   "Pos_cert",
+   "Date_cert",
+   "Map_name",
+   "Map_cite",
+   "Type_add",
+   "Type",
+   "Date",
+   "Long",
+   "Lat",
+   "Namero_ed",
+   "Name_ruo"
+  ],
+  "rows_authority": 555,
+  "row_count": 555,
+  "row_match": true,
+  "columns": 20,
+  "widths": {
+   "20": 555
+  },
+  "types": [
+   [
+    "VALUE"
+   ],
+   [
+    "VALUE"
+   ],
+   [
+    "VALUE"
+   ],
+   [
+    "VALUE"
+   ],
+   [
+    "VALUE"
+   ],
+   [
+    "VALUE"
+   ],
+   [
+    "EMPTY",
+    "VALUE"
+   ],
+   [
+    "VALUE"
+   ],
+   [
+    "EMPTY",
+    "VALUE"
+   ],
+   [
+    "VALUE"
+   ],
+   [
+    "VALUE"
+   ],
+   [
+    "VALUE"
+   ],
+   [
+    "VALUE"
+   ],
+   [
+    "EMPTY",
+    "VALUE"
+   ],
+   [
+    "VALUE"
+   ],
+   [
+    "VALUE"
+   ],
+   [
+    "VALUE"
+   ],
+   [
+    "VALUE"
+   ],
+   [
+    "VALUE"
+   ],
+   [
+    "VALUE"
+   ]
+  ],
+  "payload_bytes": 89229,
+  "payload_sha256": "0399f12a3c5e7bfbff9141c227fc6388dade747817a58c3e9a90e253ab8e83e8",
+  "ok": true
+ },
+ "u5f_1999_gb_pop_uce_xls_u5f_002a_a3451e8d": {
+  "target_schema": "harv",
+  "target_table": "u5f_1999_gb_pop_uce_xls_u5f_002a_a3451e8d",
+  "source_chain": "harvard-full/doi_10_7910/DVN/EOH3FV/1999_gb_pop_uce.xls",
+  "sheet": "adm3",
+  "source_bytes": 299008,
+  "source_sha256": "1370d6ca93518598618119e33a118d287dbcc2f6003c993b69d89fdb70072aba",
+  "header": [
+   "Creator:  Harvard University Committee on the Environment, 2001.   Distribution:  free for academic research.",
+   "",
+   "",
+   "",
+   "",
+   ""
+  ],
+  "rows_authority": 2360,
+  "row_count": 2360,
+  "row_match": true,
+  "columns": 6,
+  "widths": {
+   "6": 2360
+  },
+  "types": [
+   [
+    "VALUE"
+   ],
+   [
+    "EMPTY",
+    "VALUE"
+   ],
+   [
+    "EMPTY",
+    "VALUE"
+   ],
+   [
+    "EMPTY",
+    "VALUE"
+   ],
+   [
+    "EMPTY",
+    "VALUE"
+   ],
+   [
+    "EMPTY",
+    "VALUE"
+   ]
+  ],
+  "payload_bytes": 121222,
+  "payload_sha256": "198b9dc7b0b5f82ed8021632dbfe81345829df80ca98d1b00b1c9923dfe6cd72",
+  "ok": true
+ }
+}

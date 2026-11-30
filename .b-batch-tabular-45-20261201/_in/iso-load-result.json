@@ -1,0 +1,205 @@
+{
+ "tables": {
+  "chgis_tmpl_28apr_xls_e255f902_fa4c1c4d": {
+   "rows_expected": 2407,
+   "rows_loaded": 2407,
+   "cols_expected": 23,
+   "row_match": true,
+   "payload_sha256": "898560835f2da9920226dc4c3339896a4198b5a07b7d5403e41c357eeebb463d",
+   "cols_loaded": 23,
+   "col_match": true
+  },
+  "chgis_tmpl_28apr_xls_u5f_0603_7779403f": {
+   "rows_expected": 2407,
+   "rows_loaded": 2407,
+   "cols_expected": 23,
+   "row_match": true,
+   "payload_sha256": "898560835f2da9920226dc4c3339896a4198b5a07b7d5403e41c357eeebb463d",
+   "cols_loaded": 23,
+   "col_match": true
+  },
+  "china_chron_fields_xls_d2e20aa4_fd87fc89": {
+   "rows_expected": 20,
+   "rows_loaded": 20,
+   "cols_expected": 2,
+   "row_match": true,
+   "payload_sha256": "db1682235a9cb81b889c8f27ac569d42ca9324fcb8da2a92aacbfc675378099f",
+   "cols_loaded": 2,
+   "col_match": true
+  },
+  "china_chron_xls_u5f_3b64_7ed45e0b": {
+   "rows_expected": 677,
+   "rows_loaded": 677,
+   "cols_expected": 20,
+   "row_match": true,
+   "payload_sha256": "c59eee249cf3a8f665d9c1e388636158f25a6fcf27534bb2f208d5f07adf49f1",
+   "cols_loaded": 20,
+   "col_match": true
+  },
+  "chinaw_master_beta_xls_u5f_1f56_f9b85183": {
+   "rows_expected": 2403,
+   "rows_loaded": 2403,
+   "cols_expected": 159,
+   "row_match": true,
+   "payload_sha256": "a1842a0f7ecf95eb1fdc09ca430b7438e8dc32f62358772de389ac8c3eb989ac",
+   "cols_loaded": 159,
+   "col_match": true
+  },
+  "codebook_tibet_monasteries_20120629_xls_b101ab96_16bd6ea9": {
+   "rows_expected": 18,
+   "rows_loaded": 18,
+   "cols_expected": 4,
+   "row_match": true,
+   "payload_sha256": "525fbf8a385aecd99823089a80a5196c62b04d644d487b94e143a49e329748f1",
+   "cols_loaded": 4,
+   "col_match": true
+  },
+  "gazetteers_beta_xls_u5f_2073_076c1d8a": {
+   "rows_expected": 962,
+   "rows_loaded": 962,
+   "cols_expected": 10,
+   "row_match": true,
+   "payload_sha256": "86a305e2babd88ef7a577987f5f4825d03e54518b08840a3ba0690b0a0305416",
+   "cols_loaded": 10,
+   "col_match": true
+  },
+  "majorchinaperiods_lex_2015_12_21_ods_a1f4c030_d302b588": {
+   "rows_expected": 52,
+   "rows_loaded": 52,
+   "cols_expected": 13,
+   "row_match": true,
+   "payload_sha256": "db9c7025619ee34d7b2d294585a9b17da2eec072f0fdc09bac7fc8605c55d775",
+   "cols_loaded": 13,
+   "col_match": true
+  },
+  "manshu_index_stanford_links_ods_eadb680d_870a6cfb": {
+   "rows_expected": 60,
+   "rows_loaded": 60,
+   "cols_expected": 10,
+   "row_match": true,
+   "payload_sha256": "e99d5384b9a2c2654db9d89befc478a96b3060dadc93967afb7e972820eb1709",
+   "cols_loaded": 10,
+   "col_match": true
+  },
+  "manshu_index_stanford_links_xlsx_u5f_550f_f3865b75": {
+   "rows_expected": 60,
+   "rows_loaded": 60,
+   "cols_expected": 10,
+   "row_match": true,
+   "payload_sha256": "a5af2db6f7f47e1f7873df67656d6f6f5e377a67cd90f9a1fde716dc2d6ac565",
+   "cols_loaded": 10,
+   "col_match": true
+  },
+  "minggarrisonssheet_29jan08_xls_u5f_04e2_564b329b": {
+   "rows_expected": 375,
+   "rows_loaded": 375,
+   "cols_expected": 11,
+   "row_match": true,
+   "payload_sha256": "388526f0e4051b7dab009a2b3672e213f6c48bb8ebe1e11dda85bcb4295a84d1",
+   "cols_loaded": 11,
+   "col_match": true
+  },
+  "minggarrisonssheet_29jan08_xls_u5f_0e26_6517db9f": {
+   "rows_expected": 772,
+   "rows_loaded": 772,
+   "cols_expected": 14,
+   "row_match": true,
+   "payload_sha256": "8954fb75495c29daba8913e1d3af6a4087cf55825e5f8b1597dc889606b3e287",
+   "cols_loaded": 14,
+   "col_match": true
+  },
+  "ngia_dsg_codes_2017_03_15_ods_b18efa3f_6bd60cdd": {
+   "rows_expected": 631,
+   "rows_loaded": 631,
+   "cols_expected": 5,
+   "row_match": true,
+   "payload_sha256": "a17e11edebb30546ef8c59b20f60f33d738ac788e8772d4a5b478958a0ba6a84",
+   "cols_loaded": 5,
+   "col_match": true
+  },
+  "thdl_admareas_rev022401_xls_u5f_022a_b8028baf": {
+   "rows_expected": 165,
+   "rows_loaded": 165,
+   "cols_expected": 21,
+   "row_match": true,
+   "payload_sha256": "68718f7e969e135ed4ef53f42f1501937f118447051efb68e5cd340562d5e578",
+   "cols_loaded": 21,
+   "col_match": true
+  },
+  "tib19pdb_orig_xls_u5f_7f99_c8e24baa": {
+   "rows_expected": 555,
+   "rows_loaded": 555,
+   "cols_expected": 20,
+   "row_match": true,
+   "payload_sha256": "0399f12a3c5e7bfbff9141c227fc6388dade747817a58c3e9a90e253ab8e83e8",
+   "cols_loaded": 20,
+   "col_match": true
+  },
+  "u5f_1999_gb_pop_uce_xls_u5f_002a_a3451e8d": {
+   "rows_expected": 2360,
+   "rows_loaded": 2360,
+   "cols_expected": 6,
+   "row_match": true,
+   "payload_sha256": "198b9dc7b0b5f82ed8021632dbfe81345829df80ca98d1b00b1c9923dfe6cd72",
+   "cols_loaded": 6,
+   "col_match": true
+  },
+  "v4_data_dictionary_xlsx_dd751b18_325ff1b7": {
+   "rows_expected": 64,
+   "rows_loaded": 64,
+   "cols_expected": 3,
+   "row_match": true,
+   "payload_sha256": "bed990c32f7c6f40a2bbaec083ad337adf5c2d0798dd07b8818ace83c8ddf48a",
+   "cols_loaded": 3,
+   "col_match": true
+  },
+  "v4_feature_types_xlsx_u5f_8d81_a853be95": {
+   "rows_expected": 62,
+   "rows_loaded": 62,
+   "cols_expected": 8,
+   "row_match": true,
+   "payload_sha256": "828f674cff1fdec4eafa7d30ebbf8de784164129c68b2810d84357afb268b114",
+   "cols_loaded": 8,
+   "col_match": true
+  },
+  "xtra_change_types_xlsx_u5f_7fad_086fafbf": {
+   "rows_expected": 25,
+   "rows_loaded": 25,
+   "cols_expected": 3,
+   "row_match": true,
+   "payload_sha256": "e5213ad0101402c85630195ea872270bc1e41ceab523ad1d2eecb5782df9c3a0",
+   "cols_loaded": 3,
+   "col_match": true
+  },
+  "xtra_contributors_xlsx_u5f_9756_16d8f600": {
+   "rows_expected": 5,
+   "rows_loaded": 5,
+   "cols_expected": 3,
+   "row_match": true,
+   "payload_sha256": "e92d6b173d82b3e3d63bdbf2581f7fee72bb0e8035ef24a8585e385102086f13",
+   "cols_loaded": 3,
+   "col_match": true
+  },
+  "xtra_date_rules_xlsx_df2b9f5f_71d63aa1": {
+   "rows_expected": 7,
+   "rows_loaded": 7,
+   "cols_expected": 3,
+   "row_match": true,
+   "payload_sha256": "5940e0bfe16ac694f9158edb6b637cae8717c5606d9178a0069b814f75deb7ca",
+   "cols_loaded": 3,
+   "col_match": true
+  },
+  "xtra_geo_source_xlsx_e9c83d99_9d82ba50": {
+   "rows_expected": 6,
+   "rows_loaded": 6,
+   "cols_expected": 3,
+   "row_match": true,
+   "payload_sha256": "5416ff0e9b5ee2c321cb15fbb9f08e581e6376af7120e38cab2b879cf5552232",
+   "cols_loaded": 3,
+   "col_match": true
+  }
+ },
+ "failures": [],
+ "total_loaded": 14093,
+ "total_expected": 14093
+}

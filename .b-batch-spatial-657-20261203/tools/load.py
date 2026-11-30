@@ -185,7 +185,7 @@ def emit(obj, outdir, copy_path, copy_path_remote="/tmp/copy.tsv"):
 def main():
     contract = json.load(open(os.environ.get("XG_CONTRACT", "/work/contract-657.json")))
     which = sys.argv[1] if len(sys.argv) > 1 else ""
-    outdir = "/work/out"
+    outdir = os.environ.get("XG_OUT", "/work/out")
     if which:
         contract = [c for c in contract if c["table"].endswith(which)]
         if not contract:
@@ -197,6 +197,7 @@ def main():
         os.makedirs(outdir, exist_ok=True)
         r = emit(obj, outdir, os.path.join(outdir, "copy.tsv"))
         info.append(r)
+        print("--TABLE %s" % r["table"])
         print("prepared %-14s %-22s rows=%d shp=%d"
               % (r["table"][-14:], r["geom_type"], r["rows"], r["records_in_shp"]))
     json.dump(info, open(os.path.join(outdir, "prepared.json"), "w"),

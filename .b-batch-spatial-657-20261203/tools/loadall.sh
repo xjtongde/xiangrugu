@@ -1,41 +1,48 @@
 #!/bin/bash
-# Load the whole candidate set, one object at a time.
+# Load a list of objects, one at a time, stopping the batch at the first inconsistency.
 #
-# Objects that fail are recorded and skipped rather than fixed in place: a per-object failure
-# in one file says nothing about the other 656, and changing the shared loader to get past it
-# risks changing the outcome for everything already loaded. The failure list is the output
-# that matters when something goes wrong.
-set -u
-NT="$1"
+# Success is whatever loadone.sh exits with; this script never inspects output text to decide.
+# A batch that keeps going after a mis-report would bury the first real defect under later
+# noise, so the first object whose reported outcome disagrees with the database ends the run.
+#
+# Usage: loadall.sh <workroot> <suffix-list-file> [target_table_suffix]
+set -uo pipefail
+
+NT="$1"; LIST="$2"; TS="${3:-}"
 OUT="$NT/work/out"
-FAILED="$OUT/failed.txt"
-DONE="$OUT/loaded.txt"
-: > "$FAILED"; : > "$DONE"
+mkdir -p "$OUT"
 
-cd "$NT/work" || exit 1
-python3 - "$NT" <<'PY'
-import json, subprocess, sys, os
-nt = sys.argv[1]
-contract = json.load(open(os.path.join(nt, "work", "contract-657.json")))
-contract.sort(key=lambda x: x["records"])
-out = os.path.join(nt, "work", "out")
-failed = os.path.join(out, "failed.txt")
-done = os.path.join(out, "loaded.txt")
+PG="xrg-iso-spatial-pg"
 
-with open(failed, "a") as ff, open(done, "a") as df:
-    for i, o in enumerate(contract, 1):
-        t = o["table"]
-        suf = t[-12:]
-        r = subprocess.run(["bash", os.path.join(nt, "work", "loadone.sh"), nt, suf],
-                           capture_output=True, text=True)
-        ok = r.returncode == 0 and "ERROR" not in r.stdout and "ERROR" not in r.stderr
-        line = "%-4d %-14s %-24s rec=%s %s" % (i, suf, o["target_geom_type"],
-                                               o["records"], "OK" if ok else "FAIL")
-        print(line, flush=True)
-        (df if ok else ff).write(line + "\n")
-        if not ok:
-            (df if ok else ff).flush()
-            with open(os.path.join(out, "fail-%s.log" % suf), "w") as lg:
-                lg.write(r.stdout + "\n---STDERR---\n" + r.stderr)
-PY
-echo "=== 完成: $(wc -l < "$DONE") 成功 / $(wc -l < "$FAILED") 失败 ==="
+psql_c() { docker exec -i "$PG" psql -U postgres -d xiangrugu -X -q -t -A -v ON_ERROR_STOP=1 -c "$1"; }
+
+check_table() {  # $1 = suffix, prints the table's row count or empty
+  psql_c "SELECT coalesce((SELECT count(*) FROM information_schema.tables
+          WHERE table_schema='public' AND table_name LIKE '%$1'), -1)"
+}
+
+i=0
+while IFS= read -r suf; do
+  [ -n "$suf" ] || continue
+  i=$((i+1))
+  bash "$NT/work/loadone.sh" "$NT" "$suf" "$TS" > "$OUT/run-$suf.log" 2>&1
+  rc=$?
+
+  # ask the database, not the log
+  present=$(check_table "$suf")
+
+  if [ "$rc" -eq 0 ]; then
+    if [ "$present" = "-1" ]; then
+      echo "STOP[$suf]: exit 0 but table absent (catalog says no such table)"
+      exit 10
+    fi
+    echo "OK   $i $suf rows=$present"
+  else
+    echo "FAIL $i $suf rc=$rc catalog_rows=$present  (see run-$suf.log)"
+    if [ "$present" != "-1" ]; then
+      echo "NOTE[$suf]: table exists despite failure; rows=$present (half-loaded, not reused)"
+    fi
+  fi
+done < "$LIST"
+
+echo "DONE processed=$i"

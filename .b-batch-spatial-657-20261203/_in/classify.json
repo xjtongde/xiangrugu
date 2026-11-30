@@ -1,0 +1,5369 @@
+[
+ {
+  "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___e575b8df",
+  "records": 186130,
+  "rows": 186130,
+  "geom_nonnull": 186130,
+  "expected_null_geoms": 0,
+  "geom_type": "geometry(MultiLineString)",
+  "status": "PASS_CATALOG"
+ },
+ {
+  "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___d9e16f24",
+  "records": 1498,
+  "rows": 1498,
+  "geom_nonnull": 1494,
+  "expected_null_geoms": 0,
+  "geom_type": "geometry(MultiPolygon)",
+  "status": "FAIL_GEOMCOUNT"
+ },
+ {
+  "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___de6d0a2c",
+  "records": 339,
+  "rows": 339,
+  "geom_nonnull": 336,
+  "expected_null_geoms": 0,
+  "geom_type": "geometry(MultiPolygon)",
+  "status": "FAIL_GEOMCOUNT"
+ },
+ {
+  "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___0d350a53",
+  "records": 1,
+  "rows": 1,
+  "geom_nonnull": 1,
+  "expected_null_geoms": 0,
+  "geom_type": "geometry(MultiPolygon)",
+  "status": "PASS_CATALOG"
+ },
+ {
+  "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___9047446b",
+  "records": 1,
+  "rows": 1,
+  "geom_nonnull": 1,
+  "expected_null_geoms": 0,
+  "geom_type": "geometry(MultiPolygon)",
+  "status": "PASS_CATALOG"
+ },
+ {
+  "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___135eec69",
+  "records": 1,
+  "rows": 1,
+  "geom_nonnull": 1,
+  "expected_null_geoms": 0,
+  "geom_type": "geometry(MultiPolygon)",
+  "status": "PASS_CATALOG"
+ },
+ {
+  "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___24ac67e6",
+  "records": 1,
+  "rows": 1,
+  "geom_nonnull": 1,
+  "expected_null_geoms": 0,
+  "geom_type": "geometry(MultiPolygon)",
+  "status": "PASS_CATALOG"
+ },
+ {
+  "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___34b7c6f8",
+  "records": 1,
+  "rows": 1,
+  "geom_nonnull": 1,
+  "expected_null_geoms": 0,
+  "geom_type": "geometry(MultiPolygon)",
+  "status": "PASS_CATALOG"
+ },
+ {
+  "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___3e6d680c",
+  "records": 1,
+  "rows": 1,
+  "geom_nonnull": 1,
+  "expected_null_geoms": 0,
+  "geom_type": "geometry(MultiPolygon)",
+  "status": "PASS_CATALOG"
+ },
+ {
+  "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___5dc0b4a3",
+  "records": 1,
+  "rows": 1,
+  "geom_nonnull": 1,
+  "expected_null_geoms": 0,
+  "geom_type": "geometry(MultiPolygon)",
+  "status": "PASS_CATALOG"
+ },
+ {
+  "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___d37b3a3b",
+  "records": 1,
+  "rows": 1,
+  "geom_nonnull": 1,
+  "expected_null_geoms": 0,
+  "geom_type": "geometry(MultiPolygon)",
+  "status": "PASS_CATALOG"
+ },
+ {
+  "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___ada45ad4",
+  "records": 1,
+  "rows": 1,
+  "geom_nonnull": 1,
+  "expected_null_geoms": 0,
+  "geom_type": "geometry(MultiPolygon)",
+  "status": "PASS_CATALOG"
+ },
+ {
+  "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___425d2528",
+  "records": 1,
+  "rows": 1,
+  "geom_nonnull": 1,
+  "expected_null_geoms": 0,
+  "geom_type": "geometry(MultiPolygon)",
+  "status": "PASS_CATALOG"
+ },
+ {
+  "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___9bff2c0b",
+  "records": 134,
+  "rows": 134,
+  "geom_nonnull": 134,
+  "expected_null_geoms": 0,
+  "geom_type": "geometry(MultiPolygon)",
+  "status": "PASS_CATALOG"
+ },
+ {
+  "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___05ac3c65",
+  "records": 160,
+  "rows": 160,
+  "geom_nonnull": 160,
+  "expected_null_geoms": 0,
+  "geom_type": "geometry(MultiPolygon)",
+  "status": "PASS_CATALOG"
+ },
+ {
+  "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___46a1bfab",
+  "records": 126,
+  "rows": 126,
+  "geom_nonnull": 126,
+  "expected_null_geoms": 0,
+  "geom_type": "geometry(MultiPolygon)",
+  "status": "PASS_CATALOG"
+ },
+ {
+  "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___807cbb2a",
+  "records": 206,
+  "rows": 206,
+  "geom_nonnull": 206,
+  "expected_null_geoms": 0,
+  "geom_type": "geometry(MultiPolygon)",
+  "status": "PASS_CATALOG"
+ },
+ {
+  "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___b4dd860b",
+  "records": 31,
+  "rows": 31,
+  "geom_nonnull": 31,
+  "expected_null_geoms": 0,
+  "geom_type": "geometry(MultiPolygon)",
+  "status": "PASS_CATALOG"
+ },
+ {
+  "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___1d043dda",
+  "records": 259,
+  "rows": 259,
+  "geom_nonnull": 259,
+  "expected_null_geoms": 0,
+  "geom_type": "geometry(MultiPolygon)",
+  "status": "PASS_CATALOG"
+ },
+ {
+  "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___1796f650",
+  "records": 174,
+  "rows": 174,
+  "geom_nonnull": 171,
+  "expected_null_geoms": 0,
+  "geom_type": "geometry(MultiPolygon)",
+  "status": "FAIL_GEOMCOUNT"
+ },
+ {
+  "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___41f93cd8",
+  "records": 191,
+  "rows": 191,
+  "geom_nonnull": 190,
+  "expected_null_geoms": 0,
+  "geom_type": "geometry(MultiPolygon)",
+  "status": "FAIL_GEOMCOUNT"
+ },
+ {
+  "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___6d58c393",
+  "records": 58,
+  "rows": 58,
+  "geom_nonnull": 58,
+  "expected_null_geoms": 0,
+  "geom_type": "geometry(MultiPolygon)",
+  "status": "PASS_CATALOG"
+ },
+ {
+  "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___e1af967b",
+  "records": 160,
+  "rows": 160,
+  "geom_nonnull": 160,
+  "expected_null_geoms": 0,
+  "geom_type": "geometry(MultiPolygon)",
+  "status": "PASS_CATALOG"
+ },
+ {
+  "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___c33cc0ab",
+  "records": 1,
+  "rows": 1,
+  "geom_nonnull": 1,
+  "expected_null_geoms": 0,
+  "geom_type": "geometry(MultiPolygon)",
+  "status": "PASS_CATALOG"
+ },
+ {
+  "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___b4919bbc",
+  "records": 1,
+  "rows": 1,
+  "geom_nonnull": 1,
+  "expected_null_geoms": 0,
+  "geom_type": "geometry(MultiPolygon)",
+  "status": "PASS_CATALOG"
+ },
+ {
+  "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___49550df0",
+  "records": 1,
+  "rows": 1,
+  "geom_nonnull": 1,
+  "expected_null_geoms": 0,
+  "geom_type": "geometry(MultiPolygon)",
+  "status": "PASS_CATALOG"
+ },
+ {
+  "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___38737d0b",
+  "records": 1,
+  "rows": 1,
+  "geom_nonnull": 1,
+  "expected_null_geoms": 0,
+  "geom_type": "geometry(MultiPolygon)",
+  "status": "PASS_CATALOG"
+ },
+ {
+  "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___129d4dfc",
+  "records": 1,
+  "rows": 1,
+  "geom_nonnull": 1,
+  "expected_null_geoms": 0,
+  "geom_type": "geometry(MultiPolygon)",
+  "status": "PASS_CATALOG"
+ },
+ {
+  "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___598b0fd8",
+  "records": 25,
+  "rows": 25,
+  "geom_nonnull": 23,
+  "expected_null_geoms": 0,
+  "geom_type": "geometry(MultiPolygon)",
+  "status": "FAIL_GEOMCOUNT"
+ },
+ {
+  "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___aff51ca6",
+  "records": 34,
+  "rows": 34,
+  "geom_nonnull": 34,
+  "expected_null_geoms": 0,
+  "geom_type": "geometry(MultiPolygon)",
+  "status": "PASS_CATALOG"
+ },
+ {
+  "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___abc52e17",
+  "records": 21,
+  "rows": 21,
+  "geom_nonnull": 21,
+  "expected_null_geoms": 0,
+  "geom_type": "geometry(MultiPolygon)",
+  "status": "PASS_CATALOG"
+ },
+ {
+  "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___f2a231d8",
+  "records": 31,
+  "rows": 31,
+  "geom_nonnull": 31,
+  "expected_null_geoms": 0,
+  "geom_type": "geometry(MultiPolygon)",
+  "status": "PASS_CATALOG"
+ },
+ {
+  "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___6b9187f2",
+  "records": 7,
+  "rows": 7,
+  "geom_nonnull": 7,
+  "expected_null_geoms": 0,
+  "geom_type": "geometry(MultiPolygon)",
+  "status": "PASS_CATALOG"
+ },
+ {
+  "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___fbd8cb74",
+  "records": 59,
+  "rows": 59,
+  "geom_nonnull": 59,
+  "expected_null_geoms": 0,
+  "geom_type": "geometry(MultiPolygon)",
+  "status": "PASS_CATALOG"
+ },
+ {
+  "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___9417f501",
+  "records": 41,
+  "rows": 41,
+  "geom_nonnull": 41,
+  "expected_null_geoms": 0,
+  "geom_type": "geometry(MultiPolygon)",
+  "status": "PASS_CATALOG"
+ },
+ {
+  "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___114dadaf",
+  "records": 62,
+  "rows": 62,
+  "geom_nonnull": 61,
+  "expected_null_geoms": 0,
+  "geom_type": "geometry(MultiPolygon)",
+  "status": "FAIL_GEOMCOUNT"
+ },
+ {
+  "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___a8b908fa",
+  "records": 21,
+  "rows": 21,
+  "geom_nonnull": 21,
+  "expected_null_geoms": 0,
+  "geom_type": "geometry(MultiPolygon)",
+  "status": "PASS_CATALOG"
+ },
+ {
+  "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___bf63f4bc",
+  "records": 35,
+  "rows": 35,
+  "geom_nonnull": 35,
+  "expected_null_geoms": 0,
+  "geom_type": "geometry(MultiPolygon)",
+  "status": "PASS_CATALOG"
+ },
+ {
+  "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___2a98c79b",
+  "status": "FAIL_MISSING",
+  "records": 1487,
+  "geom_type": "geometry(MultiPolygon)"
+ },
+ {
+  "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___b5832e9c",
+  "records": 38,
+  "rows": 38,
+  "geom_nonnull": 37,
+  "expected_null_geoms": 0,
+  "geom_type": "geometry(MultiPolygon)",
+  "status": "FAIL_GEOMCOUNT"
+ },
+ {
+  "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___f83a9196",
+  "status": "FAIL_MISSING",
+  "records": 410,
+  "geom_type": "geometry(MultiPolygon)"
+ },
+ {
+  "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___26a588f5",
+  "status": "FAIL_MISSING",
+  "records": 957,
+  "geom_type": "geometry(Point)"
+ },
+ {
+  "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___e0724fb2",
+  "records": 1,
+  "rows": 1,
+  "geom_nonnull": 1,
+  "expected_null_geoms": 0,
+  "geom_type": "geometry(MultiPolygon)",
+  "status": "PASS_CATALOG"
+ },
+ {
+  "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___3b14778f",
+  "records": 1,
+  "rows": 1,
+  "geom_nonnull": 1,
+  "expected_null_geoms": 0,
+  "geom_type": "geometry(MultiPolygon)",
+  "status": "PASS_CATALOG"
+ },
+ {
+  "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___cd6a1dab",
+  "records": 1,
+  "rows": 1,
+  "geom_nonnull": 1,
+  "expected_null_geoms": 0,
+  "geom_type": "geometry(MultiPolygon)",
+  "status": "PASS_CATALOG"
+ },
+ {
+  "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___acbe8674",
+  "records": 1,
+  "rows": 1,
+  "geom_nonnull": 1,
+  "expected_null_geoms": 0,
+  "geom_type": "geometry(MultiPolygon)",
+  "status": "PASS_CATALOG"
+ },
+ {
+  "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___28cbb0c3",
+  "records": 1,
+  "rows": 1,
+  "geom_nonnull": 1,
+  "expected_null_geoms": 0,
+  "geom_type": "geometry(MultiPolygon)",
+  "status": "PASS_CATALOG"
+ },
+ {
+  "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___d10bddfa",
+  "records": 1,
+  "rows": 1,
+  "geom_nonnull": 1,
+  "expected_null_geoms": 0,
+  "geom_type": "geometry(MultiPolygon)",
+  "status": "PASS_CATALOG"
+ },
+ {
+  "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___7368ba6a",
+  "records": 1,
+  "rows": 1,
+  "geom_nonnull": 1,
+  "expected_null_geoms": 0,
+  "geom_type": "geometry(MultiPolygon)",
+  "status": "PASS_CATALOG"
+ },
+ {
+  "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___0ee2c337",
+  "records": 1,
+  "rows": 1,
+  "geom_nonnull": 1,
+  "expected_null_geoms": 0,
+  "geom_type": "geometry(MultiPolygon)",
+  "status": "PASS_CATALOG"
+ },
+ {
+  "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___54d53602",
+  "records": 1,
+  "rows": 1,
+  "geom_nonnull": 1,
+  "expected_null_geoms": 0,
+  "geom_type": "geometry(MultiPolygon)",
+  "status": "PASS_CATALOG"
+ },
+ {
+  "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___1d58c59a",
+  "records": 1,
+  "rows": 1,
+  "geom_nonnull": 1,
+  "expected_null_geoms": 0,
+  "geom_type": "geometry(MultiPolygon)",
+  "status": "PASS_CATALOG"
+ },
+ {
+  "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___716eedc3",
+  "records": 1,
+  "rows": 1,
+  "geom_nonnull": 1,
+  "expected_null_geoms": 0,
+  "geom_type": "geometry(MultiPolygon)",
+  "status": "PASS_CATALOG"
+ },
+ {
+  "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___3d9ae9c9",
+  "records": 1,
+  "rows": 1,
+  "geom_nonnull": 1,
+  "expected_null_geoms": 0,
+  "geom_type": "geometry(MultiPolygon)",
+  "status": "PASS_CATALOG"
+ },
+ {
+  "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___3650db35",
+  "records": 1,
+  "rows": 1,
+  "geom_nonnull": 1,
+  "expected_null_geoms": 0,
+  "geom_type": "geometry(MultiPolygon)",
+  "status": "PASS_CATALOG"
+ },
+ {
+  "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___2eab8a30",
+  "records": 1,
+  "rows": 1,
+  "geom_nonnull": 1,
+  "expected_null_geoms": 0,
+  "geom_type": "geometry(MultiPolygon)",
+  "status": "PASS_CATALOG"
+ },
+ {
+  "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___cbed309c",
+  "records": 1,
+  "rows": 1,
+  "geom_nonnull": 1,
+  "expected_null_geoms": 0,
+  "geom_type": "geometry(MultiPolygon)",
+  "status": "PASS_CATALOG"
+ },
+ {
+  "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___2484891f",
+  "records": 1,
+  "rows": 1,
+  "geom_nonnull": 1,
+  "expected_null_geoms": 0,
+  "geom_type": "geometry(MultiPolygon)",
+  "status": "PASS_CATALOG"
+ },
+ {
+  "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___45ac4a02",
+  "records": 1,
+  "rows": 1,
+  "geom_nonnull": 1,
+  "expected_null_geoms": 0,
+  "geom_type": "geometry(MultiPolygon)",
+  "status": "PASS_CATALOG"
+ },
+ {
+  "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___dbc12f7a",
+  "records": 1,
+  "rows": 1,
+  "geom_nonnull": 1,
+  "expected_null_geoms": 0,
+  "geom_type": "geometry(MultiPolygon)",
+  "status": "PASS_CATALOG"
+ },
+ {
+  "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___e1c7804d",
+  "records": 1,
+  "rows": 1,
+  "geom_nonnull": 1,
+  "expected_null_geoms": 0,
+  "geom_type": "geometry(MultiPolygon)",
+  "status": "PASS_CATALOG"
+ },
+ {
+  "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___16d4fd80",
+  "records": 1,
+  "rows": 1,
+  "geom_nonnull": 1,
+  "expected_null_geoms": 0,
+  "geom_type": "geometry(MultiPolygon)",
+  "status": "PASS_CATALOG"
+ },
+ {
+  "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___d76e22d3",
+  "records": 1,
+  "rows": 1,
+  "geom_nonnull": 1,
+  "expected_null_geoms": 0,
+  "geom_type": "geometry(MultiPolygon)",
+  "status": "PASS_CATALOG"
+ },
+ {
+  "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___e27e8eb6",
+  "records": 1,
+  "rows": 1,
+  "geom_nonnull": 1,
+  "expected_null_geoms": 0,
+  "geom_type": "geometry(MultiPolygon)",
+  "status": "PASS_CATALOG"
+ },
+ {
+  "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___59e59bd6",
+  "records": 1,
+  "rows": 1,
+  "geom_nonnull": 1,
+  "expected_null_geoms": 0,
+  "geom_type": "geometry(MultiPolygon)",
+  "status": "PASS_CATALOG"
+ },
+ {
+  "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___3f618aad",
+  "records": 1,
+  "rows": 1,
+  "geom_nonnull": 0,
+  "expected_null_geoms": 0,
+  "geom_type": "geometry(MultiPolygon)",
+  "status": "FAIL_GEOMCOUNT"
+ },
+ {
+  "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___c09cf903",
+  "status": "FAIL_MISSING",
+  "records": 60,
+  "geom_type": "geometry(MultiPolygon)"
+ },
+ {
+  "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___83d6ff83",
+  "records": 45,
+  "rows": 45,
+  "geom_nonnull": 45,
+  "expected_null_geoms": 0,
+  "geom_type": "geometry(MultiPolygon)",
+  "status": "PASS_CATALOG"
+ },
+ {
+  "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___2fa766e7",
+  "records": 40,
+  "rows": 40,
+  "geom_nonnull": 40,
+  "expected_null_geoms": 0,
+  "geom_type": "geometry(MultiPolygon)",
+  "status": "PASS_CATALOG"
+ },
+ {
+  "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___419f88a1",
+  "records": 69,
+  "rows": 0,
+  "geom_nonnull": 0,
+  "expected_null_geoms": 0,
+  "geom_type": "geometry(MultiPolygon)",
+  "status": "FAIL_ROWS"
+ },
+ {
+  "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___35b58261",
+  "records": 55,
+  "rows": 55,
+  "geom_nonnull": 55,
+  "expected_null_geoms": 0,
+  "geom_type": "geometry(MultiPolygon)",
+  "status": "PASS_CATALOG"
+ },
+ {
+  "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___43fb186d",
+  "records": 55,
+  "rows": 55,
+  "geom_nonnull": 55,
+  "expected_null_geoms": 0,
+  "geom_type": "geometry(MultiPolygon)",
+  "status": "PASS_CATALOG"
+ },
+ {
+  "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___4f3c7a1d",
+  "records": 79,
+  "rows": 79,
+  "geom_nonnull": 79,
+  "expected_null_geoms": 0,
+  "geom_type": "geometry(MultiPolygon)",
+  "status": "PASS_CATALOG"
+ },
+ {
+  "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___8980e8aa",
+  "records": 37,
+  "rows": 37,
+  "geom_nonnull": 37,
+  "expected_null_geoms": 0,
+  "geom_type": "geometry(MultiPolygon)",
+  "status": "PASS_CATALOG"
+ },
+ {
+  "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___66f01eb7",
+  "records": 31,
+  "rows": 31,
+  "geom_nonnull": 30,
+  "expected_null_geoms": 0,
+  "geom_type": "geometry(MultiPolygon)",
+  "status": "FAIL_GEOMCOUNT"
+ },
+ {
+  "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___e79f6a83",
+  "records": 36,
+  "rows": 36,
+  "geom_nonnull": 36,
+  "expected_null_geoms": 0,
+  "geom_type": "geometry(MultiPolygon)",
+  "status": "PASS_CATALOG"
+ },
+ {
+  "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___f33acb13",
+  "records": 41,
+  "rows": 41,
+  "geom_nonnull": 41,
+  "expected_null_geoms": 0,
+  "geom_type": "geometry(MultiPolygon)",
+  "status": "PASS_CATALOG"
+ },
+ {
+  "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___0764de5e",
+  "records": 57,
+  "rows": 57,
+  "geom_nonnull": 57,
+  "expected_null_geoms": 0,
+  "geom_type": "geometry(MultiPolygon)",
+  "status": "PASS_CATALOG"
+ },
+ {
+  "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___62e59ae8",
+  "records": 33,
+  "rows": 33,
+  "geom_nonnull": 33,
+  "expected_null_geoms": 0,
+  "geom_type": "geometry(MultiPolygon)",
+  "status": "PASS_CATALOG"
+ },
+ {
+  "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___9c53a581",
+  "records": 22,
+  "rows": 22,
+  "geom_nonnull": 22,
+  "expected_null_geoms": 0,
+  "geom_type": "geometry(MultiPolygon)",
+  "status": "PASS_CATALOG"
+ },
+ {
+  "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___f7c0dd8f",
+  "records": 48,
+  "rows": 48,
+  "geom_nonnull": 48,
+  "expected_null_geoms": 0,
+  "geom_type": "geometry(MultiPolygon)",
+  "status": "PASS_CATALOG"
+ },
+ {
+  "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___a1976dd1",
+  "records": 47,
+  "rows": 47,
+  "geom_nonnull": 47,
+  "expected_null_geoms": 0,
+  "geom_type": "geometry(MultiPolygon)",
+  "status": "PASS_CATALOG"
+ },
+ {
+  "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___65eac4ea",
+  "records": 51,
+  "rows": 51,
+  "geom_nonnull": 51,
+  "expected_null_geoms": 0,
+  "geom_type": "geometry(MultiPolygon)",
+  "status": "PASS_CATALOG"
+ },
+ {
+  "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___7ee73a80",
+  "records": 30,
+  "rows": 30,
+  "geom_nonnull": 30,
+  "expected_null_geoms": 0,
+  "geom_type": "geometry(MultiPolygon)",
+  "status": "PASS_CATALOG"
+ },
+ {
+  "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___783cb203",
+  "records": 54,
+  "rows": 54,
+  "geom_nonnull": 54,
+  "expected_null_geoms": 0,
+  "geom_type": "geometry(MultiPolygon)",
+  "status": "PASS_CATALOG"
+ },
+ {
+  "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___d0fae48c",
+  "records": 40,
+  "rows": 40,
+  "geom_nonnull": 40,
+  "expected_null_geoms": 0,
+  "geom_type": "geometry(MultiPolygon)",
+  "status": "PASS_CATALOG"
+ },
+ {
+  "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___792dc4a1",
+  "records": 79,
+  "rows": 79,
+  "geom_nonnull": 79,
+  "expected_null_geoms": 0,
+  "geom_type": "geometry(MultiPolygon)",
+  "status": "PASS_CATALOG"
+ },
+ {
+  "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___416c4e30",
+  "records": 45,
+  "rows": 45,
+  "geom_nonnull": 45,
+  "expected_null_geoms": 0,
+  "geom_type": "geometry(MultiPolygon)",
+  "status": "PASS_CATALOG"
+ },
+ {
+  "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___a6653fc0",
+  "status": "FAIL_MISSING",
+  "records": 87,
+  "geom_type": "geometry(MultiPolygon)"
+ },
+ {
+  "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___736f3659",
+  "records": 57,
+  "rows": 57,
+  "geom_nonnull": 57,
+  "expected_null_geoms": 0,
+  "geom_type": "geometry(MultiPolygon)",
+  "status": "PASS_CATALOG"
+ },
+ {
+  "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___1120aa4f",
+  "records": 1,
+  "rows": 1,
+  "geom_nonnull": 1,
+  "expected_null_geoms": 0,
+  "geom_type": "geometry(MultiPolygon)",
+  "status": "PASS_CATALOG"
+ },
+ {
+  "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___ad561d0f",
+  "records": 1,
+  "rows": 1,
+  "geom_nonnull": 1,
+  "expected_null_geoms": 0,
+  "geom_type": "geometry(MultiPolygon)",
+  "status": "PASS_CATALOG"
+ },
+ {
+  "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___b912eec7",
+  "records": 1,
+  "rows": 1,
+  "geom_nonnull": 1,
+  "expected_null_geoms": 0,
+  "geom_type": "geometry(MultiPolygon)",
+  "status": "PASS_CATALOG"
+ },
+ {
+  "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___2d75c533",
+  "records": 1,
+  "rows": 1,
+  "geom_nonnull": 1,
+  "expected_null_geoms": 0,
+  "geom_type": "geometry(MultiPolygon)",
+  "status": "PASS_CATALOG"
+ },
+ {
+  "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___003e5d67",
+  "records": 7,
+  "rows": 7,
+  "geom_nonnull": 7,
+  "expected_null_geoms": 0,
+  "geom_type": "geometry(MultiPolygon)",
+  "status": "PASS_CATALOG"
+ },
+ {
+  "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___0bc96d6e",
+  "records": 7,
+  "rows": 7,
+  "geom_nonnull": 7,
+  "expected_null_geoms": 0,
+  "geom_type": "geometry(MultiPolygon)",
+  "status": "PASS_CATALOG"
+ },
+ {
+  "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___db15c215",
+  "records": 101,
+  "rows": 0,
+  "geom_nonnull": 0,
+  "expected_null_geoms": 0,
+  "geom_type": "geometry(MultiPolygon)",
+  "status": "FAIL_ROWS"
+ },
+ {
+  "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___2d8046c8",
+  "records": 1,
+  "rows": 1,
+  "geom_nonnull": 1,
+  "expected_null_geoms": 0,
+  "geom_type": "geometry(MultiPolygon)",
+  "status": "PASS_CATALOG"
+ },
+ {
+  "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___42281b9e",
+  "records": 1,
+  "rows": 1,
+  "geom_nonnull": 1,
+  "expected_null_geoms": 0,
+  "geom_type": "geometry(MultiPolygon)",
+  "status": "PASS_CATALOG"
+ },
+ {
+  "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___68008ff0",
+  "records": 1,
+  "rows": 1,
+  "geom_nonnull": 1,
+  "expected_null_geoms": 0,
+  "geom_type": "geometry(MultiPolygon)",
+  "status": "PASS_CATALOG"
+ },
+ {
+  "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___05aecda5",
+  "records": 1,
+  "rows": 1,
+  "geom_nonnull": 1,
+  "expected_null_geoms": 0,
+  "geom_type": "geometry(MultiPolygon)",
+  "status": "PASS_CATALOG"
+ },
+ {
+  "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___cfb9d6d1",
+  "records": 1,
+  "rows": 1,
+  "geom_nonnull": 1,
+  "expected_null_geoms": 0,
+  "geom_type": "geometry(MultiPolygon)",
+  "status": "PASS_CATALOG"
+ },
+ {
+  "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___5c0f9e97",
+  "records": 1,
+  "rows": 1,
+  "geom_nonnull": 1,
+  "expected_null_geoms": 0,
+  "geom_type": "geometry(MultiPolygon)",
+  "status": "PASS_CATALOG"
+ },
+ {
+  "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___8ed50b7b",
+  "status": "FAIL_MISSING",
+  "records": 100,
+  "geom_type": "geometry(MultiPolygon)"
+ },
+ {
+  "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___e6618708",
+  "records": 1,
+  "rows": 1,
+  "geom_nonnull": 1,
+  "expected_null_geoms": 0,
+  "geom_type": "geometry(MultiPolygon)",
+  "status": "PASS_CATALOG"
+ },
+ {
+  "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___bec5efe6",
+  "records": 50,
+  "rows": 50,
+  "geom_nonnull": 50,
+  "expected_null_geoms": 0,
+  "geom_type": "geometry(MultiPolygon)",
+  "status": "PASS_CATALOG"
+ },
+ {
+  "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___bcbdb190",
+  "records": 1,
+  "rows": 1,
+  "geom_nonnull": 1,
+  "expected_null_geoms": 0,
+  "geom_type": "geometry(MultiPolygon)",
+  "status": "PASS_CATALOG"
+ },
+ {
+  "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___c8843059",
+  "records": 1,
+  "rows": 1,
+  "geom_nonnull": 1,
+  "expected_null_geoms": 0,
+  "geom_type": "geometry(MultiPolygon)",
+  "status": "PASS_CATALOG"
+ },
+ {
+  "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___0db13897",
+  "records": 1,
+  "rows": 1,
+  "geom_nonnull": 1,
+  "expected_null_geoms": 0,
+  "geom_type": "geometry(MultiPolygon)",
+  "status": "PASS_CATALOG"
+ },
+ {
+  "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___3dacdf65",
+  "records": 35,
+  "rows": 35,
+  "geom_nonnull": 35,
+  "expected_null_geoms": 0,
+  "geom_type": "geometry(MultiPolygon)",
+  "status": "PASS_CATALOG"
+ },
+ {
+  "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___0cc4c22a",
+  "records": 1,
+  "rows": 1,
+  "geom_nonnull": 1,
+  "expected_null_geoms": 0,
+  "geom_type": "geometry(MultiPolygon)",
+  "status": "PASS_CATALOG"
+ },
+ {
+  "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___281ddc67",
+  "records": 2,
+  "rows": 2,
+  "geom_nonnull": 2,
+  "expected_null_geoms": 0,
+  "geom_type": "geometry(MultiPolygon)",
+  "status": "PASS_CATALOG"
+ },
+ {
+  "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___c985ec43",
+  "records": 49,
+  "rows": 49,
+  "geom_nonnull": 49,
+  "expected_null_geoms": 0,
+  "geom_type": "geometry(MultiPolygon)",
+  "status": "PASS_CATALOG"
+ },
+ {
+  "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___f0ea5856",
+  "records": 1,
+  "rows": 1,
+  "geom_nonnull": 1,
+  "expected_null_geoms": 0,
+  "geom_type": "geometry(MultiPolygon)",
+  "status": "PASS_CATALOG"
+ },
+ {
+  "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___cfa6efb4",
+  "records": 31,
+  "rows": 31,
+  "geom_nonnull": 31,
+  "expected_null_geoms": 0,
+  "geom_type": "geometry(MultiPolygon)",
+  "status": "PASS_CATALOG"
+ },
+ {
+  "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___dd00b8b5",
+  "records": 48,
+  "rows": 48,
+  "geom_nonnull": 48,
+  "expected_null_geoms": 0,
+  "geom_type": "geometry(MultiPolygon)",
+  "status": "PASS_CATALOG"
+ },
+ {
+  "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___51c55f24",
+  "records": 43,
+  "rows": 43,
+  "geom_nonnull": 43,
+  "expected_null_geoms": 0,
+  "geom_type": "geometry(MultiPolygon)",
+  "status": "PASS_CATALOG"
+ },
+ {
+  "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___5fa6ddad",
+  "records": 1,
+  "rows": 1,
+  "geom_nonnull": 1,
+  "expected_null_geoms": 0,
+  "geom_type": "geometry(MultiPolygon)",
+  "status": "PASS_CATALOG"
+ },
+ {
+  "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___ab67395c",
+  "records": 10,
+  "rows": 10,
+  "geom_nonnull": 10,
+  "expected_null_geoms": 0,
+  "geom_type": "geometry(MultiPolygon)",
+  "status": "PASS_CATALOG"
+ },
+ {
+  "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___d6f46d4f",
+  "records": 54,
+  "rows": 54,
+  "geom_nonnull": 54,
+  "expected_null_geoms": 0,
+  "geom_type": "geometry(MultiPolygon)",
+  "status": "PASS_CATALOG"
+ },
+ {
+  "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___febc07b7",
+  "records": 1,
+  "rows": 1,
+  "geom_nonnull": 1,
+  "expected_null_geoms": 0,
+  "geom_type": "geometry(MultiPolygon)",
+  "status": "PASS_CATALOG"
+ },
+ {
+  "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___93efa2f0",
+  "records": 7,
+  "rows": 7,
+  "geom_nonnull": 7,
+  "expected_null_geoms": 0,
+  "geom_type": "geometry(MultiPolygon)",
+  "status": "PASS_CATALOG"
+ },
+ {
+  "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___70f757a3",
+  "records": 14,
+  "rows": 14,
+  "geom_nonnull": 14,
+  "expected_null_geoms": 0,
+  "geom_type": "geometry(MultiPolygon)",
+  "status": "PASS_CATALOG"
+ },
+ {
+  "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___77455c02",
+  "records": 8,
+  "rows": 8,
+  "geom_nonnull": 8,
+  "expected_null_geoms": 0,
+  "geom_type": "geometry(MultiPolygon)",
+  "status": "PASS_CATALOG"
+ },
+ {
+  "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___acdb4531",
+  "records": 14,
+  "rows": 14,
+  "geom_nonnull": 14,
+  "expected_null_geoms": 0,
+  "geom_type": "geometry(MultiPolygon)",
+  "status": "PASS_CATALOG"
+ },
+ {
+  "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___500d230a",
+  "records": 29,
+  "rows": 29,
+  "geom_nonnull": 29,
+  "expected_null_geoms": 0,
+  "geom_type": "geometry(MultiPolygon)",
+  "status": "PASS_CATALOG"
+ },
+ {
+  "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___aa4f6d5b",
+  "records": 17,
+  "rows": 17,
+  "geom_nonnull": 17,
+  "expected_null_geoms": 0,
+  "geom_type": "geometry(MultiPolygon)",
+  "status": "PASS_CATALOG"
+ },
+ {
+  "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___18c848e1",
+  "records": 16,
+  "rows": 16,
+  "geom_nonnull": 16,
+  "expected_null_geoms": 0,
+  "geom_type": "geometry(MultiPolygon)",
+  "status": "PASS_CATALOG"
+ },
+ {
+  "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___826350ab",
+  "records": 21,
+  "rows": 21,
+  "geom_nonnull": 21,
+  "expected_null_geoms": 0,
+  "geom_type": "geometry(MultiPolygon)",
+  "status": "PASS_CATALOG"
+ },
+ {
+  "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___2df87b62",
+  "records": 10,
+  "rows": 10,
+  "geom_nonnull": 10,
+  "expected_null_geoms": 0,
+  "geom_type": "geometry(MultiPolygon)",
+  "status": "PASS_CATALOG"
+ },
+ {
+  "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___90b4c484",
+  "records": 9,
+  "rows": 9,
+  "geom_nonnull": 9,
+  "expected_null_geoms": 0,
+  "geom_type": "geometry(MultiPolygon)",
+  "status": "PASS_CATALOG"
+ },
+ {
+  "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___c5b170bd",
+  "records": 9,
+  "rows": 9,
+  "geom_nonnull": 9,
+  "expected_null_geoms": 0,
+  "geom_type": "geometry(MultiPolygon)",
+  "status": "PASS_CATALOG"
+ },
+ {
+  "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___2d704082",
+  "records": 8,
+  "rows": 8,
+  "geom_nonnull": 8,
+  "expected_null_geoms": 0,
+  "geom_type": "geometry(MultiPolygon)",
+  "status": "PASS_CATALOG"
+ },
+ {
+  "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___e60e6cec",
+  "records": 11,
+  "rows": 11,
+  "geom_nonnull": 11,
+  "expected_null_geoms": 0,
+  "geom_type": "geometry(MultiPolygon)",
+  "status": "PASS_CATALOG"
+ },
+ {
+  "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___094d831f",
+  "records": 8,
+  "rows": 8,
+  "geom_nonnull": 8,
+  "expected_null_geoms": 0,
+  "geom_type": "geometry(MultiPolygon)",
+  "status": "PASS_CATALOG"
+ },
+ {
+  "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___e2e09cba",
+  "records": 1,
+  "rows": 1,
+  "geom_nonnull": 1,
+  "expected_null_geoms": 0,
+  "geom_type": "geometry(MultiPolygon)",
+  "status": "PASS_CATALOG"
+ },
+ {
+  "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___fcb0be24",
+  "records": 10,
+  "rows": 10,
+  "geom_nonnull": 10,
+  "expected_null_geoms": 0,
+  "geom_type": "geometry(MultiPolygon)",
+  "status": "PASS_CATALOG"
+ },
+ {
+  "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___7ed59288",
+  "records": 10,
+  "rows": 10,
+  "geom_nonnull": 10,
+  "expected_null_geoms": 0,
+  "geom_type": "geometry(MultiPolygon)",
+  "status": "PASS_CATALOG"
+ },
+ {
+  "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___5a1bed38",
+  "records": 8,
+  "rows": 8,
+  "geom_nonnull": 8,
+  "expected_null_geoms": 0,
+  "geom_type": "geometry(MultiPolygon)",
+  "status": "PASS_CATALOG"
+ },
+ {
+  "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___730e1690",
+  "records": 8,
+  "rows": 8,
+  "geom_nonnull": 8,
+  "expected_null_geoms": 0,
+  "geom_type": "geometry(MultiPolygon)",
+  "status": "PASS_CATALOG"
+ },
+ {
+  "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___e1e1b206",
+  "records": 17,
+  "rows": 17,
+  "geom_nonnull": 17,
+  "expected_null_geoms": 0,
+  "geom_type": "geometry(MultiPolygon)",
+  "status": "PASS_CATALOG"
+ },
+ {
+  "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___b4949b68",
+  "records": 11,
+  "rows": 11,
+  "geom_nonnull": 10,
+  "expected_null_geoms": 0,
+  "geom_type": "geometry(MultiPolygon)",
+  "status": "FAIL_GEOMCOUNT"
+ },
+ {
+  "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___3b1cb3fe",
+  "records": 14,
+  "rows": 14,
+  "geom_nonnull": 14,
+  "expected_null_geoms": 0,
+  "geom_type": "geometry(MultiPolygon)",
+  "status": "PASS_CATALOG"
+ },
+ {
+  "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___48349f14",
+  "records": 15,
+  "rows": 15,
+  "geom_nonnull": 15,
+  "expected_null_geoms": 0,
+  "geom_type": "geometry(MultiPolygon)",
+  "status": "PASS_CATALOG"
+ },
+ {
+  "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___920c128e",
+  "records": 2,
+  "rows": 2,
+  "geom_nonnull": 2,
+  "expected_null_geoms": 0,
+  "geom_type": "geometry(MultiPolygon)",
+  "status": "PASS_CATALOG"
+ },
+ {
+  "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___3f5542af",
+  "records": 19,
+  "rows": 19,
+  "geom_nonnull": 19,
+  "expected_null_geoms": 0,
+  "geom_type": "geometry(MultiPolygon)",
+  "status": "PASS_CATALOG"
+ },
+ {
+  "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___0048c33c",
+  "records": 14,
+  "rows": 14,
+  "geom_nonnull": 13,
+  "expected_null_geoms": 0,
+  "geom_type": "geometry(MultiPolygon)",
+  "status": "FAIL_GEOMCOUNT"
+ },
+ {
+  "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___34182e13",
+  "status": "FAIL_MISSING",
+  "records": 1458,
+  "geom_type": "geometry(MultiPolygon)"
+ },
+ {
+  "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___81396515",
+  "records": 44,
+  "rows": 44,
+  "geom_nonnull": 43,
+  "expected_null_geoms": 0,
+  "geom_type": "geometry(MultiPolygon)",
+  "status": "FAIL_GEOMCOUNT"
+ },
+ {
+  "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___83ec2b32",
+  "status": "FAIL_MISSING",
+  "records": 398,
+  "geom_type": "geometry(MultiPolygon)"
+ },
+ {
+  "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___dd903db9",
+  "records": 64,
+  "rows": 64,
+  "geom_nonnull": 64,
+  "expected_null_geoms": 0,
+  "geom_type": "geometry(MultiPolygon)",
+  "status": "PASS_CATALOG"
+ },
+ {
+  "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___5229fb57",
+  "records": 47,
+  "rows": 47,
+  "geom_nonnull": 47,
+  "expected_null_geoms": 0,
+  "geom_type": "geometry(MultiPolygon)",
+  "status": "PASS_CATALOG"
+ },
+ {
+  "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___56665d8f",
+  "records": 39,
+  "rows": 39,
+  "geom_nonnull": 39,
+  "expected_null_geoms": 0,
+  "geom_type": "geometry(MultiPolygon)",
+  "status": "PASS_CATALOG"
+ },
+ {
+  "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___4b78a7ee",
+  "records": 79,
+  "rows": 79,
+  "geom_nonnull": 79,
+  "expected_null_geoms": 0,
+  "geom_type": "geometry(MultiPolygon)",
+  "status": "PASS_CATALOG"
+ },
+ {
+  "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___6407b40d",
+  "records": 20,
+  "rows": 20,
+  "geom_nonnull": 20,
+  "expected_null_geoms": 0,
+  "geom_type": "geometry(MultiPolygon)",
+  "status": "PASS_CATALOG"
+ },
+ {
+  "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___0d9a8a8c",
+  "records": 32,
+  "rows": 32,
+  "geom_nonnull": 32,
+  "expected_null_geoms": 0,
+  "geom_type": "geometry(MultiPolygon)",
+  "status": "PASS_CATALOG"
+ },
+ {
+  "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___cc1e0d23",
+  "records": 64,
+  "rows": 64,
+  "geom_nonnull": 64,
+  "expected_null_geoms": 0,
+  "geom_type": "geometry(MultiPolygon)",
+  "status": "PASS_CATALOG"
+ },
+ {
+  "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___3793500e",
+  "records": 38,
+  "rows": 38,
+  "geom_nonnull": 38,
+  "expected_null_geoms": 0,
+  "geom_type": "geometry(MultiPolygon)",
+  "status": "PASS_CATALOG"
+ },
+ {
+  "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___3f152f13",
+  "records": 43,
+  "rows": 43,
+  "geom_nonnull": 43,
+  "expected_null_geoms": 0,
+  "geom_type": "geometry(MultiPolygon)",
+  "status": "PASS_CATALOG"
+ },
+ {
+  "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___295cfad2",
+  "records": 56,
+  "rows": 56,
+  "geom_nonnull": 56,
+  "expected_null_geoms": 0,
+  "geom_type": "geometry(MultiPolygon)",
+  "status": "PASS_CATALOG"
+ },
+ {
+  "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___69418145",
+  "records": 14,
+  "rows": 14,
+  "geom_nonnull": 14,
+  "expected_null_geoms": 0,
+  "geom_type": "geometry(MultiPolygon)",
+  "status": "PASS_CATALOG"
+ },
+ {
+  "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___a728fba1",
+  "records": 58,
+  "rows": 58,
+  "geom_nonnull": 58,
+  "expected_null_geoms": 0,
+  "geom_type": "geometry(MultiPolygon)",
+  "status": "PASS_CATALOG"
+ },
+ {
+  "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___a78abae8",
+  "records": 59,
+  "rows": 59,
+  "geom_nonnull": 59,
+  "expected_null_geoms": 0,
+  "geom_type": "geometry(MultiPolygon)",
+  "status": "PASS_CATALOG"
+ },
+ {
+  "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___936abc8c",
+  "status": "FAIL_MISSING",
+  "records": 66,
+  "geom_type": "geometry(MultiPolygon)"
+ },
+ {
+  "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___1c046ed6",
+  "records": 43,
+  "rows": 43,
+  "geom_nonnull": 43,
+  "expected_null_geoms": 0,
+  "geom_type": "geometry(MultiPolygon)",
+  "status": "PASS_CATALOG"
+ },
+ {
+  "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___f592430f",
+  "records": 38,
+  "rows": 38,
+  "geom_nonnull": 38,
+  "expected_null_geoms": 0,
+  "geom_type": "geometry(MultiPolygon)",
+  "status": "PASS_CATALOG"
+ },
+ {
+  "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___cc5f5b3d",
+  "records": 1,
+  "rows": 1,
+  "geom_nonnull": 1,
+  "expected_null_geoms": 0,
+  "geom_type": "geometry(MultiPolygon)",
+  "status": "PASS_CATALOG"
+ },
+ {
+  "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___05cd9a2a",
+  "records": 1,
+  "rows": 1,
+  "geom_nonnull": 1,
+  "expected_null_geoms": 0,
+  "geom_type": "geometry(MultiPolygon)",
+  "status": "PASS_CATALOG"
+ },
+ {
+  "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___c2935582",
+  "records": 1,
+  "rows": 1,
+  "geom_nonnull": 1,
+  "expected_null_geoms": 0,
+  "geom_type": "geometry(MultiPolygon)",
+  "status": "PASS_CATALOG"
+ },
+ {
+  "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___738852b9",
+  "records": 1,
+  "rows": 1,
+  "geom_nonnull": 1,
+  "expected_null_geoms": 0,
+  "geom_type": "geometry(MultiPolygon)",
+  "status": "PASS_CATALOG"
+ },
+ {
+  "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___9cf33c3c",
+  "records": 1,
+  "rows": 1,
+  "geom_nonnull": 1,
+  "expected_null_geoms": 0,
+  "geom_type": "geometry(MultiPolygon)",
+  "status": "PASS_CATALOG"
+ },
+ {
+  "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___19970ad1",
+  "records": 1,
+  "rows": 1,
+  "geom_nonnull": 1,
+  "expected_null_geoms": 0,
+  "geom_type": "geometry(MultiPolygon)",
+  "status": "PASS_CATALOG"
+ },
+ {
+  "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___77a5f0bf",
+  "records": 1,
+  "rows": 1,
+  "geom_nonnull": 1,
+  "expected_null_geoms": 0,
+  "geom_type": "geometry(MultiPolygon)",
+  "status": "PASS_CATALOG"
+ },
+ {
+  "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___c87e6b0e",
+  "records": 1,
+  "rows": 1,
+  "geom_nonnull": 1,
+  "expected_null_geoms": 0,
+  "geom_type": "geometry(MultiPolygon)",
+  "status": "PASS_CATALOG"
+ },
+ {
+  "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___2f36fa88",
+  "records": 1,
+  "rows": 1,
+  "geom_nonnull": 1,
+  "expected_null_geoms": 0,
+  "geom_type": "geometry(MultiPolygon)",
+  "status": "PASS_CATALOG"
+ },
+ {
+  "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___c5e95958",
+  "records": 1,
+  "rows": 1,
+  "geom_nonnull": 1,
+  "expected_null_geoms": 0,
+  "geom_type": "geometry(MultiPolygon)",
+  "status": "PASS_CATALOG"
+ },
+ {
+  "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___0a31c7de",
+  "records": 1,
+  "rows": 1,
+  "geom_nonnull": 1,
+  "expected_null_geoms": 0,
+  "geom_type": "geometry(MultiPolygon)",
+  "status": "PASS_CATALOG"
+ },
+ {
+  "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___4911f350",
+  "records": 1,
+  "rows": 1,
+  "geom_nonnull": 1,
+  "expected_null_geoms": 0,
+  "geom_type": "geometry(MultiPolygon)",
+  "status": "PASS_CATALOG"
+ },
+ {
+  "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___21545464",
+  "records": 2,
+  "rows": 2,
+  "geom_nonnull": 2,
+  "expected_null_geoms": 0,
+  "geom_type": "geometry(MultiPolygon)",
+  "status": "PASS_CATALOG"
+ },
+ {
+  "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___0ff7dd42",
+  "records": 2,
+  "rows": 2,
+  "geom_nonnull": 2,
+  "expected_null_geoms": 0,
+  "geom_type": "geometry(MultiPolygon)",
+  "status": "PASS_CATALOG"
+ },
+ {
+  "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___459e38b0",
+  "records": 2,
+  "rows": 2,
+  "geom_nonnull": 2,
+  "expected_null_geoms": 0,
+  "geom_type": "geometry(MultiPolygon)",
+  "status": "PASS_CATALOG"
+ },
+ {
+  "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___d1b8aebd",
+  "records": 2,
+  "rows": 2,
+  "geom_nonnull": 2,
+  "expected_null_geoms": 0,
+  "geom_type": "geometry(MultiPolygon)",
+  "status": "PASS_CATALOG"
+ },
+ {
+  "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___b5822c47",
+  "records": 2,
+  "rows": 2,
+  "geom_nonnull": 2,
+  "expected_null_geoms": 0,
+  "geom_type": "geometry(MultiPolygon)",
+  "status": "PASS_CATALOG"
+ },
+ {
+  "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___94862fd1",
+  "records": 2,
+  "rows": 2,
+  "geom_nonnull": 2,
+  "expected_null_geoms": 0,
+  "geom_type": "geometry(MultiPolygon)",
+  "status": "PASS_CATALOG"
+ },
+ {
+  "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___9d3ce79f",
+  "records": 42,
+  "rows": 42,
+  "geom_nonnull": 42,
+  "expected_null_geoms": 0,
+  "geom_type": "geometry(MultiPolygon)",
+  "status": "PASS_CATALOG"
+ },
+ {
+  "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___74d80da3",
+  "records": 21,
+  "rows": 21,
+  "geom_nonnull": 21,
+  "expected_null_geoms": 0,
+  "geom_type": "geometry(MultiPolygon)",
+  "status": "PASS_CATALOG"
+ },
+ {
+  "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___ab71a766",
+  "records": 19,
+  "rows": 19,
+  "geom_nonnull": 19,
+  "expected_null_geoms": 0,
+  "geom_type": "geometry(MultiPolygon)",
+  "status": "PASS_CATALOG"
+ },
+ {
+  "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___f6fa5819",
+  "records": 28,
+  "rows": 28,
+  "geom_nonnull": 28,
+  "expected_null_geoms": 0,
+  "geom_type": "geometry(MultiPolygon)",
+  "status": "PASS_CATALOG"
+ },
+ {
+  "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___f85505e6",
+  "records": 17,
+  "rows": 17,
+  "geom_nonnull": 17,
+  "expected_null_geoms": 0,
+  "geom_type": "geometry(MultiPolygon)",
+  "status": "PASS_CATALOG"
+ },
+ {
+  "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___0511b571",
+  "records": 30,
+  "rows": 30,
+  "geom_nonnull": 30,
+  "expected_null_geoms": 0,
+  "geom_type": "geometry(MultiPolygon)",
+  "status": "PASS_CATALOG"
+ },
+ {
+  "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___da6d5fe1",
+  "records": 60,
+  "rows": 60,
+  "geom_nonnull": 60,
+  "expected_null_geoms": 0,
+  "geom_type": "geometry(MultiPolygon)",
+  "status": "PASS_CATALOG"
+ },
+ {
+  "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___84b243ea",
+  "records": 39,
+  "rows": 39,
+  "geom_nonnull": 39,
+  "expected_null_geoms": 0,
+  "geom_type": "geometry(MultiPolygon)",
+  "status": "PASS_CATALOG"
+ },
+ {
+  "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___46018176",
+  "records": 66,
+  "rows": 66,
+  "geom_nonnull": 66,
+  "expected_null_geoms": 0,
+  "geom_type": "geometry(MultiPolygon)",
+  "status": "PASS_CATALOG"
+ },
+ {
+  "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___6d1a6f9d",
+  "records": 36,
+  "rows": 36,
+  "geom_nonnull": 36,
+  "expected_null_geoms": 0,
+  "geom_type": "geometry(MultiPolygon)",
+  "status": "PASS_CATALOG"
+ },
+ {
+  "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___bc5ee135",
+  "records": 18,
+  "rows": 18,
+  "geom_nonnull": 18,
+  "expected_null_geoms": 0,
+  "geom_type": "geometry(MultiPolygon)",
+  "status": "PASS_CATALOG"
+ },
+ {
+  "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___a5de6213",
+  "records": 108,
+  "rows": 108,
+  "geom_nonnull": 107,
+  "expected_null_geoms": 0,
+  "geom_type": "geometry(MultiPolygon)",
+  "status": "FAIL_GEOMCOUNT"
+ },
+ {
+  "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___26c9d94a",
+  "records": 19,
+  "rows": 19,
+  "geom_nonnull": 19,
+  "expected_null_geoms": 0,
+  "geom_type": "geometry(MultiPolygon)",
+  "status": "PASS_CATALOG"
+ },
+ {
+  "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___9489e3b1",
+  "records": 51,
+  "rows": 51,
+  "geom_nonnull": 51,
+  "expected_null_geoms": 0,
+  "geom_type": "geometry(MultiPolygon)",
+  "status": "PASS_CATALOG"
+ },
+ {
+  "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___3e28840f",
+  "records": 37,
+  "rows": 37,
+  "geom_nonnull": 37,
+  "expected_null_geoms": 0,
+  "geom_type": "geometry(MultiPolygon)",
+  "status": "PASS_CATALOG"
+ },
+ {
+  "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___7eaa464c",
+  "records": 9,
+  "rows": 9,
+  "geom_nonnull": 9,
+  "expected_null_geoms": 0,
+  "geom_type": "geometry(MultiPolygon)",
+  "status": "PASS_CATALOG"
+ },
+ {
+  "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___877d5a86",
+  "records": 37,
+  "rows": 37,
+  "geom_nonnull": 37,
+  "expected_null_geoms": 0,
+  "geom_type": "geometry(MultiPolygon)",
+  "status": "PASS_CATALOG"
+ },
+ {
+  "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___9d771b4e",
+  "records": 8,
+  "rows": 8,
+  "geom_nonnull": 8,
+  "expected_null_geoms": 0,
+  "geom_type": "geometry(MultiPolygon)",
+  "status": "PASS_CATALOG"
+ },
+ {
+  "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___a2cb929b",
+  "records": 46,
+  "rows": 46,
+  "geom_nonnull": 46,
+  "expected_null_geoms": 0,
+  "geom_type": "geometry(MultiPolygon)",
+  "status": "PASS_CATALOG"
+ },
+ {
+  "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___69598662",
+  "records": 1,
+  "rows": 1,
+  "geom_nonnull": 1,
+  "expected_null_geoms": 0,
+  "geom_type": "geometry(MultiPolygon)",
+  "status": "PASS_CATALOG"
+ },
+ {
+  "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___1d88e4ad",
+  "records": 1,
+  "rows": 1,
+  "geom_nonnull": 1,
+  "expected_null_geoms": 0,
+  "geom_type": "geometry(MultiPolygon)",
+  "status": "PASS_CATALOG"
+ },
+ {
+  "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___17a43097",
+  "records": 1,
+  "rows": 1,
+  "geom_nonnull": 1,
+  "expected_null_geoms": 0,
+  "geom_type": "geometry(MultiPolygon)",
+  "status": "PASS_CATALOG"
+ },
+ {
+  "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___b8cecee2",
+  "records": 1,
+  "rows": 1,
+  "geom_nonnull": 1,
+  "expected_null_geoms": 0,
+  "geom_type": "geometry(MultiPolygon)",
+  "status": "PASS_CATALOG"
+ },
+ {
+  "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___cd20aaf0",
+  "records": 1,
+  "rows": 1,
+  "geom_nonnull": 1,
+  "expected_null_geoms": 0,
+  "geom_type": "geometry(MultiPolygon)",
+  "status": "PASS_CATALOG"
+ },
+ {
+  "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___9f85239a",
+  "records": 1,
+  "rows": 1,
+  "geom_nonnull": 1,
+  "expected_null_geoms": 0,
+  "geom_type": "geometry(MultiPolygon)",
+  "status": "PASS_CATALOG"
+ },
+ {
+  "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___9eec0abe",
+  "records": 1,
+  "rows": 1,
+  "geom_nonnull": 1,
+  "expected_null_geoms": 0,
+  "geom_type": "geometry(MultiPolygon)",
+  "status": "PASS_CATALOG"
+ },
+ {
+  "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___aedbd075",
+  "records": 1,
+  "rows": 1,
+  "geom_nonnull": 1,
+  "expected_null_geoms": 0,
+  "geom_type": "geometry(MultiPolygon)",
+  "status": "PASS_CATALOG"
+ },
+ {
+  "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___345bb80d",
+  "records": 1,
+  "rows": 1,
+  "geom_nonnull": 1,
+  "expected_null_geoms": 0,
+  "geom_type": "geometry(MultiPolygon)",
+  "status": "PASS_CATALOG"
+ },
+ {
+  "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___88fec31d",
+  "records": 1,
+  "rows": 1,
+  "geom_nonnull": 1,
+  "expected_null_geoms": 0,
+  "geom_type": "geometry(MultiPolygon)",
+  "status": "PASS_CATALOG"
+ },
+ {
+  "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___c54b447a",
+  "records": 1,
+  "rows": 1,
+  "geom_nonnull": 1,
+  "expected_null_geoms": 0,
+  "geom_type": "geometry(MultiPolygon)",
+  "status": "PASS_CATALOG"
+ },
+ {
+  "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___15fcdbda",
+  "records": 1,
+  "rows": 1,
+  "geom_nonnull": 1,
+  "expected_null_geoms": 0,
+  "geom_type": "geometry(MultiPolygon)",
+  "status": "PASS_CATALOG"
+ },
+ {
+  "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___98aed026",
+  "records": 1,
+  "rows": 1,
+  "geom_nonnull": 1,
+  "expected_null_geoms": 0,
+  "geom_type": "geometry(MultiPolygon)",
+  "status": "PASS_CATALOG"
+ },
+ {
+  "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___d9450a61",
+  "records": 1,
+  "rows": 1,
+  "geom_nonnull": 1,
+  "expected_null_geoms": 0,
+  "geom_type": "geometry(MultiPolygon)",
+  "status": "PASS_CATALOG"
+ },
+ {
+  "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___9dee36f8",
+  "records": 1,
+  "rows": 1,
+  "geom_nonnull": 1,
+  "expected_null_geoms": 0,
+  "geom_type": "geometry(MultiPolygon)",
+  "status": "PASS_CATALOG"
+ },
+ {
+  "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___b450f36d",
+  "records": 1,
+  "rows": 1,
+  "geom_nonnull": 1,
+  "expected_null_geoms": 0,
+  "geom_type": "geometry(MultiPolygon)",
+  "status": "PASS_CATALOG"
+ },
+ {
+  "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___e9cfd594",
+  "records": 1,
+  "rows": 1,
+  "geom_nonnull": 1,
+  "expected_null_geoms": 0,
+  "geom_type": "geometry(MultiPolygon)",
+  "status": "PASS_CATALOG"
+ },
+ {
+  "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___5a9a1586",
+  "records": 1,
+  "rows": 1,
+  "geom_nonnull": 1,
+  "expected_null_geoms": 0,
+  "geom_type": "geometry(MultiPolygon)",
+  "status": "PASS_CATALOG"
+ },
+ {
+  "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___4a8cc441",
+  "records": 1,
+  "rows": 1,
+  "geom_nonnull": 1,
+  "expected_null_geoms": 0,
+  "geom_type": "geometry(MultiPolygon)",
+  "status": "PASS_CATALOG"
+ },
+ {
+  "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___e80fc08c",
+  "records": 23,
+  "rows": 23,
+  "geom_nonnull": 22,
+  "expected_null_geoms": 0,
+  "geom_type": "geometry(MultiPolygon)",
+  "status": "FAIL_GEOMCOUNT"
+ },
+ {
+  "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___d7d4a91d",
+  "records": 15,
+  "rows": 15,
+  "geom_nonnull": 15,
+  "expected_null_geoms": 0,
+  "geom_type": "geometry(MultiPolygon)",
+  "status": "PASS_CATALOG"
+ },
+ {
+  "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___0aab6e31",
+  "records": 8,
+  "rows": 8,
+  "geom_nonnull": 8,
+  "expected_null_geoms": 0,
+  "geom_type": "geometry(MultiPolygon)",
+  "status": "PASS_CATALOG"
+ },
+ {
+  "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___1513f4cd",
+  "records": 4,
+  "rows": 4,
+  "geom_nonnull": 4,
+  "expected_null_geoms": 0,
+  "geom_type": "geometry(MultiPolygon)",
+  "status": "PASS_CATALOG"
+ },
+ {
+  "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___933de29f",
+  "records": 6,
+  "rows": 6,
+  "geom_nonnull": 6,
+  "expected_null_geoms": 0,
+  "geom_type": "geometry(MultiPolygon)",
+  "status": "PASS_CATALOG"
+ },
+ {
+  "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___ae8e0db1",
+  "records": 6,
+  "rows": 6,
+  "geom_nonnull": 6,
+  "expected_null_geoms": 0,
+  "geom_type": "geometry(MultiPolygon)",
+  "status": "PASS_CATALOG"
+ },
+ {
+  "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___351b69bd",
+  "records": 9,
+  "rows": 9,
+  "geom_nonnull": 9,
+  "expected_null_geoms": 0,
+  "geom_type": "geometry(MultiPolygon)",
+  "status": "PASS_CATALOG"
+ },
+ {
+  "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___06c4752f",
+  "records": 12,
+  "rows": 12,
+  "geom_nonnull": 12,
+  "expected_null_geoms": 0,
+  "geom_type": "geometry(MultiPolygon)",
+  "status": "PASS_CATALOG"
+ },
+ {
+  "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___d2e3bdb9",
+  "records": 13,
+  "rows": 13,
+  "geom_nonnull": 13,
+  "expected_null_geoms": 0,
+  "geom_type": "geometry(MultiPolygon)",
+  "status": "PASS_CATALOG"
+ },
+ {
+  "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___a9a1ec9e",
+  "records": 12,
+  "rows": 12,
+  "geom_nonnull": 12,
+  "expected_null_geoms": 0,
+  "geom_type": "geometry(MultiPolygon)",
+  "status": "PASS_CATALOG"
+ },
+ {
+  "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___1a132551",
+  "records": 7,
+  "rows": 7,
+  "geom_nonnull": 7,
+  "expected_null_geoms": 0,
+  "geom_type": "geometry(MultiPolygon)",
+  "status": "PASS_CATALOG"
+ },
+ {
+  "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___a185c601",
+  "records": 7,
+  "rows": 7,
+  "geom_nonnull": 7,
+  "expected_null_geoms": 0,
+  "geom_type": "geometry(MultiPolygon)",
+  "status": "PASS_CATALOG"
+ },
+ {
+  "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___7116da61",
+  "records": 22,
+  "rows": 22,
+  "geom_nonnull": 22,
+  "expected_null_geoms": 0,
+  "geom_type": "geometry(MultiPolygon)",
+  "status": "PASS_CATALOG"
+ },
+ {
+  "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___2e004355",
+  "records": 6,
+  "rows": 6,
+  "geom_nonnull": 6,
+  "expected_null_geoms": 0,
+  "geom_type": "geometry(MultiPolygon)",
+  "status": "PASS_CATALOG"
+ },
+ {
+  "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___cbb370e7",
+  "records": 13,
+  "rows": 13,
+  "geom_nonnull": 11,
+  "expected_null_geoms": 0,
+  "geom_type": "geometry(MultiPolygon)",
+  "status": "FAIL_GEOMCOUNT"
+ },
+ {
+  "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___8d99163b",
+  "records": 10,
+  "rows": 10,
+  "geom_nonnull": 10,
+  "expected_null_geoms": 0,
+  "geom_type": "geometry(MultiPolygon)",
+  "status": "PASS_CATALOG"
+ },
+ {
+  "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___d68ad705",
+  "records": 8,
+  "rows": 8,
+  "geom_nonnull": 8,
+  "expected_null_geoms": 0,
+  "geom_type": "geometry(MultiPolygon)",
+  "status": "PASS_CATALOG"
+ },
+ {
+  "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___d7cf3db3",
+  "records": 16,
+  "rows": 16,
+  "geom_nonnull": 16,
+  "expected_null_geoms": 0,
+  "geom_type": "geometry(MultiPolygon)",
+  "status": "PASS_CATALOG"
+ },
+ {
+  "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___090ce276",
+  "records": 2,
+  "rows": 2,
+  "geom_nonnull": 2,
+  "expected_null_geoms": 0,
+  "geom_type": "geometry(MultiPolygon)",
+  "status": "PASS_CATALOG"
+ },
+ {
+  "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___bb48ff3a",
+  "records": 14,
+  "rows": 14,
+  "geom_nonnull": 14,
+  "expected_null_geoms": 0,
+  "geom_type": "geometry(MultiPolygon)",
+  "status": "PASS_CATALOG"
+ },
+ {
+  "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___9a8eb267",
+  "records": 16,
+  "rows": 16,
+  "geom_nonnull": 16,
+  "expected_null_geoms": 0,
+  "geom_type": "geometry(MultiPolygon)",
+  "status": "PASS_CATALOG"
+ },
+ {
+  "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___0c75d388",
+  "records": 8,
+  "rows": 8,
+  "geom_nonnull": 8,
+  "expected_null_geoms": 0,
+  "geom_type": "geometry(MultiPolygon)",
+  "status": "PASS_CATALOG"
+ },
+ {
+  "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___10f6519d",
+  "records": 14,
+  "rows": 14,
+  "geom_nonnull": 14,
+  "expected_null_geoms": 0,
+  "geom_type": "geometry(MultiPolygon)",
+  "status": "PASS_CATALOG"
+ },
+ {
+  "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___14554701",
+  "records": 28,
+  "rows": 28,
+  "geom_nonnull": 28,
+  "expected_null_geoms": 0,
+  "geom_type": "geometry(MultiPolygon)",
+  "status": "PASS_CATALOG"
+ },
+ {
+  "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___41601f7d",
+  "records": 9,
+  "rows": 9,
+  "geom_nonnull": 9,
+  "expected_null_geoms": 0,
+  "geom_type": "geometry(MultiPolygon)",
+  "status": "PASS_CATALOG"
+ },
+ {
+  "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___08396a5b",
+  "records": 9,
+  "rows": 9,
+  "geom_nonnull": 9,
+  "expected_null_geoms": 0,
+  "geom_type": "geometry(MultiPolygon)",
+  "status": "PASS_CATALOG"
+ },
+ {
+  "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___a1770931",
+  "records": 15,
+  "rows": 15,
+  "geom_nonnull": 15,
+  "expected_null_geoms": 0,
+  "geom_type": "geometry(MultiPolygon)",
+  "status": "PASS_CATALOG"
+ },
+ {
+  "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___b633b408",
+  "records": 10,
+  "rows": 10,
+  "geom_nonnull": 10,
+  "expected_null_geoms": 0,
+  "geom_type": "geometry(MultiPolygon)",
+  "status": "PASS_CATALOG"
+ },
+ {
+  "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___95efddd2",
+  "records": 9,
+  "rows": 9,
+  "geom_nonnull": 9,
+  "expected_null_geoms": 0,
+  "geom_type": "geometry(MultiPolygon)",
+  "status": "PASS_CATALOG"
+ },
+ {
+  "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___db53d356",
+  "records": 11,
+  "rows": 11,
+  "geom_nonnull": 11,
+  "expected_null_geoms": 0,
+  "geom_type": "geometry(MultiPolygon)",
+  "status": "PASS_CATALOG"
+ },
+ {
+  "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___bc54e603",
+  "records": 7,
+  "rows": 7,
+  "geom_nonnull": 7,
+  "expected_null_geoms": 0,
+  "geom_type": "geometry(MultiPolygon)",
+  "status": "PASS_CATALOG"
+ },
+ {
+  "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___6428cc60",
+  "records": 18,
+  "rows": 18,
+  "geom_nonnull": 18,
+  "expected_null_geoms": 0,
+  "geom_type": "geometry(MultiPolygon)",
+  "status": "PASS_CATALOG"
+ },
+ {
+  "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___acc9905f",
+  "records": 17,
+  "rows": 17,
+  "geom_nonnull": 17,
+  "expected_null_geoms": 0,
+  "geom_type": "geometry(MultiPolygon)",
+  "status": "PASS_CATALOG"
+ },
+ {
+  "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___28deac49",
+  "records": 15,
+  "rows": 15,
+  "geom_nonnull": 15,
+  "expected_null_geoms": 0,
+  "geom_type": "geometry(MultiPolygon)",
+  "status": "PASS_CATALOG"
+ },
+ {
+  "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___887f3c67",
+  "records": 7,
+  "rows": 7,
+  "geom_nonnull": 7,
+  "expected_null_geoms": 0,
+  "geom_type": "geometry(MultiPolygon)",
+  "status": "PASS_CATALOG"
+ },
+ {
+  "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___2e5c28a4",
+  "records": 8,
+  "rows": 8,
+  "geom_nonnull": 8,
+  "expected_null_geoms": 0,
+  "geom_type": "geometry(MultiPolygon)",
+  "status": "PASS_CATALOG"
+ },
+ {
+  "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___a38f46bf",
+  "status": "FAIL_MISSING",
+  "records": 1476,
+  "geom_type": "geometry(MultiPolygon)"
+ },
+ {
+  "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___7b39f76a",
+  "records": 281,
+  "rows": 281,
+  "geom_nonnull": 279,
+  "expected_null_geoms": 0,
+  "geom_type": "geometry(MultiPolygon)",
+  "status": "FAIL_GEOMCOUNT"
+ },
+ {
+  "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___4c22249c",
+  "records": 17,
+  "rows": 17,
+  "geom_nonnull": 17,
+  "expected_null_geoms": 0,
+  "geom_type": "geometry(MultiPolygon)",
+  "status": "PASS_CATALOG"
+ },
+ {
+  "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___5c3a7404",
+  "records": 1,
+  "rows": 1,
+  "geom_nonnull": 1,
+  "expected_null_geoms": 0,
+  "geom_type": "geometry(MultiPolygon)",
+  "status": "PASS_CATALOG"
+ },
+ {
+  "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___2e23357f",
+  "records": 1,
+  "rows": 1,
+  "geom_nonnull": 1,
+  "expected_null_geoms": 0,
+  "geom_type": "geometry(MultiPolygon)",
+  "status": "PASS_CATALOG"
+ },
+ {
+  "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___be8337f0",
+  "records": 9,
+  "rows": 9,
+  "geom_nonnull": 9,
+  "expected_null_geoms": 0,
+  "geom_type": "geometry(MultiPolygon)",
+  "status": "PASS_CATALOG"
+ },
+ {
+  "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___98322cc1",
+  "records": 1,
+  "rows": 1,
+  "geom_nonnull": 1,
+  "expected_null_geoms": 0,
+  "geom_type": "geometry(MultiPolygon)",
+  "status": "PASS_CATALOG"
+ },
+ {
+  "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___3d36998c",
+  "records": 1,
+  "rows": 1,
+  "geom_nonnull": 1,
+  "expected_null_geoms": 0,
+  "geom_type": "geometry(MultiPolygon)",
+  "status": "PASS_CATALOG"
+ },
+ {
+  "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___0afbb0fa",
+  "records": 56,
+  "rows": 56,
+  "geom_nonnull": 55,
+  "expected_null_geoms": 0,
+  "geom_type": "geometry(MultiPolygon)",
+  "status": "FAIL_GEOMCOUNT"
+ },
+ {
+  "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___0440c906",
+  "records": 20,
+  "rows": 20,
+  "geom_nonnull": 20,
+  "expected_null_geoms": 0,
+  "geom_type": "geometry(MultiPolygon)",
+  "status": "PASS_CATALOG"
+ },
+ {
+  "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___966ec2f7",
+  "records": 27,
+  "rows": 27,
+  "geom_nonnull": 27,
+  "expected_null_geoms": 0,
+  "geom_type": "geometry(MultiPolygon)",
+  "status": "PASS_CATALOG"
+ },
+ {
+  "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___e8458d27",
+  "records": 33,
+  "rows": 33,
+  "geom_nonnull": 33,
+  "expected_null_geoms": 0,
+  "geom_type": "geometry(MultiPolygon)",
+  "status": "PASS_CATALOG"
+ },
+ {
+  "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___049f57cf",
+  "records": 4,
+  "rows": 4,
+  "geom_nonnull": 4,
+  "expected_null_geoms": 0,
+  "geom_type": "geometry(MultiPolygon)",
+  "status": "PASS_CATALOG"
+ },
+ {
+  "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___16cb56bc",
+  "records": 7,
+  "rows": 7,
+  "geom_nonnull": 7,
+  "expected_null_geoms": 0,
+  "geom_type": "geometry(MultiPolygon)",
+  "status": "PASS_CATALOG"
+ },
+ {
+  "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___3aa82486",
+  "records": 14,
+  "rows": 14,
+  "geom_nonnull": 14,
+  "expected_null_geoms": 0,
+  "geom_type": "geometry(MultiPolygon)",
+  "status": "PASS_CATALOG"
+ },
+ {
+  "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___2057028b",
+  "records": 34,
+  "rows": 34,
+  "geom_nonnull": 34,
+  "expected_null_geoms": 0,
+  "geom_type": "geometry(MultiPolygon)",
+  "status": "PASS_CATALOG"
+ },
+ {
+  "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___a933f21d",
+  "records": 1,
+  "rows": 1,
+  "geom_nonnull": 1,
+  "expected_null_geoms": 0,
+  "geom_type": "geometry(MultiPolygon)",
+  "status": "PASS_CATALOG"
+ },
+ {
+  "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___5597cc85",
+  "records": 35,
+  "rows": 35,
+  "geom_nonnull": 34,
+  "expected_null_geoms": 0,
+  "geom_type": "geometry(MultiPolygon)",
+  "status": "FAIL_GEOMCOUNT"
+ },
+ {
+  "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___53ca6f73",
+  "records": 36,
+  "rows": 36,
+  "geom_nonnull": 36,
+  "expected_null_geoms": 0,
+  "geom_type": "geometry(MultiPolygon)",
+  "status": "PASS_CATALOG"
+ },
+ {
+  "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___31791b53",
+  "records": 1,
+  "rows": 1,
+  "geom_nonnull": 1,
+  "expected_null_geoms": 0,
+  "geom_type": "geometry(MultiPolygon)",
+  "status": "PASS_CATALOG"
+ },
+ {
+  "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___91da6bb8",
+  "records": 1,
+  "rows": 1,
+  "geom_nonnull": 1,
+  "expected_null_geoms": 0,
+  "geom_type": "geometry(MultiPolygon)",
+  "status": "PASS_CATALOG"
+ },
+ {
+  "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___b9b1f0df",
+  "records": 15,
+  "rows": 15,
+  "geom_nonnull": 15,
+  "expected_null_geoms": 0,
+  "geom_type": "geometry(MultiPolygon)",
+  "status": "PASS_CATALOG"
+ },
+ {
+  "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___840dda22",
+  "records": 1,
+  "rows": 1,
+  "geom_nonnull": 1,
+  "expected_null_geoms": 0,
+  "geom_type": "geometry(MultiPolygon)",
+  "status": "PASS_CATALOG"
+ },
+ {
+  "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___49da5650",
+  "records": 1,
+  "rows": 1,
+  "geom_nonnull": 1,
+  "expected_null_geoms": 0,
+  "geom_type": "geometry(MultiPolygon)",
+  "status": "PASS_CATALOG"
+ },
+ {
+  "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___af50a12a",
+  "records": 218,
+  "rows": 218,
+  "geom_nonnull": 218,
+  "expected_null_geoms": 0,
+  "geom_type": "geometry(MultiPolygon)",
+  "status": "PASS_CATALOG"
+ },
+ {
+  "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___a0dc0854",
+  "records": 187,
+  "rows": 187,
+  "geom_nonnull": 187,
+  "expected_null_geoms": 0,
+  "geom_type": "geometry(MultiPolygon)",
+  "status": "PASS_CATALOG"
+ },
+ {
+  "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___333a619f",
+  "records": 97,
+  "rows": 0,
+  "geom_nonnull": 0,
+  "expected_null_geoms": 0,
+  "geom_type": "geometry(MultiPolygon)",
+  "status": "FAIL_ROWS"
+ },
+ {
+  "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___956b47e4",
+  "records": 175,
+  "rows": 175,
+  "geom_nonnull": 175,
+  "expected_null_geoms": 0,
+  "geom_type": "geometry(MultiPolygon)",
+  "status": "PASS_CATALOG"
+ },
+ {
+  "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___fdf4dd21",
+  "records": 4,
+  "rows": 4,
+  "geom_nonnull": 4,
+  "expected_null_geoms": 0,
+  "geom_type": "geometry(MultiPolygon)",
+  "status": "PASS_CATALOG"
+ },
+ {
+  "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___5ebd0fb8",
+  "records": 25,
+  "rows": 25,
+  "geom_nonnull": 25,
+  "expected_null_geoms": 0,
+  "geom_type": "geometry(MultiPolygon)",
+  "status": "PASS_CATALOG"
+ },
+ {
+  "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___a698b05f",
+  "records": 114,
+  "rows": 114,
+  "geom_nonnull": 114,
+  "expected_null_geoms": 0,
+  "geom_type": "geometry(MultiPolygon)",
+  "status": "PASS_CATALOG"
+ },
+ {
+  "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___db8f50ec",
+  "records": 115,
+  "rows": 115,
+  "geom_nonnull": 115,
+  "expected_null_geoms": 0,
+  "geom_type": "geometry(MultiPolygon)",
+  "status": "PASS_CATALOG"
+ },
+ {
+  "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___320948c2",
+  "records": 1,
+  "rows": 1,
+  "geom_nonnull": 1,
+  "expected_null_geoms": 0,
+  "geom_type": "geometry(MultiPolygon)",
+  "status": "PASS_CATALOG"
+ },
+ {
+  "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___5c598532",
+  "records": 1,
+  "rows": 1,
+  "geom_nonnull": 1,
+  "expected_null_geoms": 0,
+  "geom_type": "geometry(MultiPolygon)",
+  "status": "PASS_CATALOG"
+ },
+ {
+  "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___9ed4ae48",
+  "records": 143,
+  "rows": 143,
+  "geom_nonnull": 143,
+  "expected_null_geoms": 0,
+  "geom_type": "geometry(MultiPolygon)",
+  "status": "PASS_CATALOG"
+ },
+ {
+  "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___967fca04",
+  "records": 377,
+  "rows": 377,
+  "geom_nonnull": 377,
+  "expected_null_geoms": 0,
+  "geom_type": "geometry(MultiPolygon)",
+  "status": "PASS_CATALOG"
+ },
+ {
+  "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___be08fbb6",
+  "records": 1,
+  "rows": 1,
+  "geom_nonnull": 1,
+  "expected_null_geoms": 0,
+  "geom_type": "geometry(MultiPolygon)",
+  "status": "PASS_CATALOG"
+ },
+ {
+  "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___d1b3c673",
+  "records": 1,
+  "rows": 1,
+  "geom_nonnull": 1,
+  "expected_null_geoms": 0,
+  "geom_type": "geometry(MultiPolygon)",
+  "status": "PASS_CATALOG"
+ },
+ {
+  "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___0b368acb",
+  "records": 1,
+  "rows": 1,
+  "geom_nonnull": 1,
+  "expected_null_geoms": 0,
+  "geom_type": "geometry(MultiPolygon)",
+  "status": "PASS_CATALOG"
+ },
+ {
+  "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___5f826b40",
+  "records": 1,
+  "rows": 1,
+  "geom_nonnull": 1,
+  "expected_null_geoms": 0,
+  "geom_type": "geometry(MultiPolygon)",
+  "status": "PASS_CATALOG"
+ },
+ {
+  "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___69aef7c7",
+  "records": 1,
+  "rows": 1,
+  "geom_nonnull": 1,
+  "expected_null_geoms": 0,
+  "geom_type": "geometry(MultiPolygon)",
+  "status": "PASS_CATALOG"
+ },
+ {
+  "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___00a0ccea",
+  "records": 1,
+  "rows": 1,
+  "geom_nonnull": 1,
+  "expected_null_geoms": 0,
+  "geom_type": "geometry(MultiPolygon)",
+  "status": "PASS_CATALOG"
+ },
+ {
+  "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___3b0d8bed",
+  "records": 1,
+  "rows": 1,
+  "geom_nonnull": 1,
+  "expected_null_geoms": 0,
+  "geom_type": "geometry(MultiPolygon)",
+  "status": "PASS_CATALOG"
+ },
+ {
+  "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___4e4c7df0",
+  "records": 1,
+  "rows": 1,
+  "geom_nonnull": 1,
+  "expected_null_geoms": 0,
+  "geom_type": "geometry(MultiPolygon)",
+  "status": "PASS_CATALOG"
+ },
+ {
+  "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___9b7fb5e2",
+  "records": 1,
+  "rows": 1,
+  "geom_nonnull": 1,
+  "expected_null_geoms": 0,
+  "geom_type": "geometry(MultiPolygon)",
+  "status": "PASS_CATALOG"
+ },
+ {
+  "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___2009f11e",
+  "records": 1,
+  "rows": 1,
+  "geom_nonnull": 1,
+  "expected_null_geoms": 0,
+  "geom_type": "geometry(MultiPolygon)",
+  "status": "PASS_CATALOG"
+ },
+ {
+  "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___350ad8e9",
+  "records": 1,
+  "rows": 1,
+  "geom_nonnull": 1,
+  "expected_null_geoms": 0,
+  "geom_type": "geometry(MultiPolygon)",
+  "status": "PASS_CATALOG"
+ },
+ {
+  "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___987e825c",
+  "records": 1,
+  "rows": 1,
+  "geom_nonnull": 1,
+  "expected_null_geoms": 0,
+  "geom_type": "geometry(MultiPolygon)",
+  "status": "PASS_CATALOG"
+ },
+ {
+  "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___f0064ba3",
+  "records": 1,
+  "rows": 1,
+  "geom_nonnull": 1,
+  "expected_null_geoms": 0,
+  "geom_type": "geometry(MultiPolygon)",
+  "status": "PASS_CATALOG"
+ },
+ {
+  "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___4ce541a3",
+  "records": 1,
+  "rows": 1,
+  "geom_nonnull": 1,
+  "expected_null_geoms": 0,
+  "geom_type": "geometry(MultiPolygon)",
+  "status": "PASS_CATALOG"
+ },
+ {
+  "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___68fc2307",
+  "records": 1,
+  "rows": 1,
+  "geom_nonnull": 1,
+  "expected_null_geoms": 0,
+  "geom_type": "geometry(MultiPolygon)",
+  "status": "PASS_CATALOG"
+ },
+ {
+  "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___f623811c",
+  "records": 1,
+  "rows": 1,
+  "geom_nonnull": 1,
+  "expected_null_geoms": 0,
+  "geom_type": "geometry(MultiPolygon)",
+  "status": "PASS_CATALOG"
+ },
+ {
+  "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___2504a30a",
+  "status": "FAIL_MISSING",
+  "records": 1625,
+  "geom_type": "geometry(MultiPolygon)"
+ },
+ {
+  "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___108ea5f5",
+  "records": 305,
+  "rows": 305,
+  "geom_nonnull": 305,
+  "expected_null_geoms": 0,
+  "geom_type": "geometry(MultiPolygon)",
+  "status": "PASS_CATALOG"
+ },
+ {
+  "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___6cb2fd96",
+  "records": 26,
+  "rows": 26,
+  "geom_nonnull": 26,
+  "expected_null_geoms": 0,
+  "geom_type": "geometry(MultiPolygon)",
+  "status": "PASS_CATALOG"
+ },
+ {
+  "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___f6b38acd",
+  "status": "FAIL_MISSING",
+  "records": 101,
+  "geom_type": "geometry(MultiPolygon)"
+ },
+ {
+  "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___d34a3e8f",
+  "records": 162,
+  "rows": 162,
+  "geom_nonnull": 162,
+  "expected_null_geoms": 0,
+  "geom_type": "geometry(MultiPolygon)",
+  "status": "PASS_CATALOG"
+ },
+ {
+  "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___6a615eda",
+  "records": 22,
+  "rows": 22,
+  "geom_nonnull": 22,
+  "expected_null_geoms": 0,
+  "geom_type": "geometry(MultiPolygon)",
+  "status": "PASS_CATALOG"
+ },
+ {
+  "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___39b9f1b4",
+  "records": 31,
+  "rows": 31,
+  "geom_nonnull": 31,
+  "expected_null_geoms": 0,
+  "geom_type": "geometry(MultiPolygon)",
+  "status": "PASS_CATALOG"
+ },
+ {
+  "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___37f2fba0",
+  "records": 7,
+  "rows": 7,
+  "geom_nonnull": 7,
+  "expected_null_geoms": 0,
+  "geom_type": "geometry(MultiPolygon)",
+  "status": "PASS_CATALOG"
+ },
+ {
+  "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___eab39eb4",
+  "records": 135,
+  "rows": 135,
+  "geom_nonnull": 135,
+  "expected_null_geoms": 0,
+  "geom_type": "geometry(MultiPolygon)",
+  "status": "PASS_CATALOG"
+ },
+ {
+  "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___5ba76825",
+  "records": 103,
+  "rows": 103,
+  "geom_nonnull": 103,
+  "expected_null_geoms": 0,
+  "geom_type": "geometry(MultiPolygon)",
+  "status": "PASS_CATALOG"
+ },
+ {
+  "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___5d074aeb",
+  "records": 109,
+  "rows": 109,
+  "geom_nonnull": 109,
+  "expected_null_geoms": 0,
+  "geom_type": "geometry(MultiPolygon)",
+  "status": "PASS_CATALOG"
+ },
+ {
+  "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___9c43a786",
+  "status": "FAIL_MISSING",
+  "records": 102,
+  "geom_type": "geometry(MultiPolygon)"
+ },
+ {
+  "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___8bd5daca",
+  "records": 5,
+  "rows": 5,
+  "geom_nonnull": 5,
+  "expected_null_geoms": 0,
+  "geom_type": "geometry(MultiPolygon)",
+  "status": "PASS_CATALOG"
+ },
+ {
+  "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___c94c15d0",
+  "records": 1,
+  "rows": 1,
+  "geom_nonnull": 1,
+  "expected_null_geoms": 0,
+  "geom_type": "geometry(MultiPolygon)",
+  "status": "PASS_CATALOG"
+ },
+ {
+  "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___0cf623c3",
+  "records": 1,
+  "rows": 1,
+  "geom_nonnull": 1,
+  "expected_null_geoms": 0,
+  "geom_type": "geometry(MultiPolygon)",
+  "status": "PASS_CATALOG"
+ },
+ {
+  "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___02b6937a",
+  "records": 1,
+  "rows": 1,
+  "geom_nonnull": 1,
+  "expected_null_geoms": 0,
+  "geom_type": "geometry(MultiPolygon)",
+  "status": "PASS_CATALOG"
+ },
+ {
+  "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___6f9ef575",
+  "records": 8,
+  "rows": 8,
+  "geom_nonnull": 8,
+  "expected_null_geoms": 0,
+  "geom_type": "geometry(MultiPolygon)",
+  "status": "PASS_CATALOG"
+ },
+ {
+  "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___56c8ac02",
+  "records": 10,
+  "rows": 10,
+  "geom_nonnull": 10,
+  "expected_null_geoms": 0,
+  "geom_type": "geometry(MultiPolygon)",
+  "status": "PASS_CATALOG"
+ },
+ {
+  "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___b420fed2",
+  "records": 23,
+  "rows": 23,
+  "geom_nonnull": 23,
+  "expected_null_geoms": 0,
+  "geom_type": "geometry(MultiPolygon)",
+  "status": "PASS_CATALOG"
+ },
+ {
+  "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___10a773c1",
+  "records": 25,
+  "rows": 25,
+  "geom_nonnull": 25,
+  "expected_null_geoms": 0,
+  "geom_type": "geometry(MultiPolygon)",
+  "status": "PASS_CATALOG"
+ },
+ {
+  "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___f1675b8c",
+  "records": 19,
+  "rows": 19,
+  "geom_nonnull": 19,
+  "expected_null_geoms": 0,
+  "geom_type": "geometry(MultiPolygon)",
+  "status": "PASS_CATALOG"
+ },
+ {
+  "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___7b7dad70",
+  "records": 7,
+  "rows": 7,
+  "geom_nonnull": 7,
+  "expected_null_geoms": 0,
+  "geom_type": "geometry(MultiPolygon)",
+  "status": "PASS_CATALOG"
+ },
+ {
+  "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___86f8f22e",
+  "records": 12,
+  "rows": 12,
+  "geom_nonnull": 12,
+  "expected_null_geoms": 0,
+  "geom_type": "geometry(MultiPolygon)",
+  "status": "PASS_CATALOG"
+ },
+ {
+  "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___bd1c017e",
+  "records": 13,
+  "rows": 13,
+  "geom_nonnull": 13,
+  "expected_null_geoms": 0,
+  "geom_type": "geometry(MultiPolygon)",
+  "status": "PASS_CATALOG"
+ },
+ {
+  "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___3717f2d2",
+  "records": 22,
+  "rows": 22,
+  "geom_nonnull": 22,
+  "expected_null_geoms": 0,
+  "geom_type": "geometry(MultiPolygon)",
+  "status": "PASS_CATALOG"
+ },
+ {
+  "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___40098e34",
+  "records": 31,
+  "rows": 31,
+  "geom_nonnull": 31,
+  "expected_null_geoms": 0,
+  "geom_type": "geometry(MultiPolygon)",
+  "status": "PASS_CATALOG"
+ },
+ {
+  "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___5f500692",
+  "records": 1,
+  "rows": 1,
+  "geom_nonnull": 1,
+  "expected_null_geoms": 0,
+  "geom_type": "geometry(MultiPolygon)",
+  "status": "PASS_CATALOG"
+ },
+ {
+  "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___421fd0ec",
+  "records": 19,
+  "rows": 19,
+  "geom_nonnull": 19,
+  "expected_null_geoms": 0,
+  "geom_type": "geometry(MultiPolygon)",
+  "status": "PASS_CATALOG"
+ },
+ {
+  "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___b672c20a",
+  "records": 6,
+  "rows": 6,
+  "geom_nonnull": 6,
+  "expected_null_geoms": 0,
+  "geom_type": "geometry(MultiPolygon)",
+  "status": "PASS_CATALOG"
+ },
+ {
+  "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___2b18a112",
+  "records": 27,
+  "rows": 27,
+  "geom_nonnull": 27,
+  "expected_null_geoms": 0,
+  "geom_type": "geometry(MultiPolygon)",
+  "status": "PASS_CATALOG"
+ },
+ {
+  "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___860bd332",
+  "records": 8,
+  "rows": 8,
+  "geom_nonnull": 8,
+  "expected_null_geoms": 0,
+  "geom_type": "geometry(MultiPolygon)",
+  "status": "PASS_CATALOG"
+ },
+ {
+  "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___4a16dc92",
+  "records": 1,
+  "rows": 1,
+  "geom_nonnull": 1,
+  "expected_null_geoms": 0,
+  "geom_type": "geometry(MultiPolygon)",
+  "status": "PASS_CATALOG"
+ },
+ {
+  "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___a3802730",
+  "records": 1,
+  "rows": 1,
+  "geom_nonnull": 1,
+  "expected_null_geoms": 0,
+  "geom_type": "geometry(MultiPolygon)",
+  "status": "PASS_CATALOG"
+ },
+ {
+  "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___8e9ff776",
+  "records": 1,
+  "rows": 1,
+  "geom_nonnull": 1,
+  "expected_null_geoms": 0,
+  "geom_type": "geometry(MultiPolygon)",
+  "status": "PASS_CATALOG"
+ },
+ {
+  "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___26b1f0d0",
+  "records": 1,
+  "rows": 1,
+  "geom_nonnull": 1,
+  "expected_null_geoms": 0,
+  "geom_type": "geometry(MultiPolygon)",
+  "status": "PASS_CATALOG"
+ },
+ {
+  "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___fb6d204e",
+  "records": 34,
+  "rows": 34,
+  "geom_nonnull": 34,
+  "expected_null_geoms": 0,
+  "geom_type": "geometry(MultiPolygon)",
+  "status": "PASS_CATALOG"
+ },
+ {
+  "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___c881e893",
+  "records": 17,
+  "rows": 17,
+  "geom_nonnull": 17,
+  "expected_null_geoms": 0,
+  "geom_type": "geometry(MultiPolygon)",
+  "status": "PASS_CATALOG"
+ },
+ {
+  "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___cce00a32",
+  "records": 11,
+  "rows": 11,
+  "geom_nonnull": 11,
+  "expected_null_geoms": 0,
+  "geom_type": "geometry(MultiPolygon)",
+  "status": "PASS_CATALOG"
+ },
+ {
+  "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___2fd86e79",
+  "records": 5,
+  "rows": 5,
+  "geom_nonnull": 5,
+  "expected_null_geoms": 0,
+  "geom_type": "geometry(MultiPolygon)",
+  "status": "PASS_CATALOG"
+ },
+ {
+  "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___0a7949e7",
+  "status": "FAIL_MISSING",
+  "records": 2436,
+  "geom_type": "geometry(MultiPolygon)"
+ },
+ {
+  "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___6170dc2e",
+  "status": "FAIL_MISSING",
+  "records": 1487,
+  "geom_type": "geometry(MultiPolygon)"
+ },
+ {
+  "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___1dd5b936",
+  "records": 38,
+  "rows": 38,
+  "geom_nonnull": 37,
+  "expected_null_geoms": 0,
+  "geom_type": "geometry(MultiPolygon)",
+  "status": "FAIL_GEOMCOUNT"
+ },
+ {
+  "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___47f360e7",
+  "status": "FAIL_MISSING",
+  "records": 410,
+  "geom_type": "geometry(MultiPolygon)"
+ },
+ {
+  "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___115099c6",
+  "status": "FAIL_MISSING",
+  "records": 1458,
+  "geom_type": "geometry(MultiPolygon)"
+ },
+ {
+  "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___789c1e33",
+  "records": 44,
+  "rows": 44,
+  "geom_nonnull": 43,
+  "expected_null_geoms": 0,
+  "geom_type": "geometry(MultiPolygon)",
+  "status": "FAIL_GEOMCOUNT"
+ },
+ {
+  "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___3c0ec0b3",
+  "status": "FAIL_MISSING",
+  "records": 398,
+  "geom_type": "geometry(MultiPolygon)"
+ },
+ {
+  "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___300503b3",
+  "records": 206,
+  "rows": 206,
+  "geom_nonnull": 206,
+  "expected_null_geoms": 0,
+  "geom_type": "geometry(MultiPolygon)",
+  "status": "PASS_CATALOG"
+ },
+ {
+  "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___cb8506bb",
+  "records": 206,
+  "rows": 206,
+  "geom_nonnull": 206,
+  "expected_null_geoms": 0,
+  "geom_type": "geometry(Point)",
+  "status": "PASS_CATALOG"
+ },
+ {
+  "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___91b5866f",
+  "records": 9,
+  "rows": 9,
+  "geom_nonnull": 8,
+  "expected_null_geoms": 0,
+  "geom_type": "geometry(MultiPolygon)",
+  "status": "FAIL_GEOMCOUNT"
+ },
+ {
+  "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___19e61973",
+  "records": 69,
+  "rows": 0,
+  "geom_nonnull": 0,
+  "expected_null_geoms": 0,
+  "geom_type": "geometry(MultiPolygon)",
+  "status": "FAIL_ROWS"
+ },
+ {
+  "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___06bdb077",
+  "records": 375,
+  "rows": 375,
+  "geom_nonnull": 375,
+  "expected_null_geoms": 0,
+  "geom_type": "geometry(Point)",
+  "status": "PASS_CATALOG"
+ },
+ {
+  "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___e8792589",
+  "records": 374,
+  "rows": 374,
+  "geom_nonnull": 374,
+  "expected_null_geoms": 0,
+  "geom_type": "geometry(Point)",
+  "status": "PASS_CATALOG"
+ },
+ {
+  "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___4701b65f",
+  "records": 374,
+  "rows": 374,
+  "geom_nonnull": 374,
+  "expected_null_geoms": 0,
+  "geom_type": "geometry(Point)",
+  "status": "PASS_CATALOG"
+ },
+ {
+  "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___a3df0f6f",
+  "status": "FAIL_MISSING",
+  "records": 2351,
+  "geom_type": "geometry(Point)"
+ },
+ {
+  "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___187787c2",
+  "status": "FAIL_MISSING",
+  "records": 2351,
+  "geom_type": "geometry(Point)"
+ },
+ {
+  "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___a0ba29c3",
+  "status": "FAIL_MISSING",
+  "records": 1986,
+  "geom_type": "geometry(MultiPolygon)"
+ },
+ {
+  "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___3a9f320b",
+  "status": "FAIL_MISSING",
+  "records": 2154,
+  "geom_type": "geometry(Point)"
+ },
+ {
+  "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___8f49c691",
+  "records": 381,
+  "rows": 381,
+  "geom_nonnull": 371,
+  "expected_null_geoms": 0,
+  "geom_type": "geometry(MultiPolygon)",
+  "status": "FAIL_GEOMCOUNT"
+ },
+ {
+  "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___bf0372b1",
+  "records": 355,
+  "rows": 355,
+  "geom_nonnull": 355,
+  "expected_null_geoms": 0,
+  "geom_type": "geometry(Point)",
+  "status": "PASS_CATALOG"
+ },
+ {
+  "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___2ca1cd8b",
+  "records": 27,
+  "rows": 27,
+  "geom_nonnull": 24,
+  "expected_null_geoms": 0,
+  "geom_type": "geometry(MultiPolygon)",
+  "status": "FAIL_GEOMCOUNT"
+ },
+ {
+  "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___9b065617",
+  "records": 24,
+  "rows": 24,
+  "geom_nonnull": 24,
+  "expected_null_geoms": 0,
+  "geom_type": "geometry(Point)",
+  "status": "PASS_CATALOG"
+ },
+ {
+  "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___69fb3c06",
+  "status": "FAIL_MISSING",
+  "records": 40020,
+  "geom_type": "geometry(Point)"
+ },
+ {
+  "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___6a33f1f8",
+  "status": "FAIL_MISSING",
+  "records": 2407,
+  "geom_type": "geometry(Point)"
+ },
+ {
+  "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___75a79592",
+  "status": "FAIL_MISSING",
+  "records": 2420,
+  "geom_type": "geometry(MultiPolygon)"
+ },
+ {
+  "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___9b1dd079",
+  "status": "FAIL_MISSING",
+  "records": 2975,
+  "geom_type": "geometry(MultiPolygon)"
+ },
+ {
+  "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___4dd6945e",
+  "status": "FAIL_MISSING",
+  "records": 2975,
+  "geom_type": "geometry(MultiPolygon)"
+ },
+ {
+  "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___ab698157",
+  "status": "FAIL_MISSING",
+  "records": 2975,
+  "geom_type": "geometry(MultiPolygon)"
+ },
+ {
+  "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___05250c00",
+  "records": 346,
+  "rows": 346,
+  "geom_nonnull": 346,
+  "expected_null_geoms": 0,
+  "geom_type": "geometry(MultiPolygon)",
+  "status": "PASS_CATALOG"
+ },
+ {
+  "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___5dada61a",
+  "records": 33,
+  "rows": 33,
+  "geom_nonnull": 33,
+  "expected_null_geoms": 0,
+  "geom_type": "geometry(MultiPolygon)",
+  "status": "PASS_CATALOG"
+ },
+ {
+  "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___fa6bf3e1",
+  "records": 155,
+  "rows": 155,
+  "geom_nonnull": 155,
+  "expected_null_geoms": 0,
+  "geom_type": "geometry(Point)",
+  "status": "PASS_CATALOG"
+ },
+ {
+  "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___751426c9",
+  "records": 374,
+  "rows": 374,
+  "geom_nonnull": 374,
+  "expected_null_geoms": 0,
+  "geom_type": "geometry(Point)",
+  "status": "PASS_CATALOG"
+ },
+ {
+  "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___8c373562",
+  "records": 59,
+  "rows": 59,
+  "geom_nonnull": 59,
+  "expected_null_geoms": 0,
+  "geom_type": "geometry(Point)",
+  "status": "PASS_CATALOG"
+ },
+ {
+  "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___22eda82b",
+  "status": "FAIL_MISSING",
+  "records": 2351,
+  "geom_type": "geometry(Point)"
+ },
+ {
+  "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___cb83a1eb",
+  "records": 266,
+  "rows": 266,
+  "geom_nonnull": 266,
+  "expected_null_geoms": 0,
+  "geom_type": "geometry(Point)",
+  "status": "PASS_CATALOG"
+ },
+ {
+  "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___b7a8f9e9",
+  "status": "FAIL_MISSING",
+  "records": 1859,
+  "geom_type": "geometry(Point)"
+ },
+ {
+  "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___9a0988d3",
+  "status": "FAIL_MISSING",
+  "records": 1859,
+  "geom_type": "geometry(Point)"
+ },
+ {
+  "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___cd442878",
+  "records": 160,
+  "rows": 160,
+  "geom_nonnull": 160,
+  "expected_null_geoms": 0,
+  "geom_type": "geometry(MultiLineString)",
+  "status": "PASS_CATALOG"
+ },
+ {
+  "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___e8702c20",
+  "records": 370,
+  "rows": 370,
+  "geom_nonnull": 352,
+  "expected_null_geoms": 0,
+  "geom_type": "geometry(MultiPolygon)",
+  "status": "FAIL_GEOMCOUNT"
+ },
+ {
+  "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___08625ecf",
+  "records": 320,
+  "rows": 320,
+  "geom_nonnull": 319,
+  "expected_null_geoms": 0,
+  "geom_type": "geometry(MultiPolygon)",
+  "status": "FAIL_GEOMCOUNT"
+ },
+ {
+  "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___4ab39339",
+  "records": 320,
+  "rows": 320,
+  "geom_nonnull": 319,
+  "expected_null_geoms": 0,
+  "geom_type": "geometry(MultiPolygon)",
+  "status": "FAIL_GEOMCOUNT"
+ },
+ {
+  "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___a66b2bb0",
+  "records": 301,
+  "rows": 301,
+  "geom_nonnull": 301,
+  "expected_null_geoms": 0,
+  "geom_type": "geometry(Point)",
+  "status": "PASS_CATALOG"
+ },
+ {
+  "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___e733790d",
+  "records": 301,
+  "rows": 301,
+  "geom_nonnull": 301,
+  "expected_null_geoms": 0,
+  "geom_type": "geometry(Point)",
+  "status": "PASS_CATALOG"
+ },
+ {
+  "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___76ade101",
+  "records": 32,
+  "rows": 0,
+  "geom_nonnull": 0,
+  "expected_null_geoms": 0,
+  "geom_type": "geometry(MultiPolygon)",
+  "status": "FAIL_ROWS"
+ },
+ {
+  "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___f88468d4",
+  "records": 24,
+  "rows": 24,
+  "geom_nonnull": 24,
+  "expected_null_geoms": 0,
+  "geom_type": "geometry(Point)",
+  "status": "PASS_CATALOG"
+ },
+ {
+  "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___683f3317",
+  "records": 24,
+  "rows": 24,
+  "geom_nonnull": 24,
+  "expected_null_geoms": 0,
+  "geom_type": "geometry(Point)",
+  "status": "PASS_CATALOG"
+ },
+ {
+  "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___dedc3d1a",
+  "status": "FAIL_MISSING",
+  "records": 2778,
+  "geom_type": "geometry(MultiLineString)"
+ },
+ {
+  "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___a6643be6",
+  "status": "FAIL_MISSING",
+  "records": 8659,
+  "geom_type": "geometry(Point)"
+ },
+ {
+  "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___98768552",
+  "status": "FAIL_MISSING",
+  "records": 8659,
+  "geom_type": "geometry(Point)"
+ },
+ {
+  "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___c54e170d",
+  "status": "FAIL_MISSING",
+  "records": 1862,
+  "geom_type": "geometry(Point)"
+ },
+ {
+  "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___8d7088d1",
+  "records": 11,
+  "rows": 11,
+  "geom_nonnull": 11,
+  "expected_null_geoms": 0,
+  "geom_type": "geometry(MultiPolygon)",
+  "status": "PASS_CATALOG"
+ },
+ {
+  "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___a7ddbf87",
+  "records": 11,
+  "rows": 11,
+  "geom_nonnull": 11,
+  "expected_null_geoms": 0,
+  "geom_type": "geometry(MultiPolygon)",
+  "status": "PASS_CATALOG"
+ },
+ {
+  "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___885c243c",
+  "records": 7,
+  "rows": 7,
+  "geom_nonnull": 7,
+  "expected_null_geoms": 0,
+  "geom_type": "geometry(Point)",
+  "status": "PASS_CATALOG"
+ },
+ {
+  "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___4e199b2d",
+  "records": 7,
+  "rows": 7,
+  "geom_nonnull": 7,
+  "expected_null_geoms": 0,
+  "geom_type": "geometry(Point)",
+  "status": "PASS_CATALOG"
+ },
+ {
+  "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___c8b2f9ae",
+  "records": 320,
+  "rows": 320,
+  "geom_nonnull": 319,
+  "expected_null_geoms": 0,
+  "geom_type": "geometry(MultiPolygon)",
+  "status": "FAIL_GEOMCOUNT"
+ },
+ {
+  "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___4078bee7",
+  "status": "FAIL_MISSING",
+  "records": 320,
+  "geom_type": "geometry(MultiPolygon)"
+ },
+ {
+  "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___70c98c22",
+  "records": 32,
+  "rows": 0,
+  "geom_nonnull": 0,
+  "expected_null_geoms": 0,
+  "geom_type": "geometry(MultiPolygon)",
+  "status": "FAIL_ROWS"
+ },
+ {
+  "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___ad4a9ea9",
+  "status": "FAIL_MISSING",
+  "records": 1191,
+  "geom_type": "geometry(MultiPolygon)"
+ },
+ {
+  "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___2162a793",
+  "status": "FAIL_MISSING",
+  "records": 1191,
+  "geom_type": "geometry(MultiPolygon)"
+ },
+ {
+  "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___5a55f4e7",
+  "status": "FAIL_MISSING",
+  "records": 1135,
+  "geom_type": "geometry(Point)"
+ },
+ {
+  "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___5993752c",
+  "records": 202,
+  "rows": 202,
+  "geom_nonnull": 200,
+  "expected_null_geoms": 0,
+  "geom_type": "geometry(MultiPolygon)",
+  "status": "FAIL_GEOMCOUNT"
+ },
+ {
+  "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___968728d9",
+  "records": 212,
+  "rows": 212,
+  "geom_nonnull": 212,
+  "expected_null_geoms": 0,
+  "geom_type": "geometry(Point)",
+  "status": "PASS_CATALOG"
+ },
+ {
+  "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___9690c1dc",
+  "records": 13,
+  "rows": 13,
+  "geom_nonnull": 12,
+  "expected_null_geoms": 0,
+  "geom_type": "geometry(MultiPolygon)",
+  "status": "FAIL_GEOMCOUNT"
+ },
+ {
+  "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___136a489f",
+  "records": 14,
+  "rows": 14,
+  "geom_nonnull": 14,
+  "expected_null_geoms": 0,
+  "geom_type": "geometry(Point)",
+  "status": "PASS_CATALOG"
+ },
+ {
+  "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___7e6625de",
+  "records": 14,
+  "rows": 14,
+  "geom_nonnull": 14,
+  "expected_null_geoms": 0,
+  "geom_type": "geometry(Point)",
+  "status": "PASS_CATALOG"
+ },
+ {
+  "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___2221526c",
+  "status": "FAIL_MISSING",
+  "records": 27424,
+  "geom_type": "geometry(Point)"
+ },
+ {
+  "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___87c28934",
+  "status": "FAIL_MISSING",
+  "records": 27424,
+  "geom_type": "geometry(Point)"
+ },
+ {
+  "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___24d00524",
+  "status": "FAIL_MISSING",
+  "records": 2761,
+  "geom_type": "geometry(Point)"
+ },
+ {
+  "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___c9139ea9",
+  "status": "FAIL_MISSING",
+  "records": 2016,
+  "geom_type": "geometry(MultiPolygon)"
+ },
+ {
+  "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___39468245",
+  "status": "FAIL_MISSING",
+  "records": 2016,
+  "geom_type": "geometry(MultiPolygon)"
+ },
+ {
+  "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___fba67afa",
+  "status": "FAIL_MISSING",
+  "records": 1220,
+  "geom_type": "geometry(Point)"
+ },
+ {
+  "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___e5749c17",
+  "status": "FAIL_MISSING",
+  "records": 487,
+  "geom_type": "geometry(MultiPolygon)"
+ },
+ {
+  "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___6d299c04",
+  "status": "FAIL_MISSING",
+  "records": 487,
+  "geom_type": "geometry(MultiPolygon)"
+ },
+ {
+  "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___011afb6c",
+  "records": 312,
+  "rows": 312,
+  "geom_nonnull": 312,
+  "expected_null_geoms": 0,
+  "geom_type": "geometry(Point)",
+  "status": "PASS_CATALOG"
+ },
+ {
+  "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___90e63677",
+  "records": 312,
+  "rows": 312,
+  "geom_nonnull": 312,
+  "expected_null_geoms": 0,
+  "geom_type": "geometry(Point)",
+  "status": "PASS_CATALOG"
+ },
+ {
+  "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___38a9f254",
+  "status": "FAIL_MISSING",
+  "records": 72,
+  "geom_type": "geometry(MultiLineString)"
+ },
+ {
+  "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___6ffab880",
+  "records": 171,
+  "rows": 171,
+  "geom_nonnull": 171,
+  "expected_null_geoms": 0,
+  "geom_type": "geometry(Point)",
+  "status": "PASS_CATALOG"
+ },
+ {
+  "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___bad62dd5",
+  "records": 79,
+  "rows": 79,
+  "geom_nonnull": 79,
+  "expected_null_geoms": 0,
+  "geom_type": "geometry(MultiLineStringZ)",
+  "status": "PASS_CATALOG"
+ },
+ {
+  "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___b2e4c045",
+  "status": "FAIL_MISSING",
+  "records": 748,
+  "geom_type": "geometry(PointZ)"
+ },
+ {
+  "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___4bd584dd",
+  "records": 82,
+  "rows": 82,
+  "geom_nonnull": 82,
+  "expected_null_geoms": 0,
+  "geom_type": "geometry(MultiPolygon)",
+  "status": "PASS_CATALOG"
+ },
+ {
+  "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___32de5c6a",
+  "records": 111,
+  "rows": 111,
+  "geom_nonnull": 111,
+  "expected_null_geoms": 0,
+  "geom_type": "geometry(Point)",
+  "status": "PASS_CATALOG"
+ },
+ {
+  "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___8ca7778e",
+  "records": 60,
+  "rows": 60,
+  "geom_nonnull": 60,
+  "expected_null_geoms": 0,
+  "geom_type": "geometry(MultiPolygon)",
+  "status": "PASS_CATALOG"
+ },
+ {
+  "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___c6f94e35",
+  "status": "FAIL_MISSING",
+  "records": 489,
+  "geom_type": "geometry(MultiPolygon)"
+ },
+ {
+  "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___467d9024",
+  "records": 312,
+  "rows": 312,
+  "geom_nonnull": 312,
+  "expected_null_geoms": 0,
+  "geom_type": "geometry(MultiPoint)",
+  "status": "PASS_CATALOG"
+ },
+ {
+  "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___d38b09a3",
+  "status": "FAIL_MISSING",
+  "records": 1859,
+  "geom_type": "geometry(Point)"
+ },
+ {
+  "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___8dffe524",
+  "records": 160,
+  "rows": 160,
+  "geom_nonnull": 160,
+  "expected_null_geoms": 0,
+  "geom_type": "geometry(MultiLineString)",
+  "status": "PASS_CATALOG"
+ },
+ {
+  "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___bd99eb1b",
+  "status": "FAIL_MISSING",
+  "records": 5983,
+  "geom_type": "geometry(MultiLineString)"
+ },
+ {
+  "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___d9891ecb",
+  "records": 370,
+  "rows": 370,
+  "geom_nonnull": 352,
+  "expected_null_geoms": 0,
+  "geom_type": "geometry(MultiPolygon)",
+  "status": "FAIL_GEOMCOUNT"
+ },
+ {
+  "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___6d3b8223",
+  "records": 320,
+  "rows": 320,
+  "geom_nonnull": 318,
+  "expected_null_geoms": 0,
+  "geom_type": "geometry(MultiPolygon)",
+  "status": "FAIL_GEOMCOUNT"
+ },
+ {
+  "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___988437ce",
+  "records": 301,
+  "rows": 301,
+  "geom_nonnull": 301,
+  "expected_null_geoms": 0,
+  "geom_type": "geometry(Point)",
+  "status": "PASS_CATALOG"
+ },
+ {
+  "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___35a5f2c7",
+  "records": 32,
+  "rows": 0,
+  "geom_nonnull": 0,
+  "expected_null_geoms": 0,
+  "geom_type": "geometry(MultiPolygon)",
+  "status": "FAIL_ROWS"
+ },
+ {
+  "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___553d838b",
+  "records": 24,
+  "rows": 24,
+  "geom_nonnull": 24,
+  "expected_null_geoms": 0,
+  "geom_type": "geometry(Point)",
+  "status": "PASS_CATALOG"
+ },
+ {
+  "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___f1c4ae18",
+  "status": "FAIL_MISSING",
+  "records": 8659,
+  "geom_type": "geometry(Point)"
+ },
+ {
+  "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___5747d2eb",
+  "status": "FAIL_MISSING",
+  "records": 1986,
+  "geom_type": "geometry(MultiPolygon)"
+ },
+ {
+  "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___0696eb6a",
+  "status": "FAIL_MISSING",
+  "records": 2154,
+  "geom_type": "geometry(Point)"
+ },
+ {
+  "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___010fe8f0",
+  "records": 381,
+  "rows": 381,
+  "geom_nonnull": 371,
+  "expected_null_geoms": 0,
+  "geom_type": "geometry(MultiPolygon)",
+  "status": "FAIL_GEOMCOUNT"
+ },
+ {
+  "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___40fad993",
+  "records": 355,
+  "rows": 355,
+  "geom_nonnull": 355,
+  "expected_null_geoms": 0,
+  "geom_type": "geometry(Point)",
+  "status": "PASS_CATALOG"
+ },
+ {
+  "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___523f4fb6",
+  "records": 27,
+  "rows": 27,
+  "geom_nonnull": 24,
+  "expected_null_geoms": 0,
+  "geom_type": "geometry(MultiPolygon)",
+  "status": "FAIL_GEOMCOUNT"
+ },
+ {
+  "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___d0b2358f",
+  "records": 24,
+  "rows": 24,
+  "geom_nonnull": 24,
+  "expected_null_geoms": 0,
+  "geom_type": "geometry(Point)",
+  "status": "PASS_CATALOG"
+ },
+ {
+  "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___c6646c04",
+  "status": "FAIL_MISSING",
+  "records": 40020,
+  "geom_type": "geometry(Point)"
+ },
+ {
+  "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___6a2c8e6a",
+  "records": 31,
+  "rows": 31,
+  "geom_nonnull": 27,
+  "expected_null_geoms": 0,
+  "geom_type": "geometry(MultiPolygon)",
+  "status": "FAIL_GEOMCOUNT"
+ },
+ {
+  "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___a1b58349",
+  "status": "FAIL_MISSING",
+  "records": 2438,
+  "geom_type": "geometry(MultiPolygon)"
+ },
+ {
+  "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___e7173719",
+  "records": 346,
+  "rows": 346,
+  "geom_nonnull": 346,
+  "expected_null_geoms": 0,
+  "geom_type": "geometry(MultiPolygon)",
+  "status": "PASS_CATALOG"
+ },
+ {
+  "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___44b9bbe2",
+  "records": 34,
+  "rows": 34,
+  "geom_nonnull": 34,
+  "expected_null_geoms": 0,
+  "geom_type": "geometry(MultiPolygon)",
+  "status": "PASS_CATALOG"
+ },
+ {
+  "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___d99b1be9",
+  "status": "FAIL_MISSING",
+  "records": 933,
+  "geom_type": "geometry(Point)"
+ },
+ {
+  "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___bf54a606",
+  "status": "FAIL_MISSING",
+  "records": 933,
+  "geom_type": "geometry(Point)"
+ },
+ {
+  "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___a609da7d",
+  "status": "FAIL_MISSING",
+  "records": 2403,
+  "geom_type": "geometry(Point)"
+ },
+ {
+  "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___48733e1e",
+  "records": 18,
+  "rows": 18,
+  "geom_nonnull": 18,
+  "expected_null_geoms": 0,
+  "geom_type": "geometry(MultiPolygon)",
+  "status": "PASS_CATALOG"
+ },
+ {
+  "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___85498f0e",
+  "records": 18,
+  "rows": 18,
+  "geom_nonnull": 18,
+  "expected_null_geoms": 0,
+  "geom_type": "geometry(MultiPolygon)",
+  "status": "PASS_CATALOG"
+ },
+ {
+  "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___c9ef9cac",
+  "status": "FAIL_MISSING",
+  "records": 381,
+  "geom_type": "geometry(MultiPolygon)"
+ },
+ {
+  "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___51ec5dff",
+  "records": 33,
+  "rows": 33,
+  "geom_nonnull": 33,
+  "expected_null_geoms": 0,
+  "geom_type": "geometry(MultiPolygon)",
+  "status": "PASS_CATALOG"
+ },
+ {
+  "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___9ce4207f",
+  "records": 33,
+  "rows": 33,
+  "geom_nonnull": 33,
+  "expected_null_geoms": 0,
+  "geom_type": "geometry(MultiPolygon)",
+  "status": "PASS_CATALOG"
+ },
+ {
+  "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___83991c81",
+  "records": 10,
+  "rows": 10,
+  "geom_nonnull": 10,
+  "expected_null_geoms": 0,
+  "geom_type": "geometry(MultiPolygon)",
+  "status": "PASS_CATALOG"
+ },
+ {
+  "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___2faeb81a",
+  "records": 10,
+  "rows": 10,
+  "geom_nonnull": 10,
+  "expected_null_geoms": 0,
+  "geom_type": "geometry(MultiPolygon)",
+  "status": "PASS_CATALOG"
+ },
+ {
+  "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___c883b732",
+  "status": "FAIL_MISSING",
+  "records": 12511,
+  "geom_type": "geometry(Point)"
+ },
+ {
+  "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___ce970092",
+  "status": "FAIL_MISSING",
+  "records": 1143,
+  "geom_type": "geometry(Point)"
+ },
+ {
+  "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___8039608c",
+  "status": "FAIL_MISSING",
+  "records": 3728,
+  "geom_type": "geometry(Point)"
+ },
+ {
+  "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___b1bf8b09",
+  "status": "FAIL_MISSING",
+  "records": 2323,
+  "geom_type": "geometry(Point)"
+ },
+ {
+  "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___418fb9f8",
+  "status": "FAIL_MISSING",
+  "records": 4822,
+  "geom_type": "geometry(Point)"
+ },
+ {
+  "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___30b65d95",
+  "status": "FAIL_MISSING",
+  "records": 4099,
+  "geom_type": "geometry(Point)"
+ },
+ {
+  "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___261b65f4",
+  "status": "FAIL_MISSING",
+  "records": 5220,
+  "geom_type": "geometry(Point)"
+ },
+ {
+  "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___37c248d3",
+  "status": "FAIL_MISSING",
+  "records": 1358,
+  "geom_type": "geometry(Point)"
+ },
+ {
+  "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___71f0edc8",
+  "status": "FAIL_MISSING",
+  "records": 7376,
+  "geom_type": "geometry(Point)"
+ },
+ {
+  "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___a528841d",
+  "status": "FAIL_MISSING",
+  "records": 3122,
+  "geom_type": "geometry(Point)"
+ },
+ {
+  "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___53833931",
+  "status": "FAIL_MISSING",
+  "records": 3432,
+  "geom_type": "geometry(Point)"
+ },
+ {
+  "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___80ce274d",
+  "status": "FAIL_MISSING",
+  "records": 3598,
+  "geom_type": "geometry(Point)"
+ },
+ {
+  "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___20740fd6",
+  "status": "FAIL_MISSING",
+  "records": 3382,
+  "geom_type": "geometry(Point)"
+ },
+ {
+  "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___3aac3feb",
+  "status": "FAIL_MISSING",
+  "records": 10277,
+  "geom_type": "geometry(Point)"
+ },
+ {
+  "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___89d95c17",
+  "status": "FAIL_MISSING",
+  "records": 2960,
+  "geom_type": "geometry(Point)"
+ },
+ {
+  "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___4fd6b034",
+  "status": "FAIL_MISSING",
+  "records": 3155,
+  "geom_type": "geometry(Point)"
+ },
+ {
+  "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___5d1c49eb",
+  "status": "FAIL_MISSING",
+  "records": 4474,
+  "geom_type": "geometry(Point)"
+ },
+ {
+  "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___7583316d",
+  "status": "FAIL_MISSING",
+  "records": 848,
+  "geom_type": "geometry(Point)"
+ },
+ {
+  "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___31957b52",
+  "status": "FAIL_MISSING",
+  "records": 1832,
+  "geom_type": "geometry(Point)"
+ },
+ {
+  "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___b1cd10cd",
+  "status": "FAIL_MISSING",
+  "records": 6151,
+  "geom_type": "geometry(Point)"
+ },
+ {
+  "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___c56503d6",
+  "status": "FAIL_MISSING",
+  "records": 4260,
+  "geom_type": "geometry(Point)"
+ },
+ {
+  "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___bfb910be",
+  "status": "FAIL_MISSING",
+  "records": 1352,
+  "geom_type": "geometry(Point)"
+ },
+ {
+  "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___08dbddc7",
+  "status": "FAIL_MISSING",
+  "records": 9124,
+  "geom_type": "geometry(Point)"
+ },
+ {
+  "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___a85e7765",
+  "status": "FAIL_MISSING",
+  "records": 5390,
+  "geom_type": "geometry(Point)"
+ },
+ {
+  "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___685517c9",
+  "status": "FAIL_MISSING",
+  "records": 869,
+  "geom_type": "geometry(Point)"
+ },
+ {
+  "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___2720b568",
+  "status": "FAIL_MISSING",
+  "records": 2466,
+  "geom_type": "geometry(Point)"
+ },
+ {
+  "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___2898141f",
+  "status": "FAIL_MISSING",
+  "records": 3828,
+  "geom_type": "geometry(Point)"
+ },
+ {
+  "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___ce099e53",
+  "status": "FAIL_MISSING",
+  "records": 3203,
+  "geom_type": "geometry(Point)"
+ },
+ {
+  "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___a4e0f45f",
+  "status": "FAIL_MISSING",
+  "records": 11033,
+  "geom_type": "geometry(Point)"
+ },
+ {
+  "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___20370053",
+  "status": "FAIL_MISSING",
+  "records": 10507,
+  "geom_type": "geometry(Point)"
+ },
+ {
+  "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___9e256b5d",
+  "status": "FAIL_MISSING",
+  "records": 3059,
+  "geom_type": "geometry(MultiPolygon)"
+ },
+ {
+  "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___38e856e6",
+  "status": "FAIL_MISSING",
+  "records": 2154,
+  "geom_type": "geometry(Point)"
+ },
+ {
+  "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___765abed8",
+  "status": "FAIL_MISSING",
+  "records": 2403,
+  "geom_type": "geometry(Point)"
+ },
+ {
+  "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___653f4cd6",
+  "records": 17,
+  "rows": 17,
+  "geom_nonnull": 17,
+  "expected_null_geoms": 0,
+  "geom_type": "geometry(MultiPolygon)",
+  "status": "PASS_CATALOG"
+ },
+ {
+  "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___dcfd5651",
+  "status": "FAIL_MISSING",
+  "records": 1859,
+  "geom_type": "geometry(Point)"
+ },
+ {
+  "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___86c1d322",
+  "status": "FAIL_MISSING",
+  "records": 1859,
+  "geom_type": "geometry(Point)"
+ },
+ {
+  "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___f12e736a",
+  "records": 160,
+  "rows": 160,
+  "geom_nonnull": 160,
+  "expected_null_geoms": 0,
+  "geom_type": "geometry(MultiLineString)",
+  "status": "PASS_CATALOG"
+ },
+ {
+  "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___57bd9b76",
+  "status": "FAIL_MISSING",
+  "records": 5983,
+  "geom_type": "geometry(MultiLineString)"
+ },
+ {
+  "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___dd5ea25f",
+  "records": 370,
+  "rows": 370,
+  "geom_nonnull": 352,
+  "expected_null_geoms": 0,
+  "geom_type": "geometry(MultiPolygon)",
+  "status": "FAIL_GEOMCOUNT"
+ },
+ {
+  "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___7045974b",
+  "records": 320,
+  "rows": 320,
+  "geom_nonnull": 318,
+  "expected_null_geoms": 0,
+  "geom_type": "geometry(MultiPolygon)",
+  "status": "FAIL_GEOMCOUNT"
+ },
+ {
+  "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___54e40b0f",
+  "records": 320,
+  "rows": 320,
+  "geom_nonnull": 318,
+  "expected_null_geoms": 0,
+  "geom_type": "geometry(MultiPolygon)",
+  "status": "FAIL_GEOMCOUNT"
+ },
+ {
+  "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___dfd4726f",
+  "records": 301,
+  "rows": 301,
+  "geom_nonnull": 301,
+  "expected_null_geoms": 0,
+  "geom_type": "geometry(Point)",
+  "status": "PASS_CATALOG"
+ },
+ {
+  "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___f73681db",
+  "records": 301,
+  "rows": 301,
+  "geom_nonnull": 301,
+  "expected_null_geoms": 0,
+  "geom_type": "geometry(Point)",
+  "status": "PASS_CATALOG"
+ },
+ {
+  "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___d17bd5a6",
+  "records": 32,
+  "rows": 0,
+  "geom_nonnull": 0,
+  "expected_null_geoms": 0,
+  "geom_type": "geometry(MultiPolygon)",
+  "status": "FAIL_ROWS"
+ },
+ {
+  "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___bd85a6dc",
+  "records": 24,
+  "rows": 24,
+  "geom_nonnull": 24,
+  "expected_null_geoms": 0,
+  "geom_type": "geometry(Point)",
+  "status": "PASS_CATALOG"
+ },
+ {
+  "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___6eff252d",
+  "records": 24,
+  "rows": 24,
+  "geom_nonnull": 24,
+  "expected_null_geoms": 0,
+  "geom_type": "geometry(Point)",
+  "status": "PASS_CATALOG"
+ },
+ {
+  "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___7dd68c3d",
+  "status": "FAIL_MISSING",
+  "records": 2778,
+  "geom_type": "geometry(MultiLineString)"
+ },
+ {
+  "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___0fceea1f",
+  "status": "FAIL_MISSING",
+  "records": 8659,
+  "geom_type": "geometry(Point)"
+ },
+ {
+  "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___06553c2d",
+  "status": "FAIL_MISSING",
+  "records": 8659,
+  "geom_type": "geometry(Point)"
+ },
+ {
+  "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___7a62251d",
+  "status": "FAIL_MISSING",
+  "records": 1502,
+  "geom_type": "geometry(MultiPolygon)"
+ },
+ {
+  "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___94cebf67",
+  "status": "FAIL_MISSING",
+  "records": 1502,
+  "geom_type": "geometry(MultiPolygon)"
+ },
+ {
+  "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___01a125d0",
+  "status": "FAIL_MISSING",
+  "records": 1426,
+  "geom_type": "geometry(MultiPoint)"
+ },
+ {
+  "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___7b67aeac",
+  "status": "FAIL_MISSING",
+  "records": 1426,
+  "geom_type": "geometry(MultiPoint)"
+ },
+ {
+  "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___f99c1fc0",
+  "records": 267,
+  "rows": 267,
+  "geom_nonnull": 263,
+  "expected_null_geoms": 0,
+  "geom_type": "geometry(MultiPolygon)",
+  "status": "FAIL_GEOMCOUNT"
+ },
+ {
+  "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___7943ac79",
+  "records": 267,
+  "rows": 267,
+  "geom_nonnull": 263,
+  "expected_null_geoms": 0,
+  "geom_type": "geometry(MultiPolygon)",
+  "status": "FAIL_GEOMCOUNT"
+ },
+ {
+  "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___edd8bfae",
+  "records": 270,
+  "rows": 270,
+  "geom_nonnull": 270,
+  "expected_null_geoms": 0,
+  "geom_type": "geometry(MultiPoint)",
+  "status": "PASS_CATALOG"
+ },
+ {
+  "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___2846fa3d",
+  "records": 270,
+  "rows": 270,
+  "geom_nonnull": 270,
+  "expected_null_geoms": 0,
+  "geom_type": "geometry(MultiPoint)",
+  "status": "PASS_CATALOG"
+ },
+ {
+  "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___99cea246",
+  "records": 18,
+  "rows": 18,
+  "geom_nonnull": 15,
+  "expected_null_geoms": 0,
+  "geom_type": "geometry(MultiPolygon)",
+  "status": "FAIL_GEOMCOUNT"
+ },
+ {
+  "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___cedb33a4",
+  "records": 18,
+  "rows": 18,
+  "geom_nonnull": 15,
+  "expected_null_geoms": 0,
+  "geom_type": "geometry(MultiPolygon)",
+  "status": "FAIL_GEOMCOUNT"
+ },
+ {
+  "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___c7bda14c",
+  "records": 17,
+  "rows": 17,
+  "geom_nonnull": 17,
+  "expected_null_geoms": 0,
+  "geom_type": "geometry(MultiPoint)",
+  "status": "PASS_CATALOG"
+ },
+ {
+  "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___b8b7aa9e",
+  "records": 17,
+  "rows": 17,
+  "geom_nonnull": 17,
+  "expected_null_geoms": 0,
+  "geom_type": "geometry(MultiPoint)",
+  "status": "PASS_CATALOG"
+ },
+ {
+  "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___7af85003",
+  "status": "FAIL_MISSING",
+  "records": 38599,
+  "geom_type": "geometry(MultiPoint)"
+ },
+ {
+  "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___3462412b",
+  "status": "FAIL_MISSING",
+  "records": 38599,
+  "geom_type": "geometry(MultiPoint)"
+ },
+ {
+  "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___68270b8d",
+  "records": 34,
+  "rows": 34,
+  "geom_nonnull": 34,
+  "expected_null_geoms": 0,
+  "geom_type": "geometry(MultiPolygon)",
+  "status": "PASS_CATALOG"
+ },
+ {
+  "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___c5ed8c49",
+  "records": 34,
+  "rows": 34,
+  "geom_nonnull": 34,
+  "expected_null_geoms": 0,
+  "geom_type": "geometry(MultiPolygon)",
+  "status": "PASS_CATALOG"
+ },
+ {
+  "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___5e75b42d",
+  "status": "FAIL_MISSING",
+  "records": 2407,
+  "geom_type": "geometry(Point)"
+ },
+ {
+  "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___9f99596b",
+  "status": "FAIL_MISSING",
+  "records": 2975,
+  "geom_type": "geometry(MultiPolygon)"
+ },
+ {
+  "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___4a2f00dc",
+  "status": "FAIL_MISSING",
+  "records": 2975,
+  "geom_type": "geometry(MultiPolygon)"
+ },
+ {
+  "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___9d437402",
+  "status": "FAIL_MISSING",
+  "records": 2975,
+  "geom_type": "geometry(MultiPolygon)"
+ },
+ {
+  "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___91e33105",
+  "records": 346,
+  "rows": 346,
+  "geom_nonnull": 346,
+  "expected_null_geoms": 0,
+  "geom_type": "geometry(MultiPolygon)",
+  "status": "PASS_CATALOG"
+ },
+ {
+  "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___6439a30f",
+  "records": 33,
+  "rows": 33,
+  "geom_nonnull": 33,
+  "expected_null_geoms": 0,
+  "geom_type": "geometry(MultiPolygon)",
+  "status": "PASS_CATALOG"
+ },
+ {
+  "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___50d308c0",
+  "status": "FAIL_MISSING",
+  "records": 92626,
+  "geom_type": "geometry(MultiLineString)"
+ },
+ {
+  "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___19fc4ecf",
+  "status": "FAIL_MISSING",
+  "records": 5556,
+  "geom_type": "geometry(MultiLineString)"
+ },
+ {
+  "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___f0e10b3e",
+  "status": "FAIL_MISSING",
+  "records": 27256,
+  "geom_type": "geometry(MultiLineString)"
+ },
+ {
+  "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___e3dfbd75",
+  "status": "FAIL_MISSING",
+  "records": 213880,
+  "geom_type": "geometry(MultiLineString)"
+ },
+ {
+  "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___1935724a",
+  "status": "FAIL_MISSING",
+  "records": 12511,
+  "geom_type": "geometry(Point)"
+ },
+ {
+  "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___aef92f0f",
+  "status": "FAIL_MISSING",
+  "records": 1143,
+  "geom_type": "geometry(Point)"
+ },
+ {
+  "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___ef4fd076",
+  "status": "FAIL_MISSING",
+  "records": 3728,
+  "geom_type": "geometry(Point)"
+ },
+ {
+  "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___1fc59fc4",
+  "status": "FAIL_MISSING",
+  "records": 2323,
+  "geom_type": "geometry(Point)"
+ },
+ {
+  "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___913c769d",
+  "status": "FAIL_MISSING",
+  "records": 4822,
+  "geom_type": "geometry(Point)"
+ },
+ {
+  "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___f9e7ee68",
+  "status": "FAIL_MISSING",
+  "records": 4099,
+  "geom_type": "geometry(Point)"
+ },
+ {
+  "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___c0e0320f",
+  "status": "FAIL_MISSING",
+  "records": 5220,
+  "geom_type": "geometry(Point)"
+ },
+ {
+  "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___26d90308",
+  "status": "FAIL_MISSING",
+  "records": 1358,
+  "geom_type": "geometry(Point)"
+ },
+ {
+  "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___2cddd5a7",
+  "status": "FAIL_MISSING",
+  "records": 7376,
+  "geom_type": "geometry(Point)"
+ },
+ {
+  "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___28c8c047",
+  "status": "FAIL_MISSING",
+  "records": 3122,
+  "geom_type": "geometry(Point)"
+ },
+ {
+  "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___0da6d536",
+  "status": "FAIL_MISSING",
+  "records": 3432,
+  "geom_type": "geometry(Point)"
+ },
+ {
+  "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___76c522a4",
+  "status": "FAIL_MISSING",
+  "records": 3598,
+  "geom_type": "geometry(Point)"
+ },
+ {
+  "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___364b526a",
+  "status": "FAIL_MISSING",
+  "records": 3382,
+  "geom_type": "geometry(Point)"
+ },
+ {
+  "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___3105ec95",
+  "status": "FAIL_MISSING",
+  "records": 10277,
+  "geom_type": "geometry(Point)"
+ },
+ {
+  "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___95fdde60",
+  "status": "FAIL_MISSING",
+  "records": 2960,
+  "geom_type": "geometry(Point)"
+ },
+ {
+  "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___59c6569a",
+  "status": "FAIL_MISSING",
+  "records": 3155,
+  "geom_type": "geometry(Point)"
+ },
+ {
+  "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___1aa0e6db",
+  "status": "FAIL_MISSING",
+  "records": 4474,
+  "geom_type": "geometry(Point)"
+ },
+ {
+  "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___c6c399df",
+  "status": "FAIL_MISSING",
+  "records": 848,
+  "geom_type": "geometry(Point)"
+ },
+ {
+  "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___6ddf6072",
+  "status": "FAIL_MISSING",
+  "records": 1832,
+  "geom_type": "geometry(Point)"
+ },
+ {
+  "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___41ee1149",
+  "status": "FAIL_MISSING",
+  "records": 6151,
+  "geom_type": "geometry(Point)"
+ },
+ {
+  "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___6ed5ccf6",
+  "status": "FAIL_MISSING",
+  "records": 4260,
+  "geom_type": "geometry(Point)"
+ },
+ {
+  "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___000f0f89",
+  "status": "FAIL_MISSING",
+  "records": 1352,
+  "geom_type": "geometry(Point)"
+ },
+ {
+  "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___59a5ac77",
+  "status": "FAIL_MISSING",
+  "records": 9124,
+  "geom_type": "geometry(Point)"
+ },
+ {
+  "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___4d028c5e",
+  "status": "FAIL_MISSING",
+  "records": 5390,
+  "geom_type": "geometry(Point)"
+ },
+ {
+  "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___daed8931",
+  "status": "FAIL_MISSING",
+  "records": 869,
+  "geom_type": "geometry(Point)"
+ },
+ {
+  "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___6a2c047b",
+  "status": "FAIL_MISSING",
+  "records": 2466,
+  "geom_type": "geometry(Point)"
+ },
+ {
+  "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___b9dbe69e",
+  "status": "FAIL_MISSING",
+  "records": 3828,
+  "geom_type": "geometry(Point)"
+ },
+ {
+  "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___3e50cc72",
+  "status": "FAIL_MISSING",
+  "records": 3203,
+  "geom_type": "geometry(Point)"
+ },
+ {
+  "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___c92bfe5f",
+  "status": "FAIL_MISSING",
+  "records": 11033,
+  "geom_type": "geometry(Point)"
+ },
+ {
+  "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___a3dff84c",
+  "status": "FAIL_MISSING",
+  "records": 1862,
+  "geom_type": "geometry(Point)"
+ },
+ {
+  "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___235e5633",
+  "records": 155,
+  "rows": 155,
+  "geom_nonnull": 155,
+  "expected_null_geoms": 0,
+  "geom_type": "geometry(Point)",
+  "status": "PASS_CATALOG"
+ },
+ {
+  "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___d756bd48",
+  "status": "FAIL_MISSING",
+  "records": 374,
+  "geom_type": "geometry(Point)"
+ },
+ {
+  "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___6e9b5ca7",
+  "records": 59,
+  "rows": 59,
+  "geom_nonnull": 59,
+  "expected_null_geoms": 0,
+  "geom_type": "geometry(Point)",
+  "status": "PASS_CATALOG"
+ },
+ {
+  "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___4c987db2",
+  "status": "FAIL_MISSING",
+  "records": 2351,
+  "geom_type": "geometry(Point)"
+ },
+ {
+  "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___5a8f0ee1",
+  "records": 266,
+  "rows": 266,
+  "geom_nonnull": 266,
+  "expected_null_geoms": 0,
+  "geom_type": "geometry(Point)",
+  "status": "PASS_CATALOG"
+ },
+ {
+  "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___fa2c7dde",
+  "status": "FAIL_MISSING",
+  "records": 4891,
+  "geom_type": "geometry(MultiPoint)"
+ },
+ {
+  "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___538d534b",
+  "status": "FAIL_MISSING",
+  "records": 4891,
+  "geom_type": "geometry(MultiPoint)"
+ },
+ {
+  "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___1319d24e",
+  "status": "FAIL_MISSING",
+  "records": 2016,
+  "geom_type": "geometry(MultiPolygon)"
+ },
+ {
+  "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___49b4dd11",
+  "status": "FAIL_MISSING",
+  "records": 2016,
+  "geom_type": "geometry(MultiPolygon)"
+ },
+ {
+  "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___7c4e3a9b",
+  "status": "FAIL_MISSING",
+  "records": 1232,
+  "geom_type": "geometry(MultiPoint)"
+ },
+ {
+  "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___2cf862ff",
+  "status": "FAIL_MISSING",
+  "records": 489,
+  "geom_type": "geometry(MultiPolygon)"
+ },
+ {
+  "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___a8f1aa8a",
+  "status": "FAIL_MISSING",
+  "records": 489,
+  "geom_type": "geometry(MultiPolygon)"
+ },
+ {
+  "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___dccd835a",
+  "records": 312,
+  "rows": 312,
+  "geom_nonnull": 312,
+  "expected_null_geoms": 0,
+  "geom_type": "geometry(MultiPoint)",
+  "status": "PASS_CATALOG"
+ },
+ {
+  "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___212936df",
+  "records": 312,
+  "rows": 312,
+  "geom_nonnull": 312,
+  "expected_null_geoms": 0,
+  "geom_type": "geometry(MultiPoint)",
+  "status": "PASS_CATALOG"
+ },
+ {
+  "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___224c21a3",
+  "records": 11,
+  "rows": 11,
+  "geom_nonnull": 11,
+  "expected_null_geoms": 0,
+  "geom_type": "geometry(MultiPolygon)",
+  "status": "PASS_CATALOG"
+ },
+ {
+  "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___a7131add",
+  "records": 11,
+  "rows": 11,
+  "geom_nonnull": 11,
+  "expected_null_geoms": 0,
+  "geom_type": "geometry(MultiPolygon)",
+  "status": "PASS_CATALOG"
+ },
+ {
+  "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___c6194056",
+  "records": 6,
+  "rows": 6,
+  "geom_nonnull": 6,
+  "expected_null_geoms": 0,
+  "geom_type": "geometry(MultiPoint)",
+  "status": "PASS_CATALOG"
+ },
+ {
+  "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___9ea10f01",
+  "records": 6,
+  "rows": 6,
+  "geom_nonnull": 6,
+  "expected_null_geoms": 0,
+  "geom_type": "geometry(MultiPoint)",
+  "status": "PASS_CATALOG"
+ },
+ {
+  "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___57589169",
+  "records": 77,
+  "rows": 77,
+  "geom_nonnull": 77,
+  "expected_null_geoms": 0,
+  "geom_type": "geometry(MultiPolygon)",
+  "status": "PASS_CATALOG"
+ },
+ {
+  "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___1cf25c01",
+  "records": 77,
+  "rows": 77,
+  "geom_nonnull": 77,
+  "expected_null_geoms": 0,
+  "geom_type": "geometry(MultiPolygon)",
+  "status": "PASS_CATALOG"
+ },
+ {
+  "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___a46f981c",
+  "records": 155,
+  "rows": 155,
+  "geom_nonnull": 155,
+  "expected_null_geoms": 0,
+  "geom_type": "geometry(Point)",
+  "status": "PASS_CATALOG"
+ },
+ {
+  "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___24948fa2",
+  "records": 155,
+  "rows": 155,
+  "geom_nonnull": 155,
+  "expected_null_geoms": 0,
+  "geom_type": "geometry(Point)",
+  "status": "PASS_CATALOG"
+ },
+ {
+  "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___2d511950",
+  "status": "FAIL_MISSING",
+  "records": 1043,
+  "geom_type": "geometry(MultiLineString)"
+ },
+ {
+  "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___405b2ba1",
+  "status": "FAIL_MISSING",
+  "records": 1000,
+  "geom_type": "geometry(Point)"
+ },
+ {
+  "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___4c94ab78",
+  "status": "FAIL_MISSING",
+  "records": 1859,
+  "geom_type": "geometry(Point)"
+ },
+ {
+  "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___4e508d32",
+  "status": "FAIL_MISSING",
+  "records": 5983,
+  "geom_type": "geometry(MultiLineString)"
+ },
+ {
+  "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___92263d3e",
+  "records": 363,
+  "rows": 363,
+  "geom_nonnull": 350,
+  "expected_null_geoms": 5,
+  "geom_type": "geometry(MultiPolygon)",
+  "status": "FAIL_GEOMCOUNT"
+ },
+ {
+  "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___8b26f13f",
+  "records": 320,
+  "rows": 320,
+  "geom_nonnull": 318,
+  "expected_null_geoms": 0,
+  "geom_type": "geometry(MultiPolygon)",
+  "status": "FAIL_GEOMCOUNT"
+ },
+ {
+  "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___739ebfea",
+  "records": 301,
+  "rows": 301,
+  "geom_nonnull": 301,
+  "expected_null_geoms": 0,
+  "geom_type": "geometry(Point)",
+  "status": "PASS_CATALOG"
+ },
+ {
+  "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___97b54c9d",
+  "records": 32,
+  "rows": 0,
+  "geom_nonnull": 0,
+  "expected_null_geoms": 0,
+  "geom_type": "geometry(MultiPolygon)",
+  "status": "FAIL_ROWS"
+ },
+ {
+  "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___62d61d5f",
+  "records": 24,
+  "rows": 24,
+  "geom_nonnull": 24,
+  "expected_null_geoms": 0,
+  "geom_type": "geometry(Point)",
+  "status": "PASS_CATALOG"
+ },
+ {
+  "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___bbe875ac",
+  "status": "FAIL_MISSING",
+  "records": 8659,
+  "geom_type": "geometry(Point)"
+ },
+ {
+  "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___d9606455",
+  "status": "FAIL_MISSING",
+  "records": 18938,
+  "geom_type": "geometry(Point)"
+ },
+ {
+  "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___c41678da",
+  "records": 5,
+  "rows": 5,
+  "geom_nonnull": 5,
+  "expected_null_geoms": 0,
+  "geom_type": "geometry(MultiLineString)",
+  "status": "PASS_CATALOG"
+ },
+ {
+  "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___d2e2ec88",
+  "records": 37,
+  "rows": 37,
+  "geom_nonnull": 37,
+  "expected_null_geoms": 0,
+  "geom_type": "geometry(MultiLineString)",
+  "status": "PASS_CATALOG"
+ },
+ {
+  "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___390e4305",
+  "records": 212,
+  "rows": 212,
+  "geom_nonnull": 212,
+  "expected_null_geoms": 0,
+  "geom_type": "geometry(Point)",
+  "status": "PASS_CATALOG"
+ },
+ {
+  "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___8da6ee52",
+  "status": "FAIL_MISSING",
+  "records": 2926,
+  "geom_type": "geometry(Point)"
+ },
+ {
+  "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___81ef0f90",
+  "records": 356,
+  "rows": 356,
+  "geom_nonnull": 356,
+  "expected_null_geoms": 0,
+  "geom_type": "geometry(Point)",
+  "status": "PASS_CATALOG"
+ },
+ {
+  "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___d70764d9",
+  "status": "FAIL_MISSING",
+  "records": 2436,
+  "geom_type": "geometry(Point)"
+ },
+ {
+  "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___71e854e1",
+  "records": 204,
+  "rows": 204,
+  "geom_nonnull": 204,
+  "expected_null_geoms": 0,
+  "geom_type": "geometry(Point)",
+  "status": "PASS_CATALOG"
+ },
+ {
+  "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___3eb5ad68",
+  "records": 155,
+  "rows": 155,
+  "geom_nonnull": 155,
+  "expected_null_geoms": 0,
+  "geom_type": "geometry(Point)",
+  "status": "PASS_CATALOG"
+ },
+ {
+  "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___05959c2b",
+  "records": 374,
+  "rows": 374,
+  "geom_nonnull": 374,
+  "expected_null_geoms": 0,
+  "geom_type": "geometry(Point)",
+  "status": "PASS_CATALOG"
+ },
+ {
+  "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___25d12fb7",
+  "records": 59,
+  "rows": 59,
+  "geom_nonnull": 59,
+  "expected_null_geoms": 0,
+  "geom_type": "geometry(Point)",
+  "status": "PASS_CATALOG"
+ },
+ {
+  "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___4192b9a5",
+  "status": "FAIL_MISSING",
+  "records": 2351,
+  "geom_type": "geometry(Point)"
+ },
+ {
+  "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___3fa3a37b",
+  "records": 266,
+  "rows": 266,
+  "geom_nonnull": 266,
+  "expected_null_geoms": 0,
+  "geom_type": "geometry(Point)",
+  "status": "PASS_CATALOG"
+ },
+ {
+  "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___fe79ddb1",
+  "status": "FAIL_MISSING",
+  "records": 71,
+  "geom_type": "geometry(MultiPolygon)"
+ },
+ {
+  "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___349a6a2b",
+  "status": "FAIL_MISSING",
+  "records": 1859,
+  "geom_type": "geometry(Point)"
+ },
+ {
+  "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___8d625ad5",
+  "status": "FAIL_MISSING",
+  "records": 1859,
+  "geom_type": "geometry(Point)"
+ },
+ {
+  "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___90da5369",
+  "records": 160,
+  "rows": 160,
+  "geom_nonnull": 160,
+  "expected_null_geoms": 0,
+  "geom_type": "geometry(MultiLineString)",
+  "status": "PASS_CATALOG"
+ },
+ {
+  "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___536a55c3",
+  "status": "FAIL_MISSING",
+  "records": 370,
+  "geom_type": "geometry(MultiPolygon)"
+ },
+ {
+  "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___f89cb491",
+  "records": 320,
+  "rows": 320,
+  "geom_nonnull": 319,
+  "expected_null_geoms": 0,
+  "geom_type": "geometry(MultiPolygon)",
+  "status": "FAIL_GEOMCOUNT"
+ },
+ {
+  "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___9b2f2daa",
+  "records": 320,
+  "rows": 320,
+  "geom_nonnull": 319,
+  "expected_null_geoms": 0,
+  "geom_type": "geometry(MultiPolygon)",
+  "status": "FAIL_GEOMCOUNT"
+ },
+ {
+  "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___b19c5f6e",
+  "records": 301,
+  "rows": 301,
+  "geom_nonnull": 301,
+  "expected_null_geoms": 0,
+  "geom_type": "geometry(Point)",
+  "status": "PASS_CATALOG"
+ },
+ {
+  "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___11c180d1",
+  "records": 301,
+  "rows": 301,
+  "geom_nonnull": 301,
+  "expected_null_geoms": 0,
+  "geom_type": "geometry(Point)",
+  "status": "PASS_CATALOG"
+ },
+ {
+  "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___5cda6f8f",
+  "records": 32,
+  "rows": 0,
+  "geom_nonnull": 0,
+  "expected_null_geoms": 0,
+  "geom_type": "geometry(MultiPolygon)",
+  "status": "FAIL_ROWS"
+ },
+ {
+  "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___0c812c68",
+  "records": 24,
+  "rows": 24,
+  "geom_nonnull": 24,
+  "expected_null_geoms": 0,
+  "geom_type": "geometry(Point)",
+  "status": "PASS_CATALOG"
+ },
+ {
+  "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___a1d1d242",
+  "records": 24,
+  "rows": 24,
+  "geom_nonnull": 24,
+  "expected_null_geoms": 0,
+  "geom_type": "geometry(Point)",
+  "status": "PASS_CATALOG"
+ },
+ {
+  "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___0cbca16c",
+  "status": "FAIL_MISSING",
+  "records": 2778,
+  "geom_type": "geometry(MultiLineString)"
+ },
+ {
+  "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___6f014d05",
+  "status": "FAIL_MISSING",
+  "records": 8659,
+  "geom_type": "geometry(Point)"
+ },
+ {
+  "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___44c63fa1",
+  "status": "FAIL_MISSING",
+  "records": 8659,
+  "geom_type": "geometry(Point)"
+ },
+ {
+  "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___b2b1ff95",
+  "status": "FAIL_MISSING",
+  "records": 810,
+  "geom_type": "geometry(MultiPolygon)"
+ },
+ {
+  "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___69755ca3",
+  "status": "FAIL_MISSING",
+  "records": 810,
+  "geom_type": "geometry(MultiPolygon)"
+ },
+ {
+  "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___14b05f57",
+  "status": "FAIL_MISSING",
+  "records": 779,
+  "geom_type": "geometry(Point)"
+ },
+ {
+  "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___fb079036",
+  "records": 137,
+  "rows": 137,
+  "geom_nonnull": 135,
+  "expected_null_geoms": 0,
+  "geom_type": "geometry(MultiPolygon)",
+  "status": "FAIL_GEOMCOUNT"
+ },
+ {
+  "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___6792eaef",
+  "records": 137,
+  "rows": 137,
+  "geom_nonnull": 135,
+  "expected_null_geoms": 0,
+  "geom_type": "geometry(MultiPolygon)",
+  "status": "FAIL_GEOMCOUNT"
+ },
+ {
+  "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___059b1726",
+  "records": 137,
+  "rows": 137,
+  "geom_nonnull": 137,
+  "expected_null_geoms": 0,
+  "geom_type": "geometry(Point)",
+  "status": "PASS_CATALOG"
+ },
+ {
+  "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___509ed16a",
+  "records": 9,
+  "rows": 9,
+  "geom_nonnull": 9,
+  "expected_null_geoms": 0,
+  "geom_type": "geometry(MultiPolygon)",
+  "status": "PASS_CATALOG"
+ },
+ {
+  "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___ba0e025e",
+  "records": 9,
+  "rows": 9,
+  "geom_nonnull": 9,
+  "expected_null_geoms": 0,
+  "geom_type": "geometry(MultiPolygon)",
+  "status": "PASS_CATALOG"
+ },
+ {
+  "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___56007093",
+  "records": 10,
+  "rows": 10,
+  "geom_nonnull": 10,
+  "expected_null_geoms": 0,
+  "geom_type": "geometry(Point)",
+  "status": "PASS_CATALOG"
+ },
+ {
+  "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___0fd48bd3",
+  "records": 10,
+  "rows": 10,
+  "geom_nonnull": 10,
+  "expected_null_geoms": 0,
+  "geom_type": "geometry(Point)",
+  "status": "PASS_CATALOG"
+ },
+ {
+  "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___8c44e30f",
+  "status": "FAIL_MISSING",
+  "records": 17466,
+  "geom_type": "geometry(Point)"
+ },
+ {
+  "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___85770e9e",
+  "status": "FAIL_MISSING",
+  "records": 17466,
+  "geom_type": "geometry(Point)"
+ },
+ {
+  "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___b1033b4a",
+  "records": 82,
+  "rows": 0,
+  "geom_nonnull": 0,
+  "expected_null_geoms": 0,
+  "geom_type": "geometry(MultiPolygon)",
+  "status": "FAIL_ROWS"
+ },
+ {
+  "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___1e06e8bc",
+  "status": "FAIL_MISSING",
+  "records": 92626,
+  "geom_type": "geometry(MultiLineString)"
+ },
+ {
+  "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___a29a52ee",
+  "status": "FAIL_MISSING",
+  "records": 27256,
+  "geom_type": "geometry(MultiLineString)"
+ },
+ {
+  "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___07baa84a",
+  "status": "FAIL_MISSING",
+  "records": 1862,
+  "geom_type": "geometry(Point)"
+ },
+ {
+  "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___16585efa",
+  "records": 27,
+  "rows": 27,
+  "geom_nonnull": 26,
+  "expected_null_geoms": 0,
+  "geom_type": "geometry(MultiPolygon)",
+  "status": "FAIL_GEOMCOUNT"
+ },
+ {
+  "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___9176afec",
+  "status": "FAIL_MISSING",
+  "records": 463,
+  "geom_type": "geometry(MultiPolygon)"
+ },
+ {
+  "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___c3a115df",
+  "status": "FAIL_MISSING",
+  "records": 463,
+  "geom_type": "geometry(MultiPolygon)"
+ },
+ {
+  "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___32401a5e",
+  "records": 285,
+  "rows": 285,
+  "geom_nonnull": 285,
+  "expected_null_geoms": 0,
+  "geom_type": "geometry(Point)",
+  "status": "PASS_CATALOG"
+ },
+ {
+  "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___0c30df97",
+  "records": 162,
+  "rows": 162,
+  "geom_nonnull": 162,
+  "expected_null_geoms": 0,
+  "geom_type": "geometry(MultiPolygon)",
+  "status": "PASS_CATALOG"
+ },
+ {
+  "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___3722098b",
+  "records": 114,
+  "rows": 114,
+  "geom_nonnull": 114,
+  "expected_null_geoms": 0,
+  "geom_type": "geometry(Point)",
+  "status": "PASS_CATALOG"
+ },
+ {
+  "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___9cc7e2fa",
+  "records": 11,
+  "rows": 11,
+  "geom_nonnull": 11,
+  "expected_null_geoms": 0,
+  "geom_type": "geometry(MultiPolygon)",
+  "status": "PASS_CATALOG"
+ },
+ {
+  "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___d45c0485",
+  "records": 11,
+  "rows": 11,
+  "geom_nonnull": 11,
+  "expected_null_geoms": 0,
+  "geom_type": "geometry(MultiPolygon)",
+  "status": "PASS_CATALOG"
+ },
+ {
+  "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___d73e178f",
+  "records": 7,
+  "rows": 7,
+  "geom_nonnull": 7,
+  "expected_null_geoms": 0,
+  "geom_type": "geometry(Point)",
+  "status": "PASS_CATALOG"
+ },
+ {
+  "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___305dae24",
+  "records": 7,
+  "rows": 7,
+  "geom_nonnull": 7,
+  "expected_null_geoms": 0,
+  "geom_type": "geometry(Point)",
+  "status": "PASS_CATALOG"
+ },
+ {
+  "table": "harvard_u2f_chgis__v6_u5f_time_u5f_cnty_u5f_pts_u5f_u__60ccf4c2",
+  "status": "FAIL_MISSING",
+  "records": 10522,
+  "geom_type": "geometry(Point)"
+ },
+ {
+  "table": "harvard_u2f_chgis__v6_u5f_time_u5f_pref_u5f_pgn_u5f_u__37322b38",
+  "status": "FAIL_MISSING",
+  "records": 3830,
+  "geom_type": "geometry(MultiPolygon)"
+ },
+ {
+  "table": "harvard_u2f_chgis__v6_u5f_time_u5f_pref_u5f_pts_u5f_u__9ea4df50",
+  "status": "FAIL_MISSING",
+  "records": 5226,
+  "geom_type": "geometry(Point)"
+ }
+]

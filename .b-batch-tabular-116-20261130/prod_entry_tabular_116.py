@@ -53,7 +53,7 @@ EXPECTED_CONTRACT_SHA = "a452b8d7275f21ad7f0a5ca99722f3037f7a4f0a020c3317e01e672
 EXPECTED_TABLES = 114
 EXPECTED_ROWS = 257654
 BASELINE = {"cbdb": 78, "harv": 15, "chgis": 3}
-BASELINE_ROWS = {"harv": 44218, "chgis": 3507}
+BASELINE_ROWS = {"harv": 125365, "chgis": 3507}
 FORBIDDEN = "nima_feat_desig"
 
 

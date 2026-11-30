@@ -535,7 +535,8 @@ _in/contract-657.json    657 对象完整合同（2,690,597 B）
 _in/parts-scan.json      470 对象的逐记录部件分布
 _in/cw-count.json        267 个 Polygon 对象的 CW>1 逐记录位置
 _in/degenerate.json      57 条零面积退化环
-_in/loadall.log          全量装载日志（458 行）
+_in/loadall.log          全量装载日志（提交时快照 458 行；该进程在提交后继续运行至 484 行，
+                        旧快照不代表最终状态；且如 §7 所述，其中 OK 行均不可作为装载成功证据）
 _in/failed.txt           18 个失败对象清单
 
 tools/shpdb.py           shapefile 记录读取 + WKT 生成（含 Z/M、多部件）

@@ -25,6 +25,55 @@ shp==dbf  : 702/702 记录数一致
 
 ---
 
+## 一之二、两处更正（本文件已修正，原报告有误）
+
+### ① 层 B 实例的容器 Id
+
+```
+误报 : 53d5fc5d25edaab1e7a4c157ed2d8141fdd25e0e106eee6482eb4de4184860bb
+实际 : 13c7d0d092b23a5d9399e30c8ec87d806ca9c4d64f1805aa2a50e31747b14ff4
+```
+
+**来源**：`53d5fc5d…` 是第一次创建（`--tmpfs /var/lib/postgresql/data`，被 PG18 拒绝后退出）
+那次 `docker run -d` 输出的 Id。随后 `docker rm -f` 重建成功，但那条命令的输出被 `>/dev/null` 吞掉，
+我把前一次的 Id 当成了实际 Id。**该 Id 在 32 上已不存在，任何容器或镜像里都查不到。**
+
+教训：**记录标识符时，取值必须来自「当前实际对象」，不能来自「同一条命令历史里的上一次输出」。**
+
+### ② 编码数字的自洽性（原报告分组表遗漏两个分类）
+
+原报告的分组表里，5 大组内 `NO_C_FIELDS` 与 `ASCII_ONLY` 被并进了"其他"，导致读者无法加总核对。
+完整分摊如下（三项独立计数全部对齐 703）：
+
+```
+5 大组 650 个:
+  big5 386 / gb18030 146 / utf-8 104 / NO_C_FIELDS 7 / ASCII_ONLY 6 / NO_ATTRIBUTES 1
+
+其余 20 组 53 个:
+  utf-8 36 / big5 6 / ASCII_ONLY 5 / gb18030 5 / NO_C_FIELDS 1
+
+合计:
+  big5          392
+  gb18030       151
+  utf-8         140
+  ASCII_ONLY     11
+  NO_C_FIELDS     8
+  NO_ATTRIBUTES   1
+  ─────────────────
+  总和          703   == 703 == 703
+```
+
+**namespace 数 25，对象数合计 703，无遗漏无重复。**
+
+口径说明（与 lead 的核算差异）：
+```
+lead 算 M7WEFY 66 个 shapefile，本文件报 67
+差 1 = 该组的 shapefile_partial_no_dbf 对象（本盒按 703 口径统计，
+       因为它占用一个候选名额，也与 mapping proposed_objects 的 703 一致）
+```
+
+---
+
 ## 二、读取结果（全部从源字节读，不从 mapping 推断）
 
 ### 几何类型分布
@@ -145,12 +194,81 @@ DVN/ZZKZ6U   61 对象: gb18030 28 / utf-8 22 / big5 8   ← 真实混合
 
 ---
 
+## 三之二、STRONG 组的语义抽样验证
+
+`STRONG` 的判据是 `clean_rate` 差距 >= 0.10，这是对整个字段流的统计性质，
+**不是对单个字符串的证明**：错误码表也可能把大部分输出落在汉字区，却造出词典里没有的名字。
+
+所以对 `STRONG` 组按编码抽样，打印解出的原文（抽样确定性：按表名排序取前 10）。
+
+### big5（STRONG 386 个，抽 10）
+
+```
+f___003e5d67  H_UNICODE_  大理 / 吐蕃諸部 / 黑汗 / 于闐 / 西州回鵠
+f___0048c33c  H_UNICODE_  富順監 ; H_CHINPROV 梓州路 ; H_UNICODE_ 梓州 / 遂州
+f___00a0ccea  H_UNICODE_  湖廣行省 ; H_SUP_CHPV 元代 ; H_CHINPROV 湖廣
+f___02b6937a  H_UNICODE_  朵豁剌惕 ; H_SUP_CHPV 明代
+f___0440c906  H_UNICODE_  荊門州 ; H_CHINPROV 河南 ; H_CHIN_DPR 荊門 ; 南陽府
+f___049f57cf  H_UNICODE_  濟南王部 ; H_CHINPROV 嶺北 ; H_CHINCIR 濟南 ; 稱海宣慰使司
+f___0511b571  CHARACTER_ 辛集市 ; H_UNICODE_ 朿鹿 ; H_CHINPROV 河北東路 ; H_CHIN_PRF 深州
+f___05ac3c65  CHARACTER_ 昌平縣 ; CAPITAL_CH 昌平鎮 ; H_CHINPROV 河北
+f___05aecda5  CHARACTER_ 拉撒市 ; H_UNICODE_ 吐蕃諸部 ; CHINP090PV 西藏 ; P90PRFCHIN 拉薩
+```
+
+**全部是真实历史地名/政区名/朝代名。** 含元代的"稱海宣慰使司"、"濟南王部"等专有名词。
+
+### gb18030（STRONG 112 个，抽 10）
+
+```
+f___000f0f89  CNTY_CH 崇明县 / 上海市宝山区 / 嘉定县 / 川沙县 / 上海市杨浦区
+f___011afb6c  NAME_CH 福建经略使 ; NAME_FT 福建經略使 ; PRES_LOC 福建省福州市老城 ; COMPILER 张修桂
+f___01a125d0  NAME_CH 盐城县 ; NAME_FT 鹽城縣 ; PRES_LOC 江苏盐城市治 ; LEV1_CH 江苏
+f___08625ecf  NAME_CH 西藏 ; DYN_CH 清朝 ; GEOCOMPER 傅林祥/余慰 ; CHECKER 邹逸麟
+f___0c812c68  NAME_CH 直隶 ; NAME_FT 直隸 ; PRES_LOC 北京市区 ; TYPE_CH 省
+f___0da6d536  CNTY_CH 林县 / 安阳县 / 南乐县 / 台前县
+f___0fceea1f  NAME_CH 裴子岩镇 ; NAME_FT 裴子巖鎮 ; TYPE_CH 村镇 ; LEN1_CH 直隶
+f___1319d24e  NAME_CH 义兴郡 ; NAME_FT 義興郡 ; TYPE_CH 郡 ; COMPILER 邹逸麟
+```
+
+**全部真实，且含简繁对照字段 `NAME_CH` / `NAME_FT`：**
+
+```
+盐城县  / 鹽城縣       ← 同一 entity，简体与繁体，两者都是真词
+直隶    / 直隸
+义兴郡  / 義興郡
+裴子岩镇 / 裴子巖鎮
+```
+
+**这是最有力的交叉验证**：一个错误码表不可能同时让简体字段和繁体字段都解出成对的真词。
+
+### 抽样中发现的一个真实边界（不是判定错误）
+
+```
+f___05959c2b  NAME_RUS  鍊麧錪 / 秜罾鵰-飹錵 ...
+f___07baa84a  FULL_NAME Xil黨ua Shan / L黡ao Zui / Dongl黨ua Shan ...
+f___08dbddc7  NAME       Hs黡n-chia-t'a / K'o-ch'黙n
+```
+
+**这些字段本身不是中文**：`NAME_RUS` 是俄文，`FULL_NAME`/`NAME` 是威妥玛拼音（Wade-Giles 罗马化）。
+它们在**任何**中文码表下都不该解出汉字，解出乱码是正确行为。
+
+**影响**：`clean_rate` 把这些非中文字段计入了分母，会**低估**正确码表的 clean_rate。
+由于 `big5` 与 `gb18030` 承受同样的低估，比较仍然有效 —— 但绝对 clean_rate 数值偏低是正常的。
+
+---
+
 ## 四、最大可行批次
 
 ```
-可申请授权（A 层）: 702 表 / 1,503,265 行
-技术缺陷（B 层）  :   1（缺 .dbf）
+技术读取与几何类型已验证（A 层）: 702 表 / 1,503,265 行
+技术缺陷（B 层）                :   1（缺 .dbf）
+CRS 标注授权                    : 待申请（702/702 crs_resolution_approved=false，srid 全 null）
 ```
+
+**表述纪律**：`crs_resolution_approved` 全为 false、`srid` 全为 null，
+所以**不能说"可申请授权的对象数 = 702"**。
+准确说法是：**技术读取与几何类型已验证 702 个；CRS 标注授权待申请。**
+技术可行 ≠ 已获授权。
 
 按几何类型分组（A 层 702）：
 
@@ -217,7 +335,7 @@ INSERT ... ST_GeomFromText('POLYGON((0 0,1 0,1 1,0 0))') ...
 ```
 容器名  : xrg-iso-spatial-pg
 镜像    : pg32b-full:18-pgdg   与生产同镜像族
-容器Id  : 53d5fc5d25edaab1e7a4c157ed2d8141fdd25e0e106eee6482eb4de4184860bb
+容器Id  : 13c7d0d092b23a5d9399e30c8ec87d806ca9c4d64f1805aa2a50e31747b14ff4
 端口    : 127.0.0.1:5443->5432   （只绑 127.0.0.1，不暴露局域网）
 数据    : --tmpfs /var/lib/postgresql size=6g   （全新空实例，不挂生产 volume）
 PostGIS : 3.6.4  （与生产完全一致）
@@ -305,13 +423,20 @@ mapping : source=11, observed=PointZ, proposal=geometry(PointZ)   全部一致
 **原因**：702 个对象 / 1,503,265 行，本盒 120 分钟时间盒内无法既装载又完成全量回读验证。
 **按"装错了比不装更糟"的原则，选择不装。**
 
-**因此「可申请生产授权」的准确表述是：**
+**准确的完成度表述（不夸大）：**
 ```
-技术读取          : 已验证（702/702）
-几何类型可行性    : 已验证（层 B，同镜像 PostGIS 3.6.4）
-属性编码判定      : 已验证（638 DECISIVE/STRONG，38 WEAK，7 UNCERTAIN）
-属性装载 + 回读   : 未验证
+技术读取            : 已验证 702/702
+几何类型可行性      : 已验证（层 B，同镜像 PostGIS 3.6.4）
+属性编码判定        : 已验证 638 DECISIVE/STRONG，38 WEAK，7 UNCERTAIN
+                      并已对 STRONG 组按编码抽样人工可读验证（big5 10 个 / gb18030 10 个，
+                      解出的均为真实历史地名，且含简繁对照真词）
+属性装载            : 未验证
+全量回读            : 未验证
+706 个对象的 WKT 生成 : 未执行
 ```
+
+**因此不能称"可申请生产授权"**，只能说：
+**技术读取与几何类型已验证，属性装载未验证，CRS 标注授权待申请。**
 
 ---
 
@@ -344,6 +469,16 @@ mapping : source=11, observed=PointZ, proposal=geometry(PointZ)   全部一致
 ```
 
 **前两次失败的共同点：判据是"看起来对"，不是"结构上只能是对"。**
+
+### 本盒第三次同类形状：形式通过 ≠ 事实成立
+
+```
+27 表盒: numfmt-all.py 检查了源而非 payload   → 验证器验证对象 != 交付物
+本盒    : clean_rate 高 ≠ 解出的字是对的       → 判据成立 ≠ 数据原意
+本盒    : 容器 Id 取自命令历史而非当前对象      → 记录值 != 实际对象
+```
+
+三者同构：**某个检查/某个值看起来对，但通过/取值本身不能代表我们想要的那个事实。**
 
 ### 输入证据不可全信（本盒第 4、5 例）
 

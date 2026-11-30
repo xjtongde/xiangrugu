@@ -1,0 +1,677 @@
+[
+ {
+  "name": "china_chron_xls_u5f_3b64_7ed45e0b",
+  "sid": "3b647f274deb76c46a3cc5655b0c25b5eccf94d2a8f5ecffaa91caa4b07cc7c7",
+  "carrier": "xls",
+  "chain": "chgis-v6/China_Periods_ReignDates.zip!china_chron/china_chron.xls",
+  "sheets": [
+   "Nian_hao_strip3"
+  ],
+  "sheet": "Nian_hao_strip3",
+  "n_ws": 1,
+  "rows": 677,
+  "cols": 20,
+  "bytes": 231424,
+  "sha": "11c07a694dc8a038184b125cdc729674f8830ac53d4392d48db783b88c6af5f2"
+ },
+ {
+  "name": "china_chron_fields_xls_d2e20aa4_fd87fc89",
+  "sid": "d2e20aa4d8f328a69e9f504435b0b0855c5accaecdb89eda8d6b08fe4600e28d",
+  "carrier": "xls",
+  "chain": "chgis-v6/China_Periods_ReignDates.zip!china_chron/china_chron_fields.xls",
+  "sheets": [
+   "Sheet1"
+  ],
+  "sheet": "Sheet1",
+  "n_ws": 1,
+  "rows": 20,
+  "cols": 2,
+  "bytes": 16384,
+  "sha": "00a3a60b375d9acf287192d56469c2fc13333cc80ceb160022a45ea25f3c6406"
+ },
+ {
+  "name": "majorchinaperiods_lex_2015_12_21_ods_a1f4c030_d302b588",
+  "sid": "a1f4c030827f2f5bfbe485cc82ef36ea20dc39c4c9ab008d3cccf6fa34bbba55",
+  "carrier": "ods",
+  "chain": "chgis-v6/China_Periods_ReignDates.zip!MajorChinaPeriods_Lex_2015-12-21.ods",
+  "sheets": [
+   "Sheet1"
+  ],
+  "sheet": "Sheet1",
+  "n_ws": 1,
+  "rows": 52,
+  "cols": 13,
+  "bytes": 58461,
+  "sha": "98236dffa26794e9052008b7f78038736b87d0f3a8ed8b66fda2dfc6a444e3ce"
+ },
+ {
+  "name": "tib19pdb_orig_xls_u5f_7f99_c8e24baa",
+  "sid": "7f99130bac77a3ee3bf716c53bde20295b3dcf26f5e9a2238dda94e7c1168260",
+  "carrier": "xls",
+  "chain": "harvard-full/doi_10_7910/DVN/ELTD3L/RAS_1900_pdb2_gis.ZIP!Tib19pdb_orig.xls",
+  "sheets": [
+   "Tib19pdb_orig"
+  ],
+  "sheet": "Tib19pdb_orig",
+  "n_ws": 1,
+  "rows": 555,
+  "cols": 20,
+  "bytes": 187392,
+  "sha": "9cad43b916c7760ab85cecfb1ea04fd75893a4519de0fc712b44f5354a75ba10"
+ },
+ {
+  "name": "u5f_1999_gb_pop_uce_xls_u5f_002a_a3451e8d",
+  "sid": "002a5450e46fbc149d7132cf4d5673598cbcbea02df71f5ffa2df9098a335ebb",
+  "carrier": "xls",
+  "chain": "harvard-full/doi_10_7910/DVN/EOH3FV/1999_gb_pop_uce.xls",
+  "sheets": [
+   "adm3"
+  ],
+  "sheet": "adm3",
+  "n_ws": 1,
+  "rows": 2360,
+  "cols": 6,
+  "bytes": 299008,
+  "sha": "1370d6ca93518598618119e33a118d287dbcc2f6003c993b69d89fdb70072aba"
+ },
+ {
+  "name": "chgis_tmpl_28apr_xls_e255f902_fa4c1c4d",
+  "sid": "e255f90283c293bd1b3f6cf3c2f31cebbd003ebf9d5504bed47dd8d4b0770560",
+  "carrier": "xls",
+  "chain": "harvard-full/doi_10_7910/DVN/HIMIVE/V3_Data_Archive.zip!shapefiles/chgis_tmpl_pts_utf.ZIP/CHGIS_TMPL_28apr.xls",
+  "sheets": [
+   "temples_mainA_21aprJOIN"
+  ],
+  "sheet": "temples_mainA_21aprJOIN",
+  "n_ws": 1,
+  "rows": 2407,
+  "cols": 23,
+  "bytes": 989184,
+  "sha": "c40743ac9c9775217be33b2890a9266ea48bc93c1efccd5c2ca66648f40c1c0e"
+ },
+ {
+  "name": "v3_ts_cnty_pts_gb_txt_d2cda36a_6e6d7b4b",
+  "sid": "d2cda36a40ee5fe97bd4feb45c3f231793192b06ec4831d705ad5e734b662f2a",
+  "carrier": "txt",
+  "chain": "harvard-full/doi_10_7910/DVN/HIMIVE/V3_Data_Archive.zip!shapefiles/v3_time_cnty_pts_gb.ZIP/v3_ts_cnty_pts_gb.txt",
+  "sheets": [
+   "TABLE"
+  ],
+  "sheet": "TABLE",
+  "n_ws": 1,
+  "rows": 2812,
+  "cols": 24,
+  "bytes": 545203,
+  "sha": "1a1818217af41f94c0701c14b54594f7d74efbb25e699a0cc65520c13d4b9221"
+ },
+ {
+  "name": "v3_ts_cnty_pts_utf_txt_a829f952_7b3cf198",
+  "sid": "a829f952793c00d75a4e90d1432846d6664cfd016dab61012da5518cd38d7efa",
+  "carrier": "txt",
+  "chain": "harvard-full/doi_10_7910/DVN/HIMIVE/V3_Data_Archive.zip!shapefiles/v3_time_cnty_pts_utf.ZIP/v3_ts_cnty_pts_utf.txt",
+  "sheets": [
+   "TABLE"
+  ],
+  "sheet": "TABLE",
+  "n_ws": 1,
+  "rows": 2812,
+  "cols": 24,
+  "bytes": 616621,
+  "sha": "e7b3ad6b304ef2d17dc4de8164c5e3011e20e1a2a450babe1b715fbadf090aac"
+ },
+ {
+  "name": "v3_ts_cnty_pts_gb_txt_e83184bd_d99ed2ae",
+  "sid": "e83184bdc8b887a2d8faa01d4cde593f6fca64311db6dcf6b24cd8b95e56c215",
+  "carrier": "txt",
+  "chain": "harvard-full/doi_10_7910/DVN/HIMIVE/V3_Data_Archive.zip!mapinfo/v3_time_cnty_pts_PRC.ZIP/v3_ts_cnty_pts_gb.txt",
+  "sheets": [
+   "TABLE"
+  ],
+  "sheet": "TABLE",
+  "n_ws": 1,
+  "rows": 2812,
+  "cols": 24,
+  "bytes": 545203,
+  "sha": "1a1818217af41f94c0701c14b54594f7d74efbb25e699a0cc65520c13d4b9221"
+ },
+ {
+  "name": "v3_ts_cnty_pts_gb_txt_bb69bcad_33aec8fe",
+  "sid": "bb69bcad5282bc2a67b851b978cab242db2bac88806e50834ed8ba25fe6c37dd",
+  "carrier": "txt",
+  "chain": "harvard-full/doi_10_7910/DVN/HIMIVE/V3_Data_Archive.zip!mapinfo/v3_time_cnty_pts_USA.ZIP/v3_ts_cnty_pts_gb.txt",
+  "sheets": [
+   "TABLE"
+  ],
+  "sheet": "TABLE",
+  "n_ws": 1,
+  "rows": 2812,
+  "cols": 24,
+  "bytes": 545203,
+  "sha": "1a1818217af41f94c0701c14b54594f7d74efbb25e699a0cc65520c13d4b9221"
+ },
+ {
+  "name": "ngia_dsg_codes_2017_03_15_ods_b18efa3f_6bd60cdd",
+  "sid": "b18efa3f6e8847d6f77bd853481a54597122e1bc0a97f6a332e9856bf08fab59",
+  "carrier": "ods",
+  "chain": "harvard-full/doi_10_7910/DVN/I4UIKV/ngia_dsg_codes_2017-03-15.zip!ngia_dsg_codes_2017-03-15.ods",
+  "sheets": [
+   "ngia_dsg_codes_2017-03-15"
+  ],
+  "sheet": "ngia_dsg_codes_2017-03-15",
+  "n_ws": 1,
+  "rows": 631,
+  "cols": 5,
+  "bytes": 46334,
+  "sha": "aa29f122b8a81ee01fc85f6558d3ac99e9da4a81cf8f63aedc937f3282e63cfe"
+ },
+ {
+  "name": "nima_feat_desig_txt_b283b7f1_16d6ab6c",
+  "sid": "b283b7f14f1593f4c91c6f62e9ff8c2fa2eeaf34660a0a405da53a9531a9cc1b",
+  "carrier": "txt",
+  "chain": "harvard-full/doi_10_7910/DVN/I4UIKV/nima_feat_desig_apr02.zip!nima_feat_desig.txt",
+  "sheets": [
+   "TABLE"
+  ],
+  "sheet": "TABLE",
+  "n_ws": 1,
+  "rows": 641,
+  "cols": 3,
+  "bytes": 12742,
+  "sha": "061650a507e3e1c6ab62e1bd2d871eec5a29dd0a700669059e03d3baf4bdb8cd"
+ },
+ {
+  "name": "manshu_index_stanford_links_ods_eadb680d_870a6cfb",
+  "sid": "eadb680d46fffcd06384ec657f82f05c5bf84ca068dcef24a88a12bf534bab8d",
+  "carrier": "ods",
+  "chain": "harvard-full/doi_10_7910/DVN/M7WEFY/Manshu_200K_index_SHP.zip!Manshu_Index_Stanford_links.ods",
+  "sheets": [
+   "Sheet1"
+  ],
+  "sheet": "Sheet1",
+  "n_ws": 1,
+  "rows": 60,
+  "cols": 10,
+  "bytes": 87626,
+  "sha": "30d483d810aa63fea773e299911d03ea5654687a4bd089be2087f0ff40522f6a"
+ },
+ {
+  "name": "manshu_index_stanford_links_xlsx_u5f_550f_f3865b75",
+  "sid": "550f1ae795009759c91d77f2b925a90b1cb26860acc2ac78001eb8d7b0364606",
+  "carrier": "xlsx",
+  "chain": "harvard-full/doi_10_7910/DVN/M7WEFY/Manshu_200K_index_SHP.zip!Manshu_Index_Stanford_links.xlsx",
+  "sheets": [
+   "Sheet1"
+  ],
+  "sheet": "Sheet1",
+  "n_ws": 1,
+  "rows": 60,
+  "cols": 10,
+  "bytes": 14048,
+  "sha": "4501179ae4e9ad09ccd025b45df6b1135f9bc914791c9151593adfebe61af868"
+ },
+ {
+  "name": "chgis_tmpl_28apr_xls_u5f_836b_da661361",
+  "sid": "836bbf238001ecff3e45068388a99a30883351c71ee7116195a155825f4fb51d",
+  "carrier": "xls",
+  "chain": "harvard-full/doi_10_7910/DVN/PDGOZ0/V4_Data_Archive.zip!KML/CHGIS_v4_buddhist_KML.zip/CHGIS_TMPL_28apr.xls",
+  "sheets": [
+   "temples_mainA_21aprJOIN"
+  ],
+  "sheet": "temples_mainA_21aprJOIN",
+  "n_ws": 1,
+  "rows": 2407,
+  "cols": 23,
+  "bytes": 989184,
+  "sha": "27db25a5684161882a86d021f17bd80ee4a132990c975583bb8e34422a3c5062"
+ },
+ {
+  "name": "gazetteers_beta_xls_u5f_2073_076c1d8a",
+  "sid": "20731790d3d62d69a65376501b196f6cd3c2afd245228e29480ee1f13b3cd9dd",
+  "carrier": "xls",
+  "chain": "harvard-full/doi_10_7910/DVN/PDGOZ0/V4_Data_Archive.zip!KML/ChinaW_KML_utf.zip/Gazetteers.Beta.xls",
+  "sheets": [
+   "TEMP1"
+  ],
+  "sheet": "TEMP1",
+  "n_ws": 1,
+  "rows": 962,
+  "cols": 10,
+  "bytes": 233472,
+  "sha": "bbf2d21cf0e714238ae40c06a8e24c79e618efb791ebe99873fa17b5f505b36f"
+ },
+ {
+  "name": "chinaw_master_beta_xls_u5f_1f56_f9b85183",
+  "sid": "1f568409ff6c8104e479fcb053119dad8d13fc82419b9690a3bf872b06c5e281",
+  "carrier": "xls",
+  "chain": "harvard-full/doi_10_7910/DVN/PDGOZ0/V4_Data_Archive.zip!KML/ChinaW_KML_utf.zip/ChinaW.Master.Beta.xls",
+  "sheets": [
+   "ChinaW"
+  ],
+  "sheet": "ChinaW",
+  "n_ws": 1,
+  "rows": 2403,
+  "cols": 159,
+  "bytes": 4828160,
+  "sha": "d1ff9ecb736282af37b371c1d93c0e088c2a3b27ec46d8c93f29828fe65fd656"
+ },
+ {
+  "name": "minggarrisonssheet_29jan08_xls_u5f_0e26_6517db9f",
+  "sid": "0e2674e128b8f4529373e267c69c32edae6398384391dcae108a8c84cb25ac99",
+  "carrier": "xls",
+  "chain": "harvard-full/doi_10_7910/DVN/PDGOZ0/V4_Data_Archive.zip!KML/ming_garrisons_KML.zip/MingGarrisonsSheet_29jan08.xls",
+  "sheets": [
+   "Sheet1"
+  ],
+  "sheet": "Sheet1",
+  "n_ws": 1,
+  "rows": 772,
+  "cols": 14,
+  "bytes": 291840,
+  "sha": "740b18d3af1146b7900668921d0dc80bad9e1ee81f12b0a9e32fd611438722e9"
+ },
+ {
+  "name": "minggarrisonssheet_29jan08_xls_u5f_04e2_564b329b",
+  "sid": "04e26d04ac121010c54af241861505e5ec611e4e6fa0e3e9b50afc54cbe4622c",
+  "carrier": "xls",
+  "chain": "harvard-full/doi_10_7910/DVN/PDGOZ0/V4_Data_Archive.zip!KML/ming_garrisons_KML.zip/MingGarrisonsSheet_29jan08.xls",
+  "sheets": [
+   "Sheet2"
+  ],
+  "sheet": "Sheet2",
+  "n_ws": 1,
+  "rows": 375,
+  "cols": 11,
+  "bytes": 291840,
+  "sha": "740b18d3af1146b7900668921d0dc80bad9e1ee81f12b0a9e32fd611438722e9"
+ },
+ {
+  "name": "v4_1911_twn_pts_txt_u5f_657b_39e8ffc5",
+  "sid": "657b57ae998801e0f233cfe8778d7742f7737cbf10c22aa81f62c434c32e8918",
+  "carrier": "txt",
+  "chain": "harvard-full/doi_10_7910/DVN/PDGOZ0/V4_Data_Archive.zip!mapinfo/v4_1911_twn_pts_prc.zip/v4_1911_twn_pts.txt",
+  "sheets": [
+   "TABLE"
+  ],
+  "sheet": "TABLE",
+  "n_ws": 1,
+  "rows": 38599,
+  "cols": 29,
+  "bytes": 9382447,
+  "sha": "befadcfc0bc48452c1b4af4aabce1a3bb04a212ac5cb137c1fe93bfaa3505d7c"
+ },
+ {
+  "name": "v4_1911_twn_pts_txt_a3000e9e_fc50b772",
+  "sid": "a3000e9e54ea82a62d609ec63365d5973d6249b12f6227b95dd55d5f44f44f68",
+  "carrier": "txt",
+  "chain": "harvard-full/doi_10_7910/DVN/PDGOZ0/V4_Data_Archive.zip!mapinfo/v4_1911_twn_pts_usa.zip/v4_1911_twn_pts.txt",
+  "sheets": [
+   "TABLE"
+  ],
+  "sheet": "TABLE",
+  "n_ws": 1,
+  "rows": 38599,
+  "cols": 29,
+  "bytes": 9382447,
+  "sha": "befadcfc0bc48452c1b4af4aabce1a3bb04a212ac5cb137c1fe93bfaa3505d7c"
+ },
+ {
+  "name": "v4_time_cnty_pts_txt_u5f_8096_ecca25ba",
+  "sid": "809664c9e6473ecb6ea114daab06b35b764055523c1ab802c88f8e30f1d3c670",
+  "carrier": "txt",
+  "chain": "harvard-full/doi_10_7910/DVN/PDGOZ0/V4_Data_Archive.zip!mapinfo/v4_time_cnty_pts_prc.zip/v4_time_cnty_pts.txt",
+  "sheets": [
+   "TABLE"
+  ],
+  "sheet": "TABLE",
+  "n_ws": 1,
+  "rows": 5004,
+  "cols": 23,
+  "bytes": 943749,
+  "sha": "bf8ad9fb4fb3dc39ff343fd1e20981a7332fe383017b5b341263e38897d6a715"
+ },
+ {
+  "name": "v4_time_cnty_pts_txt_u5f_3188_e8e4e1ab",
+  "sid": "31882cfa876c0ce4d2c89e008e60496226fd340509b28f28b8ccf93dbd233557",
+  "carrier": "txt",
+  "chain": "harvard-full/doi_10_7910/DVN/PDGOZ0/V4_Data_Archive.zip!mapinfo/v4_time_cnty_pts_usa.zip/v4_time_cnty_pts.txt",
+  "sheets": [
+   "TABLE"
+  ],
+  "sheet": "TABLE",
+  "n_ws": 1,
+  "rows": 5004,
+  "cols": 23,
+  "bytes": 943749,
+  "sha": "bf8ad9fb4fb3dc39ff343fd1e20981a7332fe383017b5b341263e38897d6a715"
+ },
+ {
+  "name": "v4_data_dictionary_xlsx_dd751b18_325ff1b7",
+  "sid": "dd751b1846190430bc5da13c207544a69d87d5aa59832b733f25aa80e4963b9d",
+  "carrier": "xlsx",
+  "chain": "harvard-full/doi_10_7910/DVN/PDGOZ0/V4_Data_Archive.zip!metadata/v4_data_dictionary.xlsx",
+  "sheets": [
+   "v4_data_dictionary"
+  ],
+  "sheet": "v4_data_dictionary",
+  "n_ws": 1,
+  "rows": 64,
+  "cols": 3,
+  "bytes": 11248,
+  "sha": "04c602c6b075206cb1a34c26e1d3df784b34062aead6e4487caf36c1554a3ad0"
+ },
+ {
+  "name": "v4_feature_types_xlsx_u5f_8d81_a853be95",
+  "sid": "8d8170330f7557221a89f2942dee2aa719c38c83757e4da10de23af08c2018ca",
+  "carrier": "xlsx",
+  "chain": "harvard-full/doi_10_7910/DVN/PDGOZ0/V4_Data_Archive.zip!metadata/v4_feature_types.xlsx",
+  "sheets": [
+   "v4_feature_types"
+  ],
+  "sheet": "v4_feature_types",
+  "n_ws": 1,
+  "rows": 62,
+  "cols": 8,
+  "bytes": 12822,
+  "sha": "bcb4e71203d6d6740d6715d7be320c7293a6635dfbeee746cb1f865fc93c3201"
+ },
+ {
+  "name": "xtra_change_types_xlsx_u5f_7fad_086fafbf",
+  "sid": "7fad5dd3beed466d4ec9cd1d2f43a05f71e358ff94511b55652018c9dfa0b74d",
+  "carrier": "xlsx",
+  "chain": "harvard-full/doi_10_7910/DVN/PDGOZ0/V4_Data_Archive.zip!metadata/xtra_change_types.xlsx",
+  "sheets": [
+   "xtra_change_types"
+  ],
+  "sheet": "xtra_change_types",
+  "n_ws": 1,
+  "rows": 25,
+  "cols": 3,
+  "bytes": 9490,
+  "sha": "c1b558363253512588ae97a6a380e6a1b1b4121ce9bb2541b06c865239334845"
+ },
+ {
+  "name": "xtra_contributors_xlsx_u5f_9756_16d8f600",
+  "sid": "9756ab0ba20d69ec0d545207ed1872281c4ae0af4a1ac99f4e7a1dd202b56a2e",
+  "carrier": "xlsx",
+  "chain": "harvard-full/doi_10_7910/DVN/PDGOZ0/V4_Data_Archive.zip!metadata/xtra_contributors.xlsx",
+  "sheets": [
+   "xtra_contributors"
+  ],
+  "sheet": "xtra_contributors",
+  "n_ws": 1,
+  "rows": 5,
+  "cols": 3,
+  "bytes": 8860,
+  "sha": "02de48eaa8b732432dbb6cd7b4eafaac06a3aaa088fc23df831db50dbfbbcef9"
+ },
+ {
+  "name": "xtra_date_rules_xlsx_df2b9f5f_71d63aa1",
+  "sid": "df2b9f5fb40d82f45abca8f74d5a3d7d69ce658ce12fae089cd50ad45a659725",
+  "carrier": "xlsx",
+  "chain": "harvard-full/doi_10_7910/DVN/PDGOZ0/V4_Data_Archive.zip!metadata/xtra_date_rules.xlsx",
+  "sheets": [
+   "xtra_date_rules"
+  ],
+  "sheet": "xtra_date_rules",
+  "n_ws": 1,
+  "rows": 7,
+  "cols": 3,
+  "bytes": 9023,
+  "sha": "b30272d97fc34860d8dca9527eca0581ad8e69f56dfd64246b4f7c9fd7f3d04b"
+ },
+ {
+  "name": "xtra_geo_source_xlsx_e9c83d99_9d82ba50",
+  "sid": "e9c83d9916ec696ce1afc776638a2328103a4ec370af0a555c4452f3730edb72",
+  "carrier": "xlsx",
+  "chain": "harvard-full/doi_10_7910/DVN/PDGOZ0/V4_Data_Archive.zip!metadata/xtra_geo_source.xlsx",
+  "sheets": [
+   "xtra_geo_source"
+  ],
+  "sheet": "xtra_geo_source",
+  "n_ws": 1,
+  "rows": 6,
+  "cols": 3,
+  "bytes": 9013,
+  "sha": "482d2ea53f3f2c195bead96e7d3f00868b468afaec808456e0e81cd95161f07d"
+ },
+ {
+  "name": "chinawbeta_field_definitions_txt_d5ee0bcc_6dbbb1e6",
+  "sid": "d5ee0bccadcc9ba949b83d744ee89cbd3801f25d95bddd6afaff5cbe71fb9400",
+  "carrier": "txt",
+  "chain": "harvard-full/doi_10_7910/DVN/PDGOZ0/V4_Data_Archive.zip!shapefiles/ChinaW_pts_gbk.zip/ChinaWBeta.Field.Definitions.txt",
+  "sheets": [
+   "TABLE"
+  ],
+  "sheet": "TABLE",
+  "n_ws": 1,
+  "rows": 159,
+  "cols": 7,
+  "bytes": 17580,
+  "sha": "240115892831a600d4f5db9a8f5806411d21228067eb7e60544317f6c586b8a3"
+ },
+ {
+  "name": "gazetteers_beta_xls_e7fa12d4_0ca5938f",
+  "sid": "e7fa12d47708d2c9ed892bd828963972a9c9ddb43d200e7f89fc6867dce8dc44",
+  "carrier": "xls",
+  "chain": "harvard-full/doi_10_7910/DVN/PDGOZ0/V4_Data_Archive.zip!shapefiles/ChinaW_pts_gbk.zip/Gazetteers.Beta.xls",
+  "sheets": [
+   "TEMP1"
+  ],
+  "sheet": "TEMP1",
+  "n_ws": 1,
+  "rows": 962,
+  "cols": 10,
+  "bytes": 233472,
+  "sha": "bbf2d21cf0e714238ae40c06a8e24c79e618efb791ebe99873fa17b5f505b36f"
+ },
+ {
+  "name": "chinaw_master_beta_csv_u5f_71ba_28e7e301",
+  "sid": "71badd4dd45c7a2f73aafcecbd9fdbb7bfad713898d969590c5569e1fbbfc605",
+  "carrier": "csv",
+  "chain": "harvard-full/doi_10_7910/DVN/PDGOZ0/V4_Data_Archive.zip!shapefiles/ChinaW_pts_gbk.zip/ChinaW.Master.Beta.csv",
+  "sheets": [
+   "TABLE"
+  ],
+  "sheet": "TABLE",
+  "n_ws": 1,
+  "rows": 2403,
+  "cols": 159,
+  "bytes": 1216908,
+  "sha": "a8ebb6df603f01d33db4decebdfbc829a034abc2232b0022e219532569bdf6db"
+ },
+ {
+  "name": "chinaw_master_beta_xls_u5f_7de2_46688493",
+  "sid": "7de20acea66b80f3468b0184e5dbe32099236a85308a9324358f61693b60e300",
+  "carrier": "xls",
+  "chain": "harvard-full/doi_10_7910/DVN/PDGOZ0/V4_Data_Archive.zip!shapefiles/ChinaW_pts_gbk.zip/ChinaW.Master.Beta.xls",
+  "sheets": [
+   "ChinaW"
+  ],
+  "sheet": "ChinaW",
+  "n_ws": 1,
+  "rows": 2403,
+  "cols": 159,
+  "bytes": 4828160,
+  "sha": "d1ff9ecb736282af37b371c1d93c0e088c2a3b27ec46d8c93f29828fe65fd656"
+ },
+ {
+  "name": "v4_1911_twn_pts_gbk_txt_u5f_2927_f1d47118",
+  "sid": "2927aa79fdf8666a24ce941b63f44181c41f6c93408e74e0b259ed9cc3e6f4ab",
+  "carrier": "txt",
+  "chain": "harvard-full/doi_10_7910/DVN/PDGOZ0/V4_Data_Archive.zip!shapefiles/v4_1911_twn_pts_gbk.zip/v4_1911_twn_pts_gbk.txt",
+  "sheets": [
+   "TABLE"
+  ],
+  "sheet": "TABLE",
+  "n_ws": 1,
+  "rows": 38599,
+  "cols": 30,
+  "bytes": 9602946,
+  "sha": "29e15b949e474bff6bf0eed52d5c60ab93483673ad86e342322f834ff9e66648"
+ },
+ {
+  "name": "chgis_tmpl_28apr_xls_u5f_0603_7779403f",
+  "sid": "060365564d51511721483985745652576b4c6526dd13ab4ced4b9a6d3ef51d9c",
+  "carrier": "xls",
+  "chain": "harvard-full/doi_10_7910/DVN/PDGOZ0/V4_Data_Archive.zip!shapefiles/v4_buddhist_pts_utf.zip/CHGIS_TMPL_28apr.xls",
+  "sheets": [
+   "temples_mainA_21aprJOIN"
+  ],
+  "sheet": "temples_mainA_21aprJOIN",
+  "n_ws": 1,
+  "rows": 2407,
+  "cols": 23,
+  "bytes": 989184,
+  "sha": "27db25a5684161882a86d021f17bd80ee4a132990c975583bb8e34422a3c5062"
+ },
+ {
+  "name": "v4_time_cnty_pts_gbk_txt_dda42ad6_9b27ac84",
+  "sid": "dda42ad6cd591889b7a4f37476eca5cffd2c36307622c11fdef0c29121057144",
+  "carrier": "txt",
+  "chain": "harvard-full/doi_10_7910/DVN/PDGOZ0/V4_Data_Archive.zip!shapefiles/v4_time_cnty_pts_gbk.zip/v4_time_cnty_pts_gbk.txt",
+  "sheets": [
+   "TABLE"
+  ],
+  "sheet": "TABLE",
+  "n_ws": 1,
+  "rows": 4891,
+  "cols": 25,
+  "bytes": 958933,
+  "sha": "af156413fa0fd066bbc33bc50393a19b3a200bf2dc7d12a258102770d239c7a9"
+ },
+ {
+  "name": "v4_time_cnty_pts_utf_txt_u5f_75a6_f52848b7",
+  "sid": "75a6ff3c02c6a3fb95e82062bc22addf3bacccaa63a34afedaa89761f600431c",
+  "carrier": "txt",
+  "chain": "harvard-full/doi_10_7910/DVN/PDGOZ0/V4_Data_Archive.zip!shapefiles/v4_time_cnty_pts_utf.zip/v4_time_cnty_pts_utf.txt",
+  "sheets": [
+   "TABLE"
+  ],
+  "sheet": "TABLE",
+  "n_ws": 1,
+  "rows": 4891,
+  "cols": 25,
+  "bytes": 926638,
+  "sha": "0bbca55fd2359ce3779e87a56e1369a09245796ced4c5d3f93ebea82f2402a70"
+ },
+ {
+  "name": "thdl_admareas_rev022401_xls_u5f_022a_b8028baf",
+  "sid": "022ae1b9d95f7be1dd56d00505453e347a5110e6fe4724692b6c2b2ca571c0ff",
+  "carrier": "xls",
+  "chain": "harvard-full/doi_10_7910/DVN/PRCLTU/THDL_ADMareas_rev022401.xls",
+  "sheets": [
+   "THDL_ADMareas"
+  ],
+  "sheet": "THDL_ADMareas",
+  "n_ws": 1,
+  "rows": 165,
+  "cols": 21,
+  "bytes": 49664,
+  "sha": "eceada46e4056593e708d18c39ba46188b917faf87ce8f729721d4e5aae614a1"
+ },
+ {
+  "name": "codebook_tibet_monasteries_20120629_xls_b101ab96_16bd6ea9",
+  "sid": "b101ab961bffec842102aa0480a64596cbe07e05f42e52d253188d6b1a10f4d7",
+  "carrier": "xls",
+  "chain": "harvard-full/doi_10_7910/DVN/W6PFXR/Tibet_Monasteries_TBRC_V1_2013.zip!CodeBook_Tibet_Monasteries_20120629.xls",
+  "sheets": [
+   "Sheet1"
+  ],
+  "sheet": "Sheet1",
+  "n_ws": 1,
+  "rows": 18,
+  "cols": 4,
+  "bytes": 10752,
+  "sha": "4c9c05a9ade6339c0a605147bd69a2a0665128bf29a8c894d04dd75112eb0e6c"
+ },
+ {
+  "name": "v6_data_dictionary_xlsx_u5f_6b63_47d7ba76",
+  "sid": "6b63e2ce38724fde9f06e0c0e6705ddaf873ea29af26aa5dac7e0ff3c04470ce",
+  "carrier": "xlsx",
+  "chain": "harvard/chgis/CHGIS_data_dictionary.zip!v6_data_dictionary.xlsx",
+  "sheets": [
+   "v4_data_dictionary"
+  ],
+  "sheet": "v4_data_dictionary",
+  "n_ws": 1,
+  "rows": 64,
+  "cols": 3,
+  "bytes": 11248,
+  "sha": "04c602c6b075206cb1a34c26e1d3df784b34062aead6e4487caf36c1554a3ad0"
+ },
+ {
+  "name": "v6_feature_types_xlsx_u5f_1606_b5d75407",
+  "sid": "1606a1980a24127a2ef721b0463661061fe8aa4de25a61f5d73ec125a3ee8e05",
+  "carrier": "xlsx",
+  "chain": "harvard/chgis/CHGIS_data_dictionary.zip!v6_feature_types.xlsx",
+  "sheets": [
+   "v4_feature_types"
+  ],
+  "sheet": "v4_feature_types",
+  "n_ws": 1,
+  "rows": 62,
+  "cols": 8,
+  "bytes": 12822,
+  "sha": "bcb4e71203d6d6740d6715d7be320c7293a6635dfbeee746cb1f865fc93c3201"
+ },
+ {
+  "name": "xtra_change_types_xlsx_u5f_6c20_f7878be3",
+  "sid": "6c20340afe2987b45de87491c403a5da3b285a13a5212027c16789918301b886",
+  "carrier": "xlsx",
+  "chain": "harvard/chgis/CHGIS_data_dictionary.zip!xtra_change_types.xlsx",
+  "sheets": [
+   "xtra_change_types"
+  ],
+  "sheet": "xtra_change_types",
+  "n_ws": 1,
+  "rows": 25,
+  "cols": 3,
+  "bytes": 9490,
+  "sha": "c1b558363253512588ae97a6a380e6a1b1b4121ce9bb2541b06c865239334845"
+ },
+ {
+  "name": "xtra_contributors_xlsx_u5f_64ce_4597b7aa",
+  "sid": "64ce67f053c4f23d4032a398524bc9f131587d2a09c6691246152d7f7fbcdf3d",
+  "carrier": "xlsx",
+  "chain": "harvard/chgis/CHGIS_data_dictionary.zip!xtra_contributors.xlsx",
+  "sheets": [
+   "xtra_contributors"
+  ],
+  "sheet": "xtra_contributors",
+  "n_ws": 1,
+  "rows": 5,
+  "cols": 3,
+  "bytes": 8860,
+  "sha": "02de48eaa8b732432dbb6cd7b4eafaac06a3aaa088fc23df831db50dbfbbcef9"
+ },
+ {
+  "name": "xtra_date_rules_xlsx_d10a3ce3_a69f3cd3",
+  "sid": "d10a3ce34273b0906a4fdc582b23249a6605edddbbd8277c711ad6406f61361c",
+  "carrier": "xlsx",
+  "chain": "harvard/chgis/CHGIS_data_dictionary.zip!xtra_date_rules.xlsx",
+  "sheets": [
+   "xtra_date_rules"
+  ],
+  "sheet": "xtra_date_rules",
+  "n_ws": 1,
+  "rows": 7,
+  "cols": 3,
+  "bytes": 9023,
+  "sha": "b30272d97fc34860d8dca9527eca0581ad8e69f56dfd64246b4f7c9fd7f3d04b"
+ },
+ {
+  "name": "xtra_geo_source_xlsx_u5f_602d_7dd46c0c",
+  "sid": "602d371d039c503eb4131bea631d3a20944f45c83ddae9d8ef6d65eec7668717",
+  "carrier": "xlsx",
+  "chain": "harvard/chgis/CHGIS_data_dictionary.zip!xtra_geo_source.xlsx",
+  "sheets": [
+   "xtra_geo_source"
+  ],
+  "sheet": "xtra_geo_source",
+  "n_ws": 1,
+  "rows": 6,
+  "cols": 3,
+  "bytes": 9013,
+  "sha": "482d2ea53f3f2c195bead96e7d3f00868b468afaec808456e0e81cd95161f07d"
+ }
+]

@@ -1,0 +1,506 @@
+[
+ {
+  "suffix": "011afb6c",
+  "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___011afb6c",
+  "rows": 312,
+  "bad_rows": 0,
+  "text_cols": 18
+ },
+ {
+  "suffix": "05959c2b",
+  "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___05959c2b",
+  "rows": 374,
+  "bad_rows": 0,
+  "text_cols": 8
+ },
+ {
+  "suffix": "059b1726",
+  "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___059b1726",
+  "rows": 137,
+  "bad_rows": 0,
+  "text_cols": 26
+ },
+ {
+  "suffix": "06bdb077",
+  "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___06bdb077",
+  "rows": 375,
+  "bad_rows": 0,
+  "text_cols": 6
+ },
+ {
+  "suffix": "0c812c68",
+  "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___0c812c68",
+  "rows": 24,
+  "bad_rows": 0,
+  "text_cols": 23
+ },
+ {
+  "suffix": "0fd48bd3",
+  "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___0fd48bd3",
+  "rows": 10,
+  "bad_rows": 0,
+  "text_cols": 24
+ },
+ {
+  "suffix": "11c180d1",
+  "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___11c180d1",
+  "rows": 301,
+  "bad_rows": 0,
+  "text_cols": 23
+ },
+ {
+  "suffix": "136a489f",
+  "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___136a489f",
+  "rows": 14,
+  "bad_rows": 0,
+  "text_cols": 20
+ },
+ {
+  "suffix": "212936df",
+  "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___212936df",
+  "rows": 312,
+  "bad_rows": 0,
+  "text_cols": 14
+ },
+ {
+  "suffix": "235e5633",
+  "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___235e5633",
+  "rows": 155,
+  "bad_rows": 0,
+  "text_cols": 7
+ },
+ {
+  "suffix": "24948fa2",
+  "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___24948fa2",
+  "rows": 155,
+  "bad_rows": 0,
+  "text_cols": 6
+ },
+ {
+  "suffix": "25d12fb7",
+  "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___25d12fb7",
+  "rows": 59,
+  "bad_rows": 0,
+  "text_cols": 8
+ },
+ {
+  "suffix": "2846fa3d",
+  "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___2846fa3d",
+  "rows": 270,
+  "bad_rows": 0,
+  "text_cols": 20
+ },
+ {
+  "suffix": "305dae24",
+  "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___305dae24",
+  "rows": 7,
+  "bad_rows": 0,
+  "text_cols": 17
+ },
+ {
+  "suffix": "32401a5e",
+  "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___32401a5e",
+  "rows": 285,
+  "bad_rows": 0,
+  "text_cols": 17
+ },
+ {
+  "suffix": "32de5c6a",
+  "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___32de5c6a",
+  "rows": 111,
+  "bad_rows": 0,
+  "text_cols": 7
+ },
+ {
+  "suffix": "3722098b",
+  "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___3722098b",
+  "rows": 114,
+  "bad_rows": 0,
+  "text_cols": 17
+ },
+ {
+  "suffix": "390e4305",
+  "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___390e4305",
+  "rows": 212,
+  "bad_rows": 0,
+  "text_cols": 5
+ },
+ {
+  "suffix": "3eb5ad68",
+  "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___3eb5ad68",
+  "rows": 155,
+  "bad_rows": 0,
+  "text_cols": 7
+ },
+ {
+  "suffix": "3fa3a37b",
+  "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___3fa3a37b",
+  "rows": 266,
+  "bad_rows": 0,
+  "text_cols": 8
+ },
+ {
+  "suffix": "40fad993",
+  "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___40fad993",
+  "rows": 355,
+  "bad_rows": 0,
+  "text_cols": 19
+ },
+ {
+  "suffix": "467d9024",
+  "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___467d9024",
+  "rows": 312,
+  "bad_rows": 0,
+  "text_cols": 14
+ },
+ {
+  "suffix": "4701b65f",
+  "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___4701b65f",
+  "rows": 374,
+  "bad_rows": 0,
+  "text_cols": 7
+ },
+ {
+  "suffix": "4e199b2d",
+  "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___4e199b2d",
+  "rows": 7,
+  "bad_rows": 0,
+  "text_cols": 17
+ },
+ {
+  "suffix": "553d838b",
+  "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___553d838b",
+  "rows": 24,
+  "bad_rows": 0,
+  "text_cols": 19
+ },
+ {
+  "suffix": "56007093",
+  "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___56007093",
+  "rows": 10,
+  "bad_rows": 0,
+  "text_cols": 24
+ },
+ {
+  "suffix": "5a8f0ee1",
+  "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___5a8f0ee1",
+  "rows": 266,
+  "bad_rows": 0,
+  "text_cols": 8
+ },
+ {
+  "suffix": "62d61d5f",
+  "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___62d61d5f",
+  "rows": 24,
+  "bad_rows": 0,
+  "text_cols": 19
+ },
+ {
+  "suffix": "683f3317",
+  "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___683f3317",
+  "rows": 24,
+  "bad_rows": 0,
+  "text_cols": 23
+ },
+ {
+  "suffix": "6e9b5ca7",
+  "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___6e9b5ca7",
+  "rows": 59,
+  "bad_rows": 0,
+  "text_cols": 8
+ },
+ {
+  "suffix": "6eff252d",
+  "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___6eff252d",
+  "rows": 24,
+  "bad_rows": 0,
+  "text_cols": 19
+ },
+ {
+  "suffix": "6ffab880",
+  "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___6ffab880",
+  "rows": 171,
+  "bad_rows": 0,
+  "text_cols": 2
+ },
+ {
+  "suffix": "71e854e1",
+  "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___71e854e1",
+  "rows": 204,
+  "bad_rows": 0,
+  "text_cols": 6
+ },
+ {
+  "suffix": "739ebfea",
+  "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___739ebfea",
+  "rows": 301,
+  "bad_rows": 0,
+  "text_cols": 23
+ },
+ {
+  "suffix": "751426c9",
+  "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___751426c9",
+  "rows": 374,
+  "bad_rows": 0,
+  "text_cols": 8
+ },
+ {
+  "suffix": "7e6625de",
+  "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___7e6625de",
+  "rows": 14,
+  "bad_rows": 0,
+  "text_cols": 20
+ },
+ {
+  "suffix": "81ef0f90",
+  "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___81ef0f90",
+  "rows": 356,
+  "bad_rows": 0,
+  "text_cols": 6
+ },
+ {
+  "suffix": "885c243c",
+  "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___885c243c",
+  "rows": 7,
+  "bad_rows": 0,
+  "text_cols": 17
+ },
+ {
+  "suffix": "8c373562",
+  "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___8c373562",
+  "rows": 59,
+  "bad_rows": 0,
+  "text_cols": 8
+ },
+ {
+  "suffix": "8dffe524",
+  "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___8dffe524",
+  "rows": 160,
+  "bad_rows": 0,
+  "text_cols": 3
+ },
+ {
+  "suffix": "90da5369",
+  "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___90da5369",
+  "rows": 160,
+  "bad_rows": 0,
+  "text_cols": 3
+ },
+ {
+  "suffix": "90e63677",
+  "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___90e63677",
+  "rows": 312,
+  "bad_rows": 0,
+  "text_cols": 14
+ },
+ {
+  "suffix": "968728d9",
+  "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___968728d9",
+  "rows": 212,
+  "bad_rows": 0,
+  "text_cols": 22
+ },
+ {
+  "suffix": "988437ce",
+  "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___988437ce",
+  "rows": 301,
+  "bad_rows": 0,
+  "text_cols": 23
+ },
+ {
+  "suffix": "9b065617",
+  "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___9b065617",
+  "rows": 24,
+  "bad_rows": 0,
+  "text_cols": 17
+ },
+ {
+  "suffix": "9ea10f01",
+  "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___9ea10f01",
+  "rows": 6,
+  "bad_rows": 0,
+  "text_cols": 12
+ },
+ {
+  "suffix": "a1d1d242",
+  "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___a1d1d242",
+  "rows": 24,
+  "bad_rows": 0,
+  "text_cols": 23
+ },
+ {
+  "suffix": "a46f981c",
+  "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___a46f981c",
+  "rows": 155,
+  "bad_rows": 0,
+  "text_cols": 6
+ },
+ {
+  "suffix": "a66b2bb0",
+  "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___a66b2bb0",
+  "rows": 301,
+  "bad_rows": 0,
+  "text_cols": 23
+ },
+ {
+  "suffix": "b19c5f6e",
+  "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___b19c5f6e",
+  "rows": 301,
+  "bad_rows": 0,
+  "text_cols": 23
+ },
+ {
+  "suffix": "b8b7aa9e",
+  "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___b8b7aa9e",
+  "rows": 17,
+  "bad_rows": 0,
+  "text_cols": 18
+ },
+ {
+  "suffix": "bad62dd5",
+  "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___bad62dd5",
+  "rows": 79,
+  "bad_rows": 0,
+  "text_cols": 5
+ },
+ {
+  "suffix": "bd85a6dc",
+  "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___bd85a6dc",
+  "rows": 24,
+  "bad_rows": 0,
+  "text_cols": 19
+ },
+ {
+  "suffix": "bf0372b1",
+  "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___bf0372b1",
+  "rows": 355,
+  "bad_rows": 0,
+  "text_cols": 19
+ },
+ {
+  "suffix": "c41678da",
+  "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___c41678da",
+  "rows": 5,
+  "bad_rows": 0,
+  "text_cols": 7
+ },
+ {
+  "suffix": "c6194056",
+  "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___c6194056",
+  "rows": 6,
+  "bad_rows": 0,
+  "text_cols": 16
+ },
+ {
+  "suffix": "c7bda14c",
+  "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___c7bda14c",
+  "rows": 17,
+  "bad_rows": 0,
+  "text_cols": 22
+ },
+ {
+  "suffix": "cb83a1eb",
+  "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___cb83a1eb",
+  "rows": 266,
+  "bad_rows": 0,
+  "text_cols": 8
+ },
+ {
+  "suffix": "cb8506bb",
+  "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___cb8506bb",
+  "rows": 206,
+  "bad_rows": 0,
+  "text_cols": 13
+ },
+ {
+  "suffix": "cd442878",
+  "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___cd442878",
+  "rows": 160,
+  "bad_rows": 0,
+  "text_cols": 3
+ },
+ {
+  "suffix": "d0b2358f",
+  "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___d0b2358f",
+  "rows": 24,
+  "bad_rows": 0,
+  "text_cols": 17
+ },
+ {
+  "suffix": "d2e2ec88",
+  "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___d2e2ec88",
+  "rows": 37,
+  "bad_rows": 0,
+  "text_cols": 7
+ },
+ {
+  "suffix": "d73e178f",
+  "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___d73e178f",
+  "rows": 7,
+  "bad_rows": 0,
+  "text_cols": 17
+ },
+ {
+  "suffix": "dccd835a",
+  "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___dccd835a",
+  "rows": 312,
+  "bad_rows": 0,
+  "text_cols": 18
+ },
+ {
+  "suffix": "dfd4726f",
+  "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___dfd4726f",
+  "rows": 301,
+  "bad_rows": 0,
+  "text_cols": 23
+ },
+ {
+  "suffix": "e733790d",
+  "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___e733790d",
+  "rows": 301,
+  "bad_rows": 0,
+  "text_cols": 23
+ },
+ {
+  "suffix": "e8792589",
+  "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___e8792589",
+  "rows": 374,
+  "bad_rows": 0,
+  "text_cols": 7
+ },
+ {
+  "suffix": "edd8bfae",
+  "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___edd8bfae",
+  "rows": 270,
+  "bad_rows": 0,
+  "text_cols": 24
+ },
+ {
+  "suffix": "f12e736a",
+  "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___f12e736a",
+  "rows": 160,
+  "bad_rows": 0,
+  "text_cols": 3
+ },
+ {
+  "suffix": "f73681db",
+  "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___f73681db",
+  "rows": 301,
+  "bad_rows": 0,
+  "text_cols": 23
+ },
+ {
+  "suffix": "f88468d4",
+  "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___f88468d4",
+  "rows": 24,
+  "bad_rows": 0,
+  "text_cols": 23
+ },
+ {
+  "suffix": "fa6bf3e1",
+  "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___fa6bf3e1",
+  "rows": 155,
+  "bad_rows": 0,
+  "text_cols": 7
+ }
+]

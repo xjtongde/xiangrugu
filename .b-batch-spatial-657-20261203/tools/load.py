@@ -146,6 +146,7 @@ def emit(obj, outdir, copy_path, copy_path_remote="/tmp/copy.tsv"):
 
     recs = list(shpdb.iter_records(shp))
     rows = []
+    undecodable = []
     for i, (rec, (vals, deleted)) in enumerate(
             zip(recs, dbfmod.iter_records(dbfb)), 1):
         if deleted:
@@ -168,18 +169,32 @@ def emit(obj, outdir, copy_path, copy_path_remote="/tmp/copy.tsv"):
                     if use_enc in ("big5", "gb18030", "utf-8"):
                         try:
                             s = raw.decode(use_enc)
-                        except Exception:
-                            s = raw.decode(use_enc, "replace")
+                            fields.append(copy_val(s))
+                        except UnicodeDecodeError as exc:
+                            # A decode failure means the field is not text in this encoding.
+                            # Substituting U+FFFD would write a character that no source byte
+                            # produced, so the raw bytes are kept verbatim behind a marker
+                            # instead: the value is recoverable, and the record is listed.
+                            fields.append(copy_val("\\x:" + raw.hex().upper()))
+                            undecodable.append({
+                                "record": len(rows) + 1, "field": f["name"],
+                                "encoding": use_enc, "bytes_hex": raw.hex().upper(),
+                                "error": str(exc)[:120]})
                     else:
                         s = raw.decode("latin-1")
-                    fields.append(copy_val(s))
+                        fields.append(copy_val(s))
             else:
                 fields.append(nullif_empty(v))
         rows.append("\x1f".join(fields))
     with open(copy_path, "w") as f:
         f.write("\n".join(rows) + "\n")
+    if undecodable:
+        with open(os.path.join(outdir, "undecodable.json"), "w") as f:
+            json.dump({"table": t, "encoding": use_enc,
+                       "count": len(undecodable), "fields": undecodable},
+                      f, ensure_ascii=False, indent=1)
     return {"table": t, "rows": len(rows), "geom_type": gt,
-            "records_in_shp": len(recs)}
+            "records_in_shp": len(recs), "undecodable": len(undecodable)}
 
 
 def main():

@@ -1,0 +1,11 @@
+SET search_path TO chgis, public;
+BEGIN;
+\i /tmp/e_011afb6c_ddl.sql
+\copy harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___011afb6c (sg_row, sg_wkt, name_py, name_ch, name_ft, x_coor, y_coor, pres_loc, type_py, type_ch, lev_rank, beg_yr, beg_rule, end_yr, end_rule, note_id, obj_type, sys_id, geo_src, compiler, geocomp, checker, ent_date, chg_type, chg_type0) FROM '/tmp/e_011afb6c.tsv' WITH (FORMAT text, DELIMITER E'\x1f')
+\i /tmp/e_011afb6c_post.sql
+DO $$ DECLARE n bigint; BEGIN n := (SELECT count(*) FROM harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___011afb6c); IF n <> 312 THEN RAISE EXCEPTION 'ROWMISMATCH 011afb6c expected 312 got %', n; END IF; END $$;
+\i /tmp/e_05959c2b_ddl.sql
+\copy harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___05959c2b (sg_row, sg_wkt, name_rus, name_rom, type, lat, long, pos_cert, date_cert, map_name, map_cite, date_, id, ras_id) FROM '/tmp/e_05959c2b.tsv' WITH (FORMAT text, DELIMITER E'\x1f')
+\i /tmp/e_05959c2b_post.sql
+DO $$ DECLARE n bigint; BEGIN n := (SELECT count(*) FROM harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___05959c2b); IF n <> 374 THEN RAISE EXCEPTION 'ROWMISMATCH 05959c2b expected 374 got %', n; END IF; END $$;
+COMMIT;

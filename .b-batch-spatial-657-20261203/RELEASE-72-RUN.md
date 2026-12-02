@@ -349,16 +349,70 @@ ST_Point              9,687        9,687
 
 ## 十、生产只读冲突检查
 
-`pg32b`（5433）只读查询，数据库 `xiangrugu`，public schema：
+连接：`docker exec -i pg32b psql -U postgres -d xiangrugu`，只读查询。
 
 ```
-relations_total=4 tables=2 views=2
-72 名在 pg32b.public 的冲突数: 0  冲突: 无
+current_database = xiangrugu   current_user = postgres   session_user = postgres
 ```
 
-**注**：上一盒记录的 pg32b 是 `relations(any kind)=397 tables=243 views=67`，
-本次实测 public 下只有 2 表 2 视图。我没有查证这个变化的原因（不是本盒范围，且 pg32b
-按 AGENTS.md 只是观察对象）。两次数都如实记在这里，不做调和。
+### 第一次检查做错了，已重做
+
+第一次用的 SQL 把 schema 硬编码成了 `public`：
+
+```sql
+SELECT count(*) ... FROM pg_class c JOIN pg_namespace n ON n.oid=c.relnamespace
+WHERE n.nspname='public' AND c.relkind IN ('r','v','m','p','f');
+```
+
+结果是 `relations_total=4 tables=2 views=2`。**这不是 pg32b 的规模，这只是 public 一个
+schema 的规模。** 72 个对象名一个都不在 public，所以那次「冲突数 0」什么也没有证明 ——
+它只证明了 public 里没有这 72 个名字，而本来就不会有。
+
+### 重做的检查（全库、所有 schema、所有 relkind）
+
+```sql
+WITH w(t) AS (VALUES ('<72 个表名，逐个>'))
+SELECT n.nspname||'.'||c.relname||' ('||c.relkind::text||')'
+FROM w JOIN pg_class c ON c.relname=w.t
+JOIN pg_namespace n ON n.oid=c.relnamespace
+WHERE n.nspname NOT IN ('pg_catalog','information_schema');
+```
+
+```
+精确同名冲突数: 0
+72 个末 8 位后缀模糊匹配冲突数: 0
+```
+
+### pg32b 现状（两种口径都记，差异来源已查清）
+
+```
+schema   relkind=r   全部 relkind(r/v/m/p/f)
+cbdb        78            154
+chgis        3              6
+harv       156            160
+public       2              8
+────────────────────────────────────
+纯 base table 239        397 relations（另 views 67）
+```
+
+两种口径的差异来源：`relkind='r'` 只数普通表；不限定 relkind 时把索引、TOAST 等
+其他 `pg_class` 成员也算进来。`pg_class` 里除表之外还有索引（relkind `i`/`I`）、
+TOAST（`t`）、序列（`S`）、复合类型（`c`）等，它们与表同属一个 schema，
+所以「全部 relkind」的数字总是明显大于「纯表」。
+
+**上一条消息里我把 `397/243/67` 和另一处的 `239` 当成同一个量在比，判断成「241 张表消失」，
+这是错的：它们是两个口径，pg32b 没有任何表消失。** 这里按两种口径分别记录，不混用。
+
+## 十之一、交付状态
+
+```
+合同 sha256   5057b0dabf58e2f2f65cfd1f8853f38d374ec5468befbf0241b3e7b866000586
+首提交        5102fb1b7e519617fd54ddd568cffac55292a543
+分支          dsh/p01-real-prep-20261113
+推送          45e9184..5102fb1  （fast-forward，已推）
+ls-remote     5102fb1b7e519617fd54ddd568cffac55292a543  refs/heads/dsh/p01-real-prep-20261113
+left-right    0  0
+```
 
 ## 十一、正式命令
 
@@ -461,6 +515,11 @@ PITFALLS 记下来没用，得让代码在错误的类型上直接报错，而�
 248 对账脚本报 `match: False`，但同一份输出里两边前 12 个值一模一样。
 这不可能是数据问题 —— 如果一个值真的不同，前 12 个不可能全同。是我的脚本绑错了记录。
 
-**⑥ `/tmp` 不能放证据。**
+**⑥ 生产冲突检查的 SQL 把 schema 写死成了 `public`。**
+72 个对象名全在别的 schema，那次「冲突数 0」只证明了 public 里没有这些名字 ——
+而 public 里本来就不会有。**一个检查如果从构造上就不可能发现冲突，它给出的 0 不是好消息，
+是坏消息。** 判断一个检查有没有效，先问「如果真冲突了，这个检查会不会响」。
+
+**⑦ `/tmp` 不能放证据。**
 本盒两次丢失 `/tmp` 下的 JSON（宿主机每次 bash 调用之间会清）。证据必须落在
 宿主机持久目录或仓库，容器 tmpfs 更不能放 —— 上一盒的 475 张表就是这么没的。

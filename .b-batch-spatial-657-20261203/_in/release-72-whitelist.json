@@ -1,0 +1,1375 @@
+{
+ "count": 72,
+ "total_records": 11970,
+ "source": "derived from verify-raw-73.txt + verify-raw-points.txt",
+ "objects": [
+  {
+   "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___011afb6c",
+   "records": 312,
+   "geometry_type": "Point",
+   "target_geom_type": "geometry(Point)",
+   "encoding": "gb18030",
+   "srid": 0,
+   "prj_sha256": "621c031446c3731218d03e5a22a94ad5952747ef0dc3381105a6f9177ef644db",
+   "primary_member": "harvard-full/doi_10_7910/DVN/HIMIVE/V3_Data_Archive.zip!shapefiles/v3_time_prov_pts_gb.ZIP/v3_time_prov_pts_gb.shp",
+   "verify": {
+    "attr_rows": 312,
+    "geom_rows": 312,
+    "vertices": 0,
+    "parts": 312,
+    "fields": 23,
+    "ok": true,
+    "evidence": "verify-raw-points.txt:1"
+   }
+  },
+  {
+   "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___05959c2b",
+   "records": 374,
+   "geometry_type": "Point",
+   "target_geom_type": "geometry(Point)",
+   "encoding": "big5",
+   "srid": 0,
+   "prj_sha256": "621c031446c3731218d03e5a22a94ad5952747ef0dc3381105a6f9177ef644db",
+   "primary_member": "harvard-full/doi_10_7910/DVN/ZZKZ6U/CHGIS_V2.zip!shapefiles/russ_1884_qinghai_pts.ZIP/ca1884_przh_ru.shp",
+   "verify": {
+    "attr_rows": 374,
+    "geom_rows": 374,
+    "vertices": 0,
+    "parts": 374,
+    "fields": 12,
+    "ok": true,
+    "evidence": "verify-raw-points.txt:2"
+   }
+  },
+  {
+   "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___059b1726",
+   "records": 137,
+   "geometry_type": "Point",
+   "target_geom_type": "geometry(Point)",
+   "encoding": "utf-8",
+   "srid": 0,
+   "prj_sha256": "621c031446c3731218d03e5a22a94ad5952747ef0dc3381105a6f9177ef644db",
+   "primary_member": "harvard-full/doi_10_7910/DVN/ZZKZ6U/CHGIS_V2.zip!shapefiles/v2_1911_pref_pts_utf.ZIP/v2_1911_pref_pts_utf.shp",
+   "verify": {
+    "attr_rows": 137,
+    "geom_rows": 137,
+    "vertices": 0,
+    "parts": 137,
+    "fields": 29,
+    "ok": true,
+    "evidence": "verify-raw-points.txt:3"
+   }
+  },
+  {
+   "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___06bdb077",
+   "records": 375,
+   "geometry_type": "Point",
+   "target_geom_type": "geometry(Point)",
+   "encoding": "utf-8",
+   "srid": 0,
+   "prj_sha256": "98aaf3d1c0ecadf1a424a4536de261c3daf4e373697cb86c40c43b989daf52eb",
+   "primary_member": "harvard-full/doi_10_7910/DVN/5RUXK8/Ming_Garrisons.zip!Ming_Garrisons.shp",
+   "verify": {
+    "attr_rows": 375,
+    "geom_rows": 375,
+    "vertices": 0,
+    "parts": 375,
+    "fields": 11,
+    "ok": true,
+    "evidence": "verify-raw-points.txt:4"
+   }
+  },
+  {
+   "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___0c812c68",
+   "records": 24,
+   "geometry_type": "Point",
+   "target_geom_type": "geometry(Point)",
+   "encoding": "gb18030",
+   "srid": 0,
+   "prj_sha256": "621c031446c3731218d03e5a22a94ad5952747ef0dc3381105a6f9177ef644db",
+   "primary_member": "harvard-full/doi_10_7910/DVN/ZZKZ6U/CHGIS_V2.zip!shapefiles/v2_1820_prov_pts_gb.ZIP/v2_1820_prov_pts_gb.shp",
+   "verify": {
+    "attr_rows": 24,
+    "geom_rows": 24,
+    "vertices": 0,
+    "parts": 24,
+    "fields": 28,
+    "ok": true,
+    "evidence": "verify-raw-points.txt:5"
+   }
+  },
+  {
+   "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___0fd48bd3",
+   "records": 10,
+   "geometry_type": "Point",
+   "target_geom_type": "geometry(Point)",
+   "encoding": "utf-8",
+   "srid": 0,
+   "prj_sha256": "621c031446c3731218d03e5a22a94ad5952747ef0dc3381105a6f9177ef644db",
+   "primary_member": "harvard-full/doi_10_7910/DVN/ZZKZ6U/CHGIS_V2.zip!shapefiles/v2_1911_prov_pts_utf.ZIP/v2_1911_prov_pts_utf.shp",
+   "verify": {
+    "attr_rows": 10,
+    "geom_rows": 10,
+    "vertices": 0,
+    "parts": 10,
+    "fields": 27,
+    "ok": true,
+    "evidence": "verify-raw-points.txt:6"
+   }
+  },
+  {
+   "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___11c180d1",
+   "records": 301,
+   "geometry_type": "Point",
+   "target_geom_type": "geometry(Point)",
+   "encoding": "utf-8",
+   "srid": 0,
+   "prj_sha256": "621c031446c3731218d03e5a22a94ad5952747ef0dc3381105a6f9177ef644db",
+   "primary_member": "harvard-full/doi_10_7910/DVN/ZZKZ6U/CHGIS_V2.zip!shapefiles/v2_1820_pref_pts_utf.ZIP/v2_1820_pref_pts_utf.shp",
+   "verify": {
+    "attr_rows": 301,
+    "geom_rows": 301,
+    "vertices": 0,
+    "parts": 301,
+    "fields": 28,
+    "ok": true,
+    "evidence": "verify-raw-points.txt:7"
+   }
+  },
+  {
+   "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___136a489f",
+   "records": 14,
+   "geometry_type": "Point",
+   "target_geom_type": "geometry(Point)",
+   "encoding": "gb18030",
+   "srid": 0,
+   "prj_sha256": "621c031446c3731218d03e5a22a94ad5952747ef0dc3381105a6f9177ef644db",
+   "primary_member": "harvard-full/doi_10_7910/DVN/HIMIVE/V3_Data_Archive.zip!shapefiles/v3_1911_prov_pts_gb.ZIP/v3_1911_prov_pts_gb.shp",
+   "verify": {
+    "attr_rows": 14,
+    "geom_rows": 14,
+    "vertices": 0,
+    "parts": 14,
+    "fields": 23,
+    "ok": true,
+    "evidence": "verify-raw-points.txt:8"
+   }
+  },
+  {
+   "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___212936df",
+   "records": 312,
+   "geometry_type": "MultiPoint",
+   "target_geom_type": "geometry(MultiPoint)",
+   "encoding": "big5",
+   "srid": 0,
+   "prj_sha256": "6a189a7542f5fd9cb3b608575de4abb9ae46824fc9d8cfe711c04324994d651e",
+   "primary_member": "harvard-full/doi_10_7910/DVN/PDGOZ0/V4_Data_Archive.zip!shapefiles/v4_time_prov_pts_utf.zip/v4_time_prov_pts_utf.shp",
+   "verify": {
+    "attr_rows": 312,
+    "geom_rows": 312,
+    "vertices": 0,
+    "parts": 312,
+    "fields": 24,
+    "ok": true,
+    "evidence": "verify-raw-points.txt:9"
+   }
+  },
+  {
+   "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___235e5633",
+   "records": 155,
+   "geometry_type": "Point",
+   "target_geom_type": "geometry(Point)",
+   "encoding": "big5",
+   "srid": 0,
+   "prj_sha256": "6a189a7542f5fd9cb3b608575de4abb9ae46824fc9d8cfe711c04324994d651e",
+   "primary_member": "harvard-full/doi_10_7910/DVN/PDGOZ0/V4_Data_Archive.zip!shapefiles/v4_ras_1871_neimeng_pts.zip/v4_ras_1871_neimeng_pts.shp",
+   "verify": {
+    "attr_rows": 155,
+    "geom_rows": 155,
+    "vertices": 0,
+    "parts": 155,
+    "fields": 12,
+    "ok": true,
+    "evidence": "verify-raw-points.txt:10"
+   }
+  },
+  {
+   "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___24948fa2",
+   "records": 155,
+   "geometry_type": "Point",
+   "target_geom_type": "geometry(Point)",
+   "encoding": "utf-8",
+   "srid": 0,
+   "prj_sha256": "98aaf3d1c0ecadf1a424a4536de261c3daf4e373697cb86c40c43b989daf52eb",
+   "primary_member": "harvard-full/doi_10_7910/DVN/RXP4AA/eastasia1871_przh_ru.zip!1_eastasia1871_przh_ru/eastasia1871_przh_utf8.shp",
+   "verify": {
+    "attr_rows": 155,
+    "geom_rows": 155,
+    "vertices": 0,
+    "parts": 155,
+    "fields": 11,
+    "ok": true,
+    "evidence": "verify-raw-points.txt:11"
+   }
+  },
+  {
+   "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___25d12fb7",
+   "records": 59,
+   "geometry_type": "Point",
+   "target_geom_type": "geometry(Point)",
+   "encoding": "big5",
+   "srid": 0,
+   "prj_sha256": "621c031446c3731218d03e5a22a94ad5952747ef0dc3381105a6f9177ef644db",
+   "primary_member": "harvard-full/doi_10_7910/DVN/ZZKZ6U/CHGIS_V2.zip!shapefiles/russ_1884_tarim_pts.ZIP/ca1884route_przh_ru.shp",
+   "verify": {
+    "attr_rows": 59,
+    "geom_rows": 59,
+    "vertices": 0,
+    "parts": 59,
+    "fields": 12,
+    "ok": true,
+    "evidence": "verify-raw-points.txt:12"
+   }
+  },
+  {
+   "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___2846fa3d",
+   "records": 270,
+   "geometry_type": "MultiPoint",
+   "target_geom_type": "geometry(MultiPoint)",
+   "encoding": "utf-8",
+   "srid": 0,
+   "prj_sha256": "6a189a7542f5fd9cb3b608575de4abb9ae46824fc9d8cfe711c04324994d651e",
+   "primary_member": "harvard-full/doi_10_7910/DVN/PDGOZ0/V4_Data_Archive.zip!shapefiles/v4_1911_pref_pts_utf.zip/v4_1911_pref_pts_utf.shp",
+   "verify": {
+    "attr_rows": 270,
+    "geom_rows": 270,
+    "vertices": 0,
+    "parts": 270,
+    "fields": 30,
+    "ok": true,
+    "evidence": "verify-raw-points.txt:13"
+   }
+  },
+  {
+   "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___305dae24",
+   "records": 7,
+   "geometry_type": "Point",
+   "target_geom_type": "geometry(Point)",
+   "encoding": "utf-8",
+   "srid": 0,
+   "prj_sha256": "621c031446c3731218d03e5a22a94ad5952747ef0dc3381105a6f9177ef644db",
+   "primary_member": "harvard-full/doi_10_7910/DVN/ZZKZ6U/CHGIS_V2.zip!shapefiles/v2_time_reg_pts_utf.ZIP/v2_time_reg_pts_utf.shp",
+   "verify": {
+    "attr_rows": 7,
+    "geom_rows": 7,
+    "vertices": 0,
+    "parts": 7,
+    "fields": 22,
+    "ok": true,
+    "evidence": "verify-raw-points.txt:14"
+   }
+  },
+  {
+   "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___32401a5e",
+   "records": 285,
+   "geometry_type": "Point",
+   "target_geom_type": "geometry(Point)",
+   "encoding": "utf-8",
+   "srid": 0,
+   "prj_sha256": "621c031446c3731218d03e5a22a94ad5952747ef0dc3381105a6f9177ef644db",
+   "primary_member": "harvard-full/doi_10_7910/DVN/ZZKZ6U/CHGIS_V2.zip!shapefiles/v2_time_pref_pts_utf.ZIP/v2_time_pref_pts_utf.shp",
+   "verify": {
+    "attr_rows": 285,
+    "geom_rows": 285,
+    "vertices": 0,
+    "parts": 285,
+    "fields": 22,
+    "ok": true,
+    "evidence": "verify-raw-points.txt:15"
+   }
+  },
+  {
+   "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___32de5c6a",
+   "records": 111,
+   "geometry_type": "Point",
+   "target_geom_type": "geometry(Point)",
+   "encoding": "utf-8",
+   "srid": 0,
+   "prj_sha256": "98aaf3d1c0ecadf1a424a4536de261c3daf4e373697cb86c40c43b989daf52eb",
+   "primary_member": "harvard-full/doi_10_7910/DVN/LVYYZC/1876route_przh.zip!2_1876route_przh/ca1876route_przh_utf8.shp",
+   "verify": {
+    "attr_rows": 111,
+    "geom_rows": 111,
+    "vertices": 0,
+    "parts": 111,
+    "fields": 11,
+    "ok": true,
+    "evidence": "verify-raw-points.txt:16"
+   }
+  },
+  {
+   "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___3722098b",
+   "records": 114,
+   "geometry_type": "Point",
+   "target_geom_type": "geometry(Point)",
+   "encoding": "utf-8",
+   "srid": 0,
+   "prj_sha256": "0e729c79c00ff4702afa282493b543d0ebeba28addbafee728553f42b634c326",
+   "primary_member": "harvard-full/doi_10_7910/DVN/ZZKZ6U/CHGIS_V2.zip!shapefiles/v2_time_prov_pts_utf.ZIP/v2_time_prov_pts_utf.shp",
+   "verify": {
+    "attr_rows": 114,
+    "geom_rows": 114,
+    "vertices": 0,
+    "parts": 114,
+    "fields": 22,
+    "ok": true,
+    "evidence": "verify-raw-points.txt:17"
+   }
+  },
+  {
+   "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___390e4305",
+   "records": 212,
+   "geometry_type": "Point",
+   "target_geom_type": "geometry(Point)",
+   "encoding": "utf-8",
+   "srid": 0,
+   "prj_sha256": "d58575d0be2c284de4a74db2a17cf1772750167a49301e486f24f0e1daf99e15",
+   "primary_member": "harvard-full/doi_10_7910/DVN/VJHPVK/TeaHorse_Nodes_2016-04-08.zip!TeaHorse_Nodes_2016-04-08.shp",
+   "verify": {
+    "attr_rows": 212,
+    "geom_rows": 212,
+    "vertices": 0,
+    "parts": 212,
+    "fields": 6,
+    "ok": true,
+    "evidence": "verify-raw-points.txt:18"
+   }
+  },
+  {
+   "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___3eb5ad68",
+   "records": 155,
+   "geometry_type": "Point",
+   "target_geom_type": "geometry(Point)",
+   "encoding": "big5",
+   "srid": 0,
+   "prj_sha256": "621c031446c3731218d03e5a22a94ad5952747ef0dc3381105a6f9177ef644db",
+   "primary_member": "harvard-full/doi_10_7910/DVN/ZZKZ6U/CHGIS_V2.zip!shapefiles/russ_1871_neimeng_pts.ZIP/eastasia1871_przh_ru.shp",
+   "verify": {
+    "attr_rows": 155,
+    "geom_rows": 155,
+    "vertices": 0,
+    "parts": 155,
+    "fields": 12,
+    "ok": true,
+    "evidence": "verify-raw-points.txt:19"
+   }
+  },
+  {
+   "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___3fa3a37b",
+   "records": 266,
+   "geometry_type": "Point",
+   "target_geom_type": "geometry(Point)",
+   "encoding": "big5",
+   "srid": 0,
+   "prj_sha256": "621c031446c3731218d03e5a22a94ad5952747ef0dc3381105a6f9177ef644db",
+   "primary_member": "harvard-full/doi_10_7910/DVN/ZZKZ6U/CHGIS_V2.zip!shapefiles/russ_1900_kham_pts.ZIP/kam1900_koz_ru.shp",
+   "verify": {
+    "attr_rows": 266,
+    "geom_rows": 266,
+    "vertices": 0,
+    "parts": 266,
+    "fields": 12,
+    "ok": true,
+    "evidence": "verify-raw-points.txt:20"
+   }
+  },
+  {
+   "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___40fad993",
+   "records": 355,
+   "geometry_type": "Point",
+   "target_geom_type": "geometry(Point)",
+   "encoding": "utf-8",
+   "srid": 0,
+   "prj_sha256": "6a189a7542f5fd9cb3b608575de4abb9ae46824fc9d8cfe711c04324994d651e",
+   "primary_member": "harvard-full/doi_10_7910/DVN/M7WEFY/v5_1911_pref_pts_utf.zip!v5_1911_pref_pts_utf.shp",
+   "verify": {
+    "attr_rows": 355,
+    "geom_rows": 355,
+    "vertices": 0,
+    "parts": 355,
+    "fields": 27,
+    "ok": true,
+    "evidence": "verify-raw-points.txt:21"
+   }
+  },
+  {
+   "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___467d9024",
+   "records": 312,
+   "geometry_type": "MultiPoint",
+   "target_geom_type": "geometry(MultiPoint)",
+   "encoding": "big5",
+   "srid": 0,
+   "prj_sha256": "6a189a7542f5fd9cb3b608575de4abb9ae46824fc9d8cfe711c04324994d651e",
+   "primary_member": "harvard-full/doi_10_7910/DVN/M7WEFY/v4_time_prov_pts_utf.zip!v4_time_prov_pts_utf.shp",
+   "verify": {
+    "attr_rows": 312,
+    "geom_rows": 312,
+    "vertices": 0,
+    "parts": 312,
+    "fields": 24,
+    "ok": true,
+    "evidence": "verify-raw-points.txt:22"
+   }
+  },
+  {
+   "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___4701b65f",
+   "records": 374,
+   "geometry_type": "Point",
+   "target_geom_type": "geometry(Point)",
+   "encoding": "utf-8",
+   "srid": 0,
+   "prj_sha256": "98aaf3d1c0ecadf1a424a4536de261c3daf4e373697cb86c40c43b989daf52eb",
+   "primary_member": "harvard-full/doi_10_7910/DVN/ABPR9F/1884_xinjiang_qinghai.zip!4_1884_xinjiang_qinghai/ca1884_przh_utf8.shp",
+   "verify": {
+    "attr_rows": 374,
+    "geom_rows": 374,
+    "vertices": 0,
+    "parts": 374,
+    "fields": 11,
+    "ok": true,
+    "evidence": "verify-raw-points.txt:23"
+   }
+  },
+  {
+   "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___4e199b2d",
+   "records": 7,
+   "geometry_type": "Point",
+   "target_geom_type": "geometry(Point)",
+   "encoding": "utf-8",
+   "srid": 0,
+   "prj_sha256": "621c031446c3731218d03e5a22a94ad5952747ef0dc3381105a6f9177ef644db",
+   "primary_member": "harvard-full/doi_10_7910/DVN/HIMIVE/V3_Data_Archive.zip!shapefiles/v2_time_reg_pts_utf.ZIP/v2_time_reg_pts_utf.shp",
+   "verify": {
+    "attr_rows": 7,
+    "geom_rows": 7,
+    "vertices": 0,
+    "parts": 7,
+    "fields": 22,
+    "ok": true,
+    "evidence": "verify-raw-points.txt:24"
+   }
+  },
+  {
+   "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___553d838b",
+   "records": 24,
+   "geometry_type": "Point",
+   "target_geom_type": "geometry(Point)",
+   "encoding": "utf-8",
+   "srid": 0,
+   "prj_sha256": "6a189a7542f5fd9cb3b608575de4abb9ae46824fc9d8cfe711c04324994d651e",
+   "primary_member": "harvard-full/doi_10_7910/DVN/M7WEFY/v5_1820_prov_pts_utf.zip!v5_1820_prov_pts_utf.shp",
+   "verify": {
+    "attr_rows": 24,
+    "geom_rows": 24,
+    "vertices": 0,
+    "parts": 24,
+    "fields": 24,
+    "ok": true,
+    "evidence": "verify-raw-points.txt:25"
+   }
+  },
+  {
+   "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___56007093",
+   "records": 10,
+   "geometry_type": "Point",
+   "target_geom_type": "geometry(Point)",
+   "encoding": "gb18030",
+   "srid": 0,
+   "prj_sha256": "621c031446c3731218d03e5a22a94ad5952747ef0dc3381105a6f9177ef644db",
+   "primary_member": "harvard-full/doi_10_7910/DVN/ZZKZ6U/CHGIS_V2.zip!shapefiles/v2_1911_prov_pts_gb.ZIP/v2_1911_prov_pts.shp",
+   "verify": {
+    "attr_rows": 10,
+    "geom_rows": 10,
+    "vertices": 0,
+    "parts": 10,
+    "fields": 27,
+    "ok": true,
+    "evidence": "verify-raw-points.txt:26"
+   }
+  },
+  {
+   "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___5a8f0ee1",
+   "records": 266,
+   "geometry_type": "Point",
+   "target_geom_type": "geometry(Point)",
+   "encoding": "big5",
+   "srid": 0,
+   "prj_sha256": "6a189a7542f5fd9cb3b608575de4abb9ae46824fc9d8cfe711c04324994d651e",
+   "primary_member": "harvard-full/doi_10_7910/DVN/PDGOZ0/V4_Data_Archive.zip!shapefiles/v4_ras_1900_tibet_kham_pts.zip/v4_ras_1900_tibet_kham_pts.shp",
+   "verify": {
+    "attr_rows": 266,
+    "geom_rows": 266,
+    "vertices": 0,
+    "parts": 266,
+    "fields": 12,
+    "ok": true,
+    "evidence": "verify-raw-points.txt:27"
+   }
+  },
+  {
+   "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___62d61d5f",
+   "records": 24,
+   "geometry_type": "Point",
+   "target_geom_type": "geometry(Point)",
+   "encoding": "utf-8",
+   "srid": 0,
+   "prj_sha256": "6a189a7542f5fd9cb3b608575de4abb9ae46824fc9d8cfe711c04324994d651e",
+   "primary_member": "harvard-full/doi_10_7910/DVN/ST5KKM/v6_1820_prov_pts_utf.zip!v6_1820_prov_pts_utf.shp",
+   "verify": {
+    "attr_rows": 24,
+    "geom_rows": 24,
+    "vertices": 0,
+    "parts": 24,
+    "fields": 24,
+    "ok": true,
+    "evidence": "verify-raw-points.txt:28"
+   }
+  },
+  {
+   "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___683f3317",
+   "records": 24,
+   "geometry_type": "Point",
+   "target_geom_type": "geometry(Point)",
+   "encoding": "utf-8",
+   "srid": 0,
+   "prj_sha256": "621c031446c3731218d03e5a22a94ad5952747ef0dc3381105a6f9177ef644db",
+   "primary_member": "harvard-full/doi_10_7910/DVN/HIMIVE/V3_Data_Archive.zip!shapefiles/v2_1820_prov_pts_utf.ZIP/v2_1820_prov_pts_utf.shp",
+   "verify": {
+    "attr_rows": 24,
+    "geom_rows": 24,
+    "vertices": 0,
+    "parts": 24,
+    "fields": 28,
+    "ok": true,
+    "evidence": "verify-raw-points.txt:29"
+   }
+  },
+  {
+   "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___6e9b5ca7",
+   "records": 59,
+   "geometry_type": "Point",
+   "target_geom_type": "geometry(Point)",
+   "encoding": "big5",
+   "srid": 0,
+   "prj_sha256": "6a189a7542f5fd9cb3b608575de4abb9ae46824fc9d8cfe711c04324994d651e",
+   "primary_member": "harvard-full/doi_10_7910/DVN/PDGOZ0/V4_Data_Archive.zip!shapefiles/v4_ras_1884_tarim_pts.zip/v4_ras_1884_tarim_pts.shp",
+   "verify": {
+    "attr_rows": 59,
+    "geom_rows": 59,
+    "vertices": 0,
+    "parts": 59,
+    "fields": 12,
+    "ok": true,
+    "evidence": "verify-raw-points.txt:30"
+   }
+  },
+  {
+   "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___6eff252d",
+   "records": 24,
+   "geometry_type": "Point",
+   "target_geom_type": "geometry(Point)",
+   "encoding": "utf-8",
+   "srid": 0,
+   "prj_sha256": "6a189a7542f5fd9cb3b608575de4abb9ae46824fc9d8cfe711c04324994d651e",
+   "primary_member": "harvard-full/doi_10_7910/DVN/PDGOZ0/V4_Data_Archive.zip!shapefiles/v4_1820_prov_pts_utf.zip/v4_1820_prov_pts_utf.shp",
+   "verify": {
+    "attr_rows": 24,
+    "geom_rows": 24,
+    "vertices": 0,
+    "parts": 24,
+    "fields": 24,
+    "ok": true,
+    "evidence": "verify-raw-points.txt:31"
+   }
+  },
+  {
+   "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___6ffab880",
+   "records": 171,
+   "geometry_type": "Point",
+   "target_geom_type": "geometry(Point)",
+   "encoding": "ASCII_ONLY",
+   "srid": 0,
+   "prj_sha256": "98aaf3d1c0ecadf1a424a4536de261c3daf4e373697cb86c40c43b989daf52eb",
+   "primary_member": "harvard-full/doi_10_7910/DVN/J5U79Z/ChinaGasPipelines_2013.zip!ChinaGaslineNodes_2013.shp",
+   "verify": {
+    "attr_rows": 171,
+    "geom_rows": 171,
+    "vertices": 0,
+    "parts": 171,
+    "fields": 1,
+    "ok": true,
+    "evidence": "verify-raw-points.txt:32"
+   }
+  },
+  {
+   "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___71e854e1",
+   "records": 204,
+   "geometry_type": "Point",
+   "target_geom_type": "geometry(Point)",
+   "encoding": "utf-8",
+   "srid": 0,
+   "prj_sha256": "98aaf3d1c0ecadf1a424a4536de261c3daf4e373697cb86c40c43b989daf52eb",
+   "primary_member": "harvard-full/doi_10_7910/DVN/W6PFXR/Tibet_Monasteries_TBRC_V2_2014.zip!TBRC_Printeries_2014.shp",
+   "verify": {
+    "attr_rows": 204,
+    "geom_rows": 204,
+    "vertices": 0,
+    "parts": 204,
+    "fields": 7,
+    "ok": true,
+    "evidence": "verify-raw-points.txt:33"
+   }
+  },
+  {
+   "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___739ebfea",
+   "records": 301,
+   "geometry_type": "Point",
+   "target_geom_type": "geometry(Point)",
+   "encoding": "utf-8",
+   "srid": 0,
+   "prj_sha256": "6a189a7542f5fd9cb3b608575de4abb9ae46824fc9d8cfe711c04324994d651e",
+   "primary_member": "harvard-full/doi_10_7910/DVN/ST5KKM/v6_1820_pref_pts_utf.zip!v6_1820_pref_pts_utf.shp",
+   "verify": {
+    "attr_rows": 301,
+    "geom_rows": 301,
+    "vertices": 0,
+    "parts": 301,
+    "fields": 28,
+    "ok": true,
+    "evidence": "verify-raw-points.txt:34"
+   }
+  },
+  {
+   "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___751426c9",
+   "records": 374,
+   "geometry_type": "Point",
+   "target_geom_type": "geometry(Point)",
+   "encoding": "big5",
+   "srid": 0,
+   "prj_sha256": "621c031446c3731218d03e5a22a94ad5952747ef0dc3381105a6f9177ef644db",
+   "primary_member": "harvard-full/doi_10_7910/DVN/HIMIVE/V3_Data_Archive.zip!shapefiles/russ_1884_qinghai_pts.ZIP/ca1884_przh_ru.shp",
+   "verify": {
+    "attr_rows": 374,
+    "geom_rows": 374,
+    "vertices": 0,
+    "parts": 374,
+    "fields": 12,
+    "ok": true,
+    "evidence": "verify-raw-points.txt:35"
+   }
+  },
+  {
+   "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___7e6625de",
+   "records": 14,
+   "geometry_type": "Point",
+   "target_geom_type": "geometry(Point)",
+   "encoding": "utf-8",
+   "srid": 0,
+   "prj_sha256": "621c031446c3731218d03e5a22a94ad5952747ef0dc3381105a6f9177ef644db",
+   "primary_member": "harvard-full/doi_10_7910/DVN/HIMIVE/V3_Data_Archive.zip!shapefiles/v3_1911_prov_pts_utf.ZIP/v3_1911_prov_pts_utf.shp",
+   "verify": {
+    "attr_rows": 14,
+    "geom_rows": 14,
+    "vertices": 0,
+    "parts": 14,
+    "fields": 23,
+    "ok": true,
+    "evidence": "verify-raw-points.txt:36"
+   }
+  },
+  {
+   "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___81ef0f90",
+   "records": 356,
+   "geometry_type": "Point",
+   "target_geom_type": "geometry(Point)",
+   "encoding": "utf-8",
+   "srid": 0,
+   "prj_sha256": "98aaf3d1c0ecadf1a424a4536de261c3daf4e373697cb86c40c43b989daf52eb",
+   "primary_member": "harvard-full/doi_10_7910/DVN/W6PFXR/Tibet_Monasteries_TBRC_V2_2014.zip!TBRC_Major_Monasteries_2014.shp",
+   "verify": {
+    "attr_rows": 356,
+    "geom_rows": 356,
+    "vertices": 0,
+    "parts": 356,
+    "fields": 7,
+    "ok": true,
+    "evidence": "verify-raw-points.txt:37"
+   }
+  },
+  {
+   "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___885c243c",
+   "records": 7,
+   "geometry_type": "Point",
+   "target_geom_type": "geometry(Point)",
+   "encoding": "gb18030",
+   "srid": 0,
+   "prj_sha256": "621c031446c3731218d03e5a22a94ad5952747ef0dc3381105a6f9177ef644db",
+   "primary_member": "harvard-full/doi_10_7910/DVN/HIMIVE/V3_Data_Archive.zip!shapefiles/v2_time_reg_pts_gb.ZIP/v2_time_reg_pts_gb.shp",
+   "verify": {
+    "attr_rows": 7,
+    "geom_rows": 7,
+    "vertices": 0,
+    "parts": 7,
+    "fields": 22,
+    "ok": true,
+    "evidence": "verify-raw-points.txt:38"
+   }
+  },
+  {
+   "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___8c373562",
+   "records": 59,
+   "geometry_type": "Point",
+   "target_geom_type": "geometry(Point)",
+   "encoding": "big5",
+   "srid": 0,
+   "prj_sha256": "621c031446c3731218d03e5a22a94ad5952747ef0dc3381105a6f9177ef644db",
+   "primary_member": "harvard-full/doi_10_7910/DVN/HIMIVE/V3_Data_Archive.zip!shapefiles/russ_1884_tarim_pts.ZIP/ca1884route_przh_ru.shp",
+   "verify": {
+    "attr_rows": 59,
+    "geom_rows": 59,
+    "vertices": 0,
+    "parts": 59,
+    "fields": 12,
+    "ok": true,
+    "evidence": "verify-raw-points.txt:39"
+   }
+  },
+  {
+   "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___8dffe524",
+   "records": 160,
+   "geometry_type": "PolyLine",
+   "target_geom_type": "geometry(MultiLineString)",
+   "encoding": "ASCII_ONLY",
+   "srid": 0,
+   "prj_sha256": "6a189a7542f5fd9cb3b608575de4abb9ae46824fc9d8cfe711c04324994d651e",
+   "primary_member": "harvard-full/doi_10_7910/DVN/M7WEFY/v5_1820_coast_lin.zip!v5_1820_coast_lin.shp",
+   "verify": {
+    "attr_rows": 160,
+    "geom_rows": 160,
+    "vertices": 34683,
+    "parts": 455,
+    "fields": 3,
+    "ok": true,
+    "evidence": "verify-raw-73.txt:5"
+   }
+  },
+  {
+   "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___90da5369",
+   "records": 160,
+   "geometry_type": "PolyLine",
+   "target_geom_type": "geometry(MultiLineString)",
+   "encoding": "ASCII_ONLY",
+   "srid": 0,
+   "prj_sha256": "621c031446c3731218d03e5a22a94ad5952747ef0dc3381105a6f9177ef644db",
+   "primary_member": "harvard-full/doi_10_7910/DVN/ZZKZ6U/CHGIS_V2.zip!shapefiles/v2_1820_cst_lin_av.ZIP/chgis_v1_cst_lin.shp",
+   "verify": {
+    "attr_rows": 160,
+    "geom_rows": 160,
+    "vertices": 34683,
+    "parts": 455,
+    "fields": 3,
+    "ok": true,
+    "evidence": "verify-raw-73.txt:9"
+   }
+  },
+  {
+   "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___90e63677",
+   "records": 312,
+   "geometry_type": "Point",
+   "target_geom_type": "geometry(Point)",
+   "encoding": "utf-8",
+   "srid": 0,
+   "prj_sha256": "621c031446c3731218d03e5a22a94ad5952747ef0dc3381105a6f9177ef644db",
+   "primary_member": "harvard-full/doi_10_7910/DVN/HIMIVE/V3_Data_Archive.zip!shapefiles/v3_time_prov_pts_utf.ZIP/v3_time_prov_pts_utf.shp",
+   "verify": {
+    "attr_rows": 312,
+    "geom_rows": 312,
+    "vertices": 0,
+    "parts": 312,
+    "fields": 23,
+    "ok": true,
+    "evidence": "verify-raw-points.txt:40"
+   }
+  },
+  {
+   "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___968728d9",
+   "records": 212,
+   "geometry_type": "Point",
+   "target_geom_type": "geometry(Point)",
+   "encoding": "utf-8",
+   "srid": 0,
+   "prj_sha256": "621c031446c3731218d03e5a22a94ad5952747ef0dc3381105a6f9177ef644db",
+   "primary_member": "harvard-full/doi_10_7910/DVN/HIMIVE/V3_Data_Archive.zip!shapefiles/v3_1911_pref_pts_utf.ZIP/v3_1911_pref_pts_utf.shp",
+   "verify": {
+    "attr_rows": 212,
+    "geom_rows": 212,
+    "vertices": 0,
+    "parts": 212,
+    "fields": 25,
+    "ok": true,
+    "evidence": "verify-raw-points.txt:41"
+   }
+  },
+  {
+   "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___988437ce",
+   "records": 301,
+   "geometry_type": "Point",
+   "target_geom_type": "geometry(Point)",
+   "encoding": "utf-8",
+   "srid": 0,
+   "prj_sha256": "6a189a7542f5fd9cb3b608575de4abb9ae46824fc9d8cfe711c04324994d651e",
+   "primary_member": "harvard-full/doi_10_7910/DVN/M7WEFY/v5_1820_pref_pts_utf.zip!v5_1820_pref_pts_utf.shp",
+   "verify": {
+    "attr_rows": 301,
+    "geom_rows": 301,
+    "vertices": 0,
+    "parts": 301,
+    "fields": 28,
+    "ok": true,
+    "evidence": "verify-raw-points.txt:42"
+   }
+  },
+  {
+   "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___9b065617",
+   "records": 24,
+   "geometry_type": "Point",
+   "target_geom_type": "geometry(Point)",
+   "encoding": "utf-8",
+   "srid": 0,
+   "prj_sha256": "6a189a7542f5fd9cb3b608575de4abb9ae46824fc9d8cfe711c04324994d651e",
+   "primary_member": "harvard-full/doi_10_7910/DVN/HHVVHX/v6_1911_prov_pts_utf.zip!v6_1911_prov_pts_utf.shp",
+   "verify": {
+    "attr_rows": 24,
+    "geom_rows": 24,
+    "vertices": 0,
+    "parts": 24,
+    "fields": 25,
+    "ok": true,
+    "evidence": "verify-raw-points.txt:43"
+   }
+  },
+  {
+   "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___9ea10f01",
+   "records": 6,
+   "geometry_type": "MultiPoint",
+   "target_geom_type": "geometry(MultiPoint)",
+   "encoding": "utf-8",
+   "srid": 0,
+   "prj_sha256": "6a189a7542f5fd9cb3b608575de4abb9ae46824fc9d8cfe711c04324994d651e",
+   "primary_member": "harvard-full/doi_10_7910/DVN/PDGOZ0/V4_Data_Archive.zip!shapefiles/v4_time_reg_pts_utf.zip/v4_time_reg_pts_utf.shp",
+   "verify": {
+    "attr_rows": 6,
+    "geom_rows": 6,
+    "vertices": 0,
+    "parts": 6,
+    "fields": 22,
+    "ok": true,
+    "evidence": "verify-raw-points.txt:44"
+   }
+  },
+  {
+   "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___a1d1d242",
+   "records": 24,
+   "geometry_type": "Point",
+   "target_geom_type": "geometry(Point)",
+   "encoding": "utf-8",
+   "srid": 0,
+   "prj_sha256": "621c031446c3731218d03e5a22a94ad5952747ef0dc3381105a6f9177ef644db",
+   "primary_member": "harvard-full/doi_10_7910/DVN/ZZKZ6U/CHGIS_V2.zip!shapefiles/v2_1820_prov_pts_utf.ZIP/v2_1820_prov_pts_utf.shp",
+   "verify": {
+    "attr_rows": 24,
+    "geom_rows": 24,
+    "vertices": 0,
+    "parts": 24,
+    "fields": 28,
+    "ok": true,
+    "evidence": "verify-raw-points.txt:45"
+   }
+  },
+  {
+   "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___a46f981c",
+   "records": 155,
+   "geometry_type": "Point",
+   "target_geom_type": "geometry(Point)",
+   "encoding": "big5",
+   "srid": 0,
+   "prj_sha256": "98aaf3d1c0ecadf1a424a4536de261c3daf4e373697cb86c40c43b989daf52eb",
+   "primary_member": "harvard-full/doi_10_7910/DVN/RXP4AA/eastasia1871_przh_ru.zip!1_eastasia1871_przh_ru/eastasia1871_przh_1251.shp",
+   "verify": {
+    "attr_rows": 155,
+    "geom_rows": 155,
+    "vertices": 0,
+    "parts": 155,
+    "fields": 11,
+    "ok": true,
+    "evidence": "verify-raw-points.txt:46"
+   }
+  },
+  {
+   "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___a66b2bb0",
+   "records": 301,
+   "geometry_type": "Point",
+   "target_geom_type": "geometry(Point)",
+   "encoding": "gb18030",
+   "srid": 0,
+   "prj_sha256": "621c031446c3731218d03e5a22a94ad5952747ef0dc3381105a6f9177ef644db",
+   "primary_member": "harvard-full/doi_10_7910/DVN/HIMIVE/V3_Data_Archive.zip!shapefiles/v2_1820_pref_pts_gb.ZIP/v2_1820_pref_pts_gb.shp",
+   "verify": {
+    "attr_rows": 301,
+    "geom_rows": 301,
+    "vertices": 0,
+    "parts": 301,
+    "fields": 28,
+    "ok": true,
+    "evidence": "verify-raw-points.txt:47"
+   }
+  },
+  {
+   "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___b19c5f6e",
+   "records": 301,
+   "geometry_type": "Point",
+   "target_geom_type": "geometry(Point)",
+   "encoding": "gb18030",
+   "srid": 0,
+   "prj_sha256": "621c031446c3731218d03e5a22a94ad5952747ef0dc3381105a6f9177ef644db",
+   "primary_member": "harvard-full/doi_10_7910/DVN/ZZKZ6U/CHGIS_V2.zip!shapefiles/v2_1820_pref_pts_gb.ZIP/v2_1820_pref_pts_gb.shp",
+   "verify": {
+    "attr_rows": 301,
+    "geom_rows": 301,
+    "vertices": 0,
+    "parts": 301,
+    "fields": 28,
+    "ok": true,
+    "evidence": "verify-raw-points.txt:48"
+   }
+  },
+  {
+   "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___b8b7aa9e",
+   "records": 17,
+   "geometry_type": "MultiPoint",
+   "target_geom_type": "geometry(MultiPoint)",
+   "encoding": "utf-8",
+   "srid": 0,
+   "prj_sha256": "6a189a7542f5fd9cb3b608575de4abb9ae46824fc9d8cfe711c04324994d651e",
+   "primary_member": "harvard-full/doi_10_7910/DVN/PDGOZ0/V4_Data_Archive.zip!shapefiles/v4_1911_prov_pts_utf.zip/v4_1911_prov_pts_utf.shp",
+   "verify": {
+    "attr_rows": 17,
+    "geom_rows": 17,
+    "vertices": 0,
+    "parts": 17,
+    "fields": 28,
+    "ok": true,
+    "evidence": "verify-raw-points.txt:49"
+   }
+  },
+  {
+   "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___bad62dd5",
+   "records": 79,
+   "geometry_type": "PolyLineZ",
+   "target_geom_type": "geometry(MultiLineStringZ)",
+   "encoding": "utf-8",
+   "srid": 0,
+   "prj_sha256": "98aaf3d1c0ecadf1a424a4536de261c3daf4e373697cb86c40c43b989daf52eb",
+   "primary_member": "harvard-full/doi_10_7910/DVN/JIISNB/China_HSR_2016_lines.zip!China_HSR_2016_lines.shp",
+   "verify": {
+    "attr_rows": 79,
+    "geom_rows": 79,
+    "vertices": 22418,
+    "parts": 142,
+    "fields": 6,
+    "ok": true,
+    "evidence": "verify-raw-73.txt:1"
+   }
+  },
+  {
+   "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___bd85a6dc",
+   "records": 24,
+   "geometry_type": "Point",
+   "target_geom_type": "geometry(Point)",
+   "encoding": "gb18030",
+   "srid": 0,
+   "prj_sha256": "6a189a7542f5fd9cb3b608575de4abb9ae46824fc9d8cfe711c04324994d651e",
+   "primary_member": "harvard-full/doi_10_7910/DVN/PDGOZ0/V4_Data_Archive.zip!shapefiles/v4_1820_prov_pts_gbk.zip/v4_1820_prov_pts_gbk.shp",
+   "verify": {
+    "attr_rows": 24,
+    "geom_rows": 24,
+    "vertices": 0,
+    "parts": 24,
+    "fields": 24,
+    "ok": true,
+    "evidence": "verify-raw-points.txt:50"
+   }
+  },
+  {
+   "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___bf0372b1",
+   "records": 355,
+   "geometry_type": "Point",
+   "target_geom_type": "geometry(Point)",
+   "encoding": "utf-8",
+   "srid": 0,
+   "prj_sha256": "6a189a7542f5fd9cb3b608575de4abb9ae46824fc9d8cfe711c04324994d651e",
+   "primary_member": "harvard-full/doi_10_7910/DVN/HHVVHX/v6_1911_pref_pts_utf.zip!v6_1911_pref_pts_utf.shp",
+   "verify": {
+    "attr_rows": 355,
+    "geom_rows": 355,
+    "vertices": 0,
+    "parts": 355,
+    "fields": 27,
+    "ok": true,
+    "evidence": "verify-raw-points.txt:51"
+   }
+  },
+  {
+   "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___c41678da",
+   "records": 5,
+   "geometry_type": "PolyLine",
+   "target_geom_type": "geometry(MultiLineString)",
+   "encoding": "utf-8",
+   "srid": 0,
+   "prj_sha256": "ce820bf291c63f45817cc7f58a724d1482036bbb5d1e0da3dd59ff0d4df0ef60",
+   "primary_member": "harvard-full/doi_10_7910/DVN/VJHPVK/TeaHorse_Major_Routes__2016-04-08.zip!TeaHorse_Major_Routes__2016-04-08.shp",
+   "verify": {
+    "attr_rows": 5,
+    "geom_rows": 5,
+    "vertices": 75,
+    "parts": 5,
+    "fields": 6,
+    "ok": true,
+    "evidence": "verify-raw-73.txt:13"
+   }
+  },
+  {
+   "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___c6194056",
+   "records": 6,
+   "geometry_type": "MultiPoint",
+   "target_geom_type": "geometry(MultiPoint)",
+   "encoding": "gb18030",
+   "srid": 0,
+   "prj_sha256": "6a189a7542f5fd9cb3b608575de4abb9ae46824fc9d8cfe711c04324994d651e",
+   "primary_member": "harvard-full/doi_10_7910/DVN/PDGOZ0/V4_Data_Archive.zip!shapefiles/v4_time_reg_pts_gbk.zip/v4_time_reg_pts_gbk.shp",
+   "verify": {
+    "attr_rows": 6,
+    "geom_rows": 6,
+    "vertices": 0,
+    "parts": 6,
+    "fields": 22,
+    "ok": true,
+    "evidence": "verify-raw-points.txt:52"
+   }
+  },
+  {
+   "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___c7bda14c",
+   "records": 17,
+   "geometry_type": "MultiPoint",
+   "target_geom_type": "geometry(MultiPoint)",
+   "encoding": "gb18030",
+   "srid": 0,
+   "prj_sha256": "6a189a7542f5fd9cb3b608575de4abb9ae46824fc9d8cfe711c04324994d651e",
+   "primary_member": "harvard-full/doi_10_7910/DVN/PDGOZ0/V4_Data_Archive.zip!shapefiles/v4_1911_prov_pts_gbk.zip/v4_1911_prov_pts_gbk.shp",
+   "verify": {
+    "attr_rows": 17,
+    "geom_rows": 17,
+    "vertices": 0,
+    "parts": 17,
+    "fields": 28,
+    "ok": true,
+    "evidence": "verify-raw-points.txt:53"
+   }
+  },
+  {
+   "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___cb83a1eb",
+   "records": 266,
+   "geometry_type": "Point",
+   "target_geom_type": "geometry(Point)",
+   "encoding": "big5",
+   "srid": 0,
+   "prj_sha256": "621c031446c3731218d03e5a22a94ad5952747ef0dc3381105a6f9177ef644db",
+   "primary_member": "harvard-full/doi_10_7910/DVN/HIMIVE/V3_Data_Archive.zip!shapefiles/russ_1900_kham_pts.ZIP/kam1900_koz_ru.shp",
+   "verify": {
+    "attr_rows": 266,
+    "geom_rows": 266,
+    "vertices": 0,
+    "parts": 266,
+    "fields": 12,
+    "ok": true,
+    "evidence": "verify-raw-points.txt:54"
+   }
+  },
+  {
+   "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___cb8506bb",
+   "records": 206,
+   "geometry_type": "Point",
+   "target_geom_type": "geometry(Point)",
+   "encoding": "big5",
+   "srid": 0,
+   "prj_sha256": "98aaf3d1c0ecadf1a424a4536de261c3daf4e373697cb86c40c43b989daf52eb",
+   "primary_member": "harvard-full/doi_10_7910/DVN/2CVTR0/jp_toku_dmyo_pts.ZIP!jp_toku_dmyo_pts.shp",
+   "verify": {
+    "attr_rows": 206,
+    "geom_rows": 206,
+    "vertices": 0,
+    "parts": 206,
+    "fields": 17,
+    "ok": true,
+    "evidence": "verify-raw-points.txt:55"
+   }
+  },
+  {
+   "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___cd442878",
+   "records": 160,
+   "geometry_type": "PolyLine",
+   "target_geom_type": "geometry(MultiLineString)",
+   "encoding": "ASCII_ONLY",
+   "srid": 0,
+   "prj_sha256": "621c031446c3731218d03e5a22a94ad5952747ef0dc3381105a6f9177ef644db",
+   "primary_member": "harvard-full/doi_10_7910/DVN/HIMIVE/V3_Data_Archive.zip!shapefiles/v2_1820_cst_lin_av.ZIP/chgis_v1_cst_lin.shp",
+   "verify": {
+    "attr_rows": 160,
+    "geom_rows": 160,
+    "vertices": 34683,
+    "parts": 455,
+    "fields": 3,
+    "ok": true,
+    "evidence": "verify-raw-73.txt:3"
+   }
+  },
+  {
+   "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___d0b2358f",
+   "records": 24,
+   "geometry_type": "Point",
+   "target_geom_type": "geometry(Point)",
+   "encoding": "utf-8",
+   "srid": 0,
+   "prj_sha256": "6a189a7542f5fd9cb3b608575de4abb9ae46824fc9d8cfe711c04324994d651e",
+   "primary_member": "harvard-full/doi_10_7910/DVN/M7WEFY/v5_1911_prov_pts_utf.zip!v5_1911_prov_pts_utf.shp",
+   "verify": {
+    "attr_rows": 24,
+    "geom_rows": 24,
+    "vertices": 0,
+    "parts": 24,
+    "fields": 25,
+    "ok": true,
+    "evidence": "verify-raw-points.txt:56"
+   }
+  },
+  {
+   "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___d2e2ec88",
+   "records": 37,
+   "geometry_type": "PolyLine",
+   "target_geom_type": "geometry(MultiLineString)",
+   "encoding": "utf-8",
+   "srid": 0,
+   "prj_sha256": "ce820bf291c63f45817cc7f58a724d1482036bbb5d1e0da3dd59ff0d4df0ef60",
+   "primary_member": "harvard-full/doi_10_7910/DVN/VJHPVK/TeaHorse_Minor_Routes_2016-04-08.zip!TeaHorse_Minor_Routes_2016-04-08.shp",
+   "verify": {
+    "attr_rows": 37,
+    "geom_rows": 37,
+    "vertices": 279,
+    "parts": 37,
+    "fields": 6,
+    "ok": true,
+    "evidence": "verify-raw-73.txt:11"
+   }
+  },
+  {
+   "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___d73e178f",
+   "records": 7,
+   "geometry_type": "Point",
+   "target_geom_type": "geometry(Point)",
+   "encoding": "gb18030",
+   "srid": 0,
+   "prj_sha256": "621c031446c3731218d03e5a22a94ad5952747ef0dc3381105a6f9177ef644db",
+   "primary_member": "harvard-full/doi_10_7910/DVN/ZZKZ6U/CHGIS_V2.zip!shapefiles/v2_time_reg_pts_gb.ZIP/v2_time_reg_pts_gb.shp",
+   "verify": {
+    "attr_rows": 7,
+    "geom_rows": 7,
+    "vertices": 0,
+    "parts": 7,
+    "fields": 22,
+    "ok": true,
+    "evidence": "verify-raw-points.txt:57"
+   }
+  },
+  {
+   "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___dccd835a",
+   "records": 312,
+   "geometry_type": "MultiPoint",
+   "target_geom_type": "geometry(MultiPoint)",
+   "encoding": "gb18030",
+   "srid": 0,
+   "prj_sha256": "6a189a7542f5fd9cb3b608575de4abb9ae46824fc9d8cfe711c04324994d651e",
+   "primary_member": "harvard-full/doi_10_7910/DVN/PDGOZ0/V4_Data_Archive.zip!shapefiles/v4_time_prov_pts_gbk.zip/v4_time_prov_pts_gbk.shp",
+   "verify": {
+    "attr_rows": 312,
+    "geom_rows": 312,
+    "vertices": 0,
+    "parts": 312,
+    "fields": 24,
+    "ok": true,
+    "evidence": "verify-raw-points.txt:58"
+   }
+  },
+  {
+   "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___dfd4726f",
+   "records": 301,
+   "geometry_type": "Point",
+   "target_geom_type": "geometry(Point)",
+   "encoding": "gb18030",
+   "srid": 0,
+   "prj_sha256": "6a189a7542f5fd9cb3b608575de4abb9ae46824fc9d8cfe711c04324994d651e",
+   "primary_member": "harvard-full/doi_10_7910/DVN/PDGOZ0/V4_Data_Archive.zip!shapefiles/v4_1820_pref_pts_gbk.zip/v4_1820_pref_pts_gbk.shp",
+   "verify": {
+    "attr_rows": 301,
+    "geom_rows": 301,
+    "vertices": 0,
+    "parts": 301,
+    "fields": 28,
+    "ok": true,
+    "evidence": "verify-raw-points.txt:59"
+   }
+  },
+  {
+   "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___e733790d",
+   "records": 301,
+   "geometry_type": "Point",
+   "target_geom_type": "geometry(Point)",
+   "encoding": "utf-8",
+   "srid": 0,
+   "prj_sha256": "621c031446c3731218d03e5a22a94ad5952747ef0dc3381105a6f9177ef644db",
+   "primary_member": "harvard-full/doi_10_7910/DVN/HIMIVE/V3_Data_Archive.zip!shapefiles/v2_1820_pref_pts_utf.ZIP/v2_1820_pref_pts_utf.shp",
+   "verify": {
+    "attr_rows": 301,
+    "geom_rows": 301,
+    "vertices": 0,
+    "parts": 301,
+    "fields": 28,
+    "ok": true,
+    "evidence": "verify-raw-points.txt:60"
+   }
+  },
+  {
+   "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___e8792589",
+   "records": 374,
+   "geometry_type": "Point",
+   "target_geom_type": "geometry(Point)",
+   "encoding": "big5",
+   "srid": 0,
+   "prj_sha256": "98aaf3d1c0ecadf1a424a4536de261c3daf4e373697cb86c40c43b989daf52eb",
+   "primary_member": "harvard-full/doi_10_7910/DVN/ABPR9F/1884_xinjiang_qinghai.zip!4_1884_xinjiang_qinghai/ca1884_przh_1251.shp",
+   "verify": {
+    "attr_rows": 374,
+    "geom_rows": 374,
+    "vertices": 0,
+    "parts": 374,
+    "fields": 11,
+    "ok": true,
+    "evidence": "verify-raw-points.txt:61"
+   }
+  },
+  {
+   "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___edd8bfae",
+   "records": 270,
+   "geometry_type": "MultiPoint",
+   "target_geom_type": "geometry(MultiPoint)",
+   "encoding": "gb18030",
+   "srid": 0,
+   "prj_sha256": "6a189a7542f5fd9cb3b608575de4abb9ae46824fc9d8cfe711c04324994d651e",
+   "primary_member": "harvard-full/doi_10_7910/DVN/PDGOZ0/V4_Data_Archive.zip!shapefiles/v4_1911_pref_pts_gbk.zip/v4_1911_pref_pts_gbk.shp",
+   "verify": {
+    "attr_rows": 270,
+    "geom_rows": 270,
+    "vertices": 0,
+    "parts": 270,
+    "fields": 30,
+    "ok": true,
+    "evidence": "verify-raw-points.txt:62"
+   }
+  },
+  {
+   "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___f12e736a",
+   "records": 160,
+   "geometry_type": "PolyLine",
+   "target_geom_type": "geometry(MultiLineString)",
+   "encoding": "ASCII_ONLY",
+   "srid": 0,
+   "prj_sha256": "6a189a7542f5fd9cb3b608575de4abb9ae46824fc9d8cfe711c04324994d651e",
+   "primary_member": "harvard-full/doi_10_7910/DVN/PDGOZ0/V4_Data_Archive.zip!shapefiles/v4_1820_coast_lin.zip/v4_1820_coast_lin.shp",
+   "verify": {
+    "attr_rows": 160,
+    "geom_rows": 160,
+    "vertices": 34683,
+    "parts": 455,
+    "fields": 3,
+    "ok": true,
+    "evidence": "verify-raw-73.txt:7"
+   }
+  },
+  {
+   "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___f73681db",
+   "records": 301,
+   "geometry_type": "Point",
+   "target_geom_type": "geometry(Point)",
+   "encoding": "utf-8",
+   "srid": 0,
+   "prj_sha256": "6a189a7542f5fd9cb3b608575de4abb9ae46824fc9d8cfe711c04324994d651e",
+   "primary_member": "harvard-full/doi_10_7910/DVN/PDGOZ0/V4_Data_Archive.zip!shapefiles/v4_1820_pref_pts_utf.zip/v4_1820_pref_pts_utf.shp",
+   "verify": {
+    "attr_rows": 301,
+    "geom_rows": 301,
+    "vertices": 0,
+    "parts": 301,
+    "fields": 28,
+    "ok": true,
+    "evidence": "verify-raw-points.txt:63"
+   }
+  },
+  {
+   "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___f88468d4",
+   "records": 24,
+   "geometry_type": "Point",
+   "target_geom_type": "geometry(Point)",
+   "encoding": "gb18030",
+   "srid": 0,
+   "prj_sha256": "621c031446c3731218d03e5a22a94ad5952747ef0dc3381105a6f9177ef644db",
+   "primary_member": "harvard-full/doi_10_7910/DVN/HIMIVE/V3_Data_Archive.zip!shapefiles/v2_1820_prov_pts_gb.ZIP/v2_1820_prov_pts_gb.shp",
+   "verify": {
+    "attr_rows": 24,
+    "geom_rows": 24,
+    "vertices": 0,
+    "parts": 24,
+    "fields": 28,
+    "ok": true,
+    "evidence": "verify-raw-points.txt:64"
+   }
+  },
+  {
+   "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___fa6bf3e1",
+   "records": 155,
+   "geometry_type": "Point",
+   "target_geom_type": "geometry(Point)",
+   "encoding": "big5",
+   "srid": 0,
+   "prj_sha256": "621c031446c3731218d03e5a22a94ad5952747ef0dc3381105a6f9177ef644db",
+   "primary_member": "harvard-full/doi_10_7910/DVN/HIMIVE/V3_Data_Archive.zip!shapefiles/russ_1871_neimeng_pts.ZIP/eastasia1871_przh_ru.shp",
+   "verify": {
+    "attr_rows": 155,
+    "geom_rows": 155,
+    "vertices": 0,
+    "parts": 155,
+    "fields": 12,
+    "ok": true,
+    "evidence": "verify-raw-points.txt:65"
+   }
+  }
+ ]
+}

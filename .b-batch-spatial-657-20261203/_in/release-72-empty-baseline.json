@@ -1,0 +1,1023 @@
+[
+ {
+  "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___011afb6c",
+  "suffix": "011afb6c",
+  "contract_records": 312,
+  "encoding": "gb18030",
+  "geom_type": "geometry(Point)",
+  "shape_type": 1,
+  "shp_records": 312,
+  "null_shapes": 0,
+  "part_hist": {
+   "1": 312
+  },
+  "status": "ok"
+ },
+ {
+  "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___05959c2b",
+  "suffix": "05959c2b",
+  "contract_records": 374,
+  "encoding": "big5",
+  "geom_type": "geometry(Point)",
+  "shape_type": 1,
+  "shp_records": 374,
+  "null_shapes": 0,
+  "part_hist": {
+   "1": 374
+  },
+  "status": "ok"
+ },
+ {
+  "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___059b1726",
+  "suffix": "059b1726",
+  "contract_records": 137,
+  "encoding": "utf-8",
+  "geom_type": "geometry(Point)",
+  "shape_type": 1,
+  "shp_records": 137,
+  "null_shapes": 0,
+  "part_hist": {
+   "1": 137
+  },
+  "status": "ok"
+ },
+ {
+  "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___06bdb077",
+  "suffix": "06bdb077",
+  "contract_records": 375,
+  "encoding": "utf-8",
+  "geom_type": "geometry(Point)",
+  "shape_type": 1,
+  "shp_records": 375,
+  "null_shapes": 0,
+  "part_hist": {
+   "1": 375
+  },
+  "status": "ok"
+ },
+ {
+  "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___0c812c68",
+  "suffix": "0c812c68",
+  "contract_records": 24,
+  "encoding": "gb18030",
+  "geom_type": "geometry(Point)",
+  "shape_type": 1,
+  "shp_records": 24,
+  "null_shapes": 0,
+  "part_hist": {
+   "1": 24
+  },
+  "status": "ok"
+ },
+ {
+  "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___0fd48bd3",
+  "suffix": "0fd48bd3",
+  "contract_records": 10,
+  "encoding": "utf-8",
+  "geom_type": "geometry(Point)",
+  "shape_type": 1,
+  "shp_records": 10,
+  "null_shapes": 0,
+  "part_hist": {
+   "1": 10
+  },
+  "status": "ok"
+ },
+ {
+  "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___11c180d1",
+  "suffix": "11c180d1",
+  "contract_records": 301,
+  "encoding": "utf-8",
+  "geom_type": "geometry(Point)",
+  "shape_type": 1,
+  "shp_records": 301,
+  "null_shapes": 0,
+  "part_hist": {
+   "1": 301
+  },
+  "status": "ok"
+ },
+ {
+  "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___136a489f",
+  "suffix": "136a489f",
+  "contract_records": 14,
+  "encoding": "gb18030",
+  "geom_type": "geometry(Point)",
+  "shape_type": 1,
+  "shp_records": 14,
+  "null_shapes": 0,
+  "part_hist": {
+   "1": 14
+  },
+  "status": "ok"
+ },
+ {
+  "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___212936df",
+  "suffix": "212936df",
+  "contract_records": 312,
+  "encoding": "big5",
+  "geom_type": "geometry(MultiPoint)",
+  "shape_type": 8,
+  "shp_records": 312,
+  "null_shapes": 0,
+  "part_hist": {
+   "1": 312
+  },
+  "status": "ok"
+ },
+ {
+  "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___235e5633",
+  "suffix": "235e5633",
+  "contract_records": 155,
+  "encoding": "big5",
+  "geom_type": "geometry(Point)",
+  "shape_type": 1,
+  "shp_records": 155,
+  "null_shapes": 0,
+  "part_hist": {
+   "1": 155
+  },
+  "status": "ok"
+ },
+ {
+  "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___24948fa2",
+  "suffix": "24948fa2",
+  "contract_records": 155,
+  "encoding": "utf-8",
+  "geom_type": "geometry(Point)",
+  "shape_type": 1,
+  "shp_records": 155,
+  "null_shapes": 0,
+  "part_hist": {
+   "1": 155
+  },
+  "status": "ok"
+ },
+ {
+  "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___25d12fb7",
+  "suffix": "25d12fb7",
+  "contract_records": 59,
+  "encoding": "big5",
+  "geom_type": "geometry(Point)",
+  "shape_type": 1,
+  "shp_records": 59,
+  "null_shapes": 0,
+  "part_hist": {
+   "1": 59
+  },
+  "status": "ok"
+ },
+ {
+  "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___2846fa3d",
+  "suffix": "2846fa3d",
+  "contract_records": 270,
+  "encoding": "utf-8",
+  "geom_type": "geometry(MultiPoint)",
+  "shape_type": 8,
+  "shp_records": 270,
+  "null_shapes": 0,
+  "part_hist": {
+   "1": 270
+  },
+  "status": "ok"
+ },
+ {
+  "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___305dae24",
+  "suffix": "305dae24",
+  "contract_records": 7,
+  "encoding": "utf-8",
+  "geom_type": "geometry(Point)",
+  "shape_type": 1,
+  "shp_records": 7,
+  "null_shapes": 0,
+  "part_hist": {
+   "1": 7
+  },
+  "status": "ok"
+ },
+ {
+  "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___32401a5e",
+  "suffix": "32401a5e",
+  "contract_records": 285,
+  "encoding": "utf-8",
+  "geom_type": "geometry(Point)",
+  "shape_type": 1,
+  "shp_records": 285,
+  "null_shapes": 0,
+  "part_hist": {
+   "1": 285
+  },
+  "status": "ok"
+ },
+ {
+  "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___32de5c6a",
+  "suffix": "32de5c6a",
+  "contract_records": 111,
+  "encoding": "utf-8",
+  "geom_type": "geometry(Point)",
+  "shape_type": 1,
+  "shp_records": 111,
+  "null_shapes": 0,
+  "part_hist": {
+   "1": 111
+  },
+  "status": "ok"
+ },
+ {
+  "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___3722098b",
+  "suffix": "3722098b",
+  "contract_records": 114,
+  "encoding": "utf-8",
+  "geom_type": "geometry(Point)",
+  "shape_type": 1,
+  "shp_records": 114,
+  "null_shapes": 0,
+  "part_hist": {
+   "1": 114
+  },
+  "status": "ok"
+ },
+ {
+  "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___390e4305",
+  "suffix": "390e4305",
+  "contract_records": 212,
+  "encoding": "utf-8",
+  "geom_type": "geometry(Point)",
+  "shape_type": 1,
+  "shp_records": 212,
+  "null_shapes": 0,
+  "part_hist": {
+   "1": 212
+  },
+  "status": "ok"
+ },
+ {
+  "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___3eb5ad68",
+  "suffix": "3eb5ad68",
+  "contract_records": 155,
+  "encoding": "big5",
+  "geom_type": "geometry(Point)",
+  "shape_type": 1,
+  "shp_records": 155,
+  "null_shapes": 0,
+  "part_hist": {
+   "1": 155
+  },
+  "status": "ok"
+ },
+ {
+  "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___3fa3a37b",
+  "suffix": "3fa3a37b",
+  "contract_records": 266,
+  "encoding": "big5",
+  "geom_type": "geometry(Point)",
+  "shape_type": 1,
+  "shp_records": 266,
+  "null_shapes": 0,
+  "part_hist": {
+   "1": 266
+  },
+  "status": "ok"
+ },
+ {
+  "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___40fad993",
+  "suffix": "40fad993",
+  "contract_records": 355,
+  "encoding": "utf-8",
+  "geom_type": "geometry(Point)",
+  "shape_type": 1,
+  "shp_records": 355,
+  "null_shapes": 0,
+  "part_hist": {
+   "1": 355
+  },
+  "status": "ok"
+ },
+ {
+  "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___467d9024",
+  "suffix": "467d9024",
+  "contract_records": 312,
+  "encoding": "big5",
+  "geom_type": "geometry(MultiPoint)",
+  "shape_type": 8,
+  "shp_records": 312,
+  "null_shapes": 0,
+  "part_hist": {
+   "1": 312
+  },
+  "status": "ok"
+ },
+ {
+  "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___4701b65f",
+  "suffix": "4701b65f",
+  "contract_records": 374,
+  "encoding": "utf-8",
+  "geom_type": "geometry(Point)",
+  "shape_type": 1,
+  "shp_records": 374,
+  "null_shapes": 0,
+  "part_hist": {
+   "1": 374
+  },
+  "status": "ok"
+ },
+ {
+  "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___4e199b2d",
+  "suffix": "4e199b2d",
+  "contract_records": 7,
+  "encoding": "utf-8",
+  "geom_type": "geometry(Point)",
+  "shape_type": 1,
+  "shp_records": 7,
+  "null_shapes": 0,
+  "part_hist": {
+   "1": 7
+  },
+  "status": "ok"
+ },
+ {
+  "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___553d838b",
+  "suffix": "553d838b",
+  "contract_records": 24,
+  "encoding": "utf-8",
+  "geom_type": "geometry(Point)",
+  "shape_type": 1,
+  "shp_records": 24,
+  "null_shapes": 0,
+  "part_hist": {
+   "1": 24
+  },
+  "status": "ok"
+ },
+ {
+  "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___56007093",
+  "suffix": "56007093",
+  "contract_records": 10,
+  "encoding": "gb18030",
+  "geom_type": "geometry(Point)",
+  "shape_type": 1,
+  "shp_records": 10,
+  "null_shapes": 0,
+  "part_hist": {
+   "1": 10
+  },
+  "status": "ok"
+ },
+ {
+  "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___5a8f0ee1",
+  "suffix": "5a8f0ee1",
+  "contract_records": 266,
+  "encoding": "big5",
+  "geom_type": "geometry(Point)",
+  "shape_type": 1,
+  "shp_records": 266,
+  "null_shapes": 0,
+  "part_hist": {
+   "1": 266
+  },
+  "status": "ok"
+ },
+ {
+  "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___62d61d5f",
+  "suffix": "62d61d5f",
+  "contract_records": 24,
+  "encoding": "utf-8",
+  "geom_type": "geometry(Point)",
+  "shape_type": 1,
+  "shp_records": 24,
+  "null_shapes": 0,
+  "part_hist": {
+   "1": 24
+  },
+  "status": "ok"
+ },
+ {
+  "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___683f3317",
+  "suffix": "683f3317",
+  "contract_records": 24,
+  "encoding": "utf-8",
+  "geom_type": "geometry(Point)",
+  "shape_type": 1,
+  "shp_records": 24,
+  "null_shapes": 0,
+  "part_hist": {
+   "1": 24
+  },
+  "status": "ok"
+ },
+ {
+  "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___6e9b5ca7",
+  "suffix": "6e9b5ca7",
+  "contract_records": 59,
+  "encoding": "big5",
+  "geom_type": "geometry(Point)",
+  "shape_type": 1,
+  "shp_records": 59,
+  "null_shapes": 0,
+  "part_hist": {
+   "1": 59
+  },
+  "status": "ok"
+ },
+ {
+  "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___6eff252d",
+  "suffix": "6eff252d",
+  "contract_records": 24,
+  "encoding": "utf-8",
+  "geom_type": "geometry(Point)",
+  "shape_type": 1,
+  "shp_records": 24,
+  "null_shapes": 0,
+  "part_hist": {
+   "1": 24
+  },
+  "status": "ok"
+ },
+ {
+  "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___6ffab880",
+  "suffix": "6ffab880",
+  "contract_records": 171,
+  "encoding": "ASCII_ONLY",
+  "geom_type": "geometry(Point)",
+  "shape_type": 1,
+  "shp_records": 171,
+  "null_shapes": 0,
+  "part_hist": {
+   "1": 171
+  },
+  "status": "ok"
+ },
+ {
+  "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___71e854e1",
+  "suffix": "71e854e1",
+  "contract_records": 204,
+  "encoding": "utf-8",
+  "geom_type": "geometry(Point)",
+  "shape_type": 1,
+  "shp_records": 204,
+  "null_shapes": 0,
+  "part_hist": {
+   "1": 204
+  },
+  "status": "ok"
+ },
+ {
+  "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___739ebfea",
+  "suffix": "739ebfea",
+  "contract_records": 301,
+  "encoding": "utf-8",
+  "geom_type": "geometry(Point)",
+  "shape_type": 1,
+  "shp_records": 301,
+  "null_shapes": 0,
+  "part_hist": {
+   "1": 301
+  },
+  "status": "ok"
+ },
+ {
+  "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___751426c9",
+  "suffix": "751426c9",
+  "contract_records": 374,
+  "encoding": "big5",
+  "geom_type": "geometry(Point)",
+  "shape_type": 1,
+  "shp_records": 374,
+  "null_shapes": 0,
+  "part_hist": {
+   "1": 374
+  },
+  "status": "ok"
+ },
+ {
+  "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___7e6625de",
+  "suffix": "7e6625de",
+  "contract_records": 14,
+  "encoding": "utf-8",
+  "geom_type": "geometry(Point)",
+  "shape_type": 1,
+  "shp_records": 14,
+  "null_shapes": 0,
+  "part_hist": {
+   "1": 14
+  },
+  "status": "ok"
+ },
+ {
+  "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___81ef0f90",
+  "suffix": "81ef0f90",
+  "contract_records": 356,
+  "encoding": "utf-8",
+  "geom_type": "geometry(Point)",
+  "shape_type": 1,
+  "shp_records": 356,
+  "null_shapes": 0,
+  "part_hist": {
+   "1": 356
+  },
+  "status": "ok"
+ },
+ {
+  "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___885c243c",
+  "suffix": "885c243c",
+  "contract_records": 7,
+  "encoding": "gb18030",
+  "geom_type": "geometry(Point)",
+  "shape_type": 1,
+  "shp_records": 7,
+  "null_shapes": 0,
+  "part_hist": {
+   "1": 7
+  },
+  "status": "ok"
+ },
+ {
+  "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___8c373562",
+  "suffix": "8c373562",
+  "contract_records": 59,
+  "encoding": "big5",
+  "geom_type": "geometry(Point)",
+  "shape_type": 1,
+  "shp_records": 59,
+  "null_shapes": 0,
+  "part_hist": {
+   "1": 59
+  },
+  "status": "ok"
+ },
+ {
+  "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___8dffe524",
+  "suffix": "8dffe524",
+  "contract_records": 160,
+  "encoding": "ASCII_ONLY",
+  "geom_type": "geometry(MultiLineString)",
+  "shape_type": 3,
+  "shp_records": 160,
+  "null_shapes": 0,
+  "part_hist": {
+   "1": 158,
+   "248": 1,
+   "49": 1
+  },
+  "status": "ok"
+ },
+ {
+  "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___90da5369",
+  "suffix": "90da5369",
+  "contract_records": 160,
+  "encoding": "ASCII_ONLY",
+  "geom_type": "geometry(MultiLineString)",
+  "shape_type": 3,
+  "shp_records": 160,
+  "null_shapes": 0,
+  "part_hist": {
+   "1": 158,
+   "248": 1,
+   "49": 1
+  },
+  "status": "ok"
+ },
+ {
+  "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___90e63677",
+  "suffix": "90e63677",
+  "contract_records": 312,
+  "encoding": "utf-8",
+  "geom_type": "geometry(Point)",
+  "shape_type": 1,
+  "shp_records": 312,
+  "null_shapes": 0,
+  "part_hist": {
+   "1": 312
+  },
+  "status": "ok"
+ },
+ {
+  "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___968728d9",
+  "suffix": "968728d9",
+  "contract_records": 212,
+  "encoding": "utf-8",
+  "geom_type": "geometry(Point)",
+  "shape_type": 1,
+  "shp_records": 212,
+  "null_shapes": 0,
+  "part_hist": {
+   "1": 212
+  },
+  "status": "ok"
+ },
+ {
+  "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___988437ce",
+  "suffix": "988437ce",
+  "contract_records": 301,
+  "encoding": "utf-8",
+  "geom_type": "geometry(Point)",
+  "shape_type": 1,
+  "shp_records": 301,
+  "null_shapes": 0,
+  "part_hist": {
+   "1": 301
+  },
+  "status": "ok"
+ },
+ {
+  "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___9b065617",
+  "suffix": "9b065617",
+  "contract_records": 24,
+  "encoding": "utf-8",
+  "geom_type": "geometry(Point)",
+  "shape_type": 1,
+  "shp_records": 24,
+  "null_shapes": 0,
+  "part_hist": {
+   "1": 24
+  },
+  "status": "ok"
+ },
+ {
+  "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___9ea10f01",
+  "suffix": "9ea10f01",
+  "contract_records": 6,
+  "encoding": "utf-8",
+  "geom_type": "geometry(MultiPoint)",
+  "shape_type": 8,
+  "shp_records": 6,
+  "null_shapes": 0,
+  "part_hist": {
+   "1": 6
+  },
+  "status": "ok"
+ },
+ {
+  "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___a1d1d242",
+  "suffix": "a1d1d242",
+  "contract_records": 24,
+  "encoding": "utf-8",
+  "geom_type": "geometry(Point)",
+  "shape_type": 1,
+  "shp_records": 24,
+  "null_shapes": 0,
+  "part_hist": {
+   "1": 24
+  },
+  "status": "ok"
+ },
+ {
+  "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___a46f981c",
+  "suffix": "a46f981c",
+  "contract_records": 155,
+  "encoding": "big5",
+  "geom_type": "geometry(Point)",
+  "shape_type": 1,
+  "shp_records": 155,
+  "null_shapes": 0,
+  "part_hist": {
+   "1": 155
+  },
+  "status": "ok"
+ },
+ {
+  "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___a66b2bb0",
+  "suffix": "a66b2bb0",
+  "contract_records": 301,
+  "encoding": "gb18030",
+  "geom_type": "geometry(Point)",
+  "shape_type": 1,
+  "shp_records": 301,
+  "null_shapes": 0,
+  "part_hist": {
+   "1": 301
+  },
+  "status": "ok"
+ },
+ {
+  "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___b19c5f6e",
+  "suffix": "b19c5f6e",
+  "contract_records": 301,
+  "encoding": "gb18030",
+  "geom_type": "geometry(Point)",
+  "shape_type": 1,
+  "shp_records": 301,
+  "null_shapes": 0,
+  "part_hist": {
+   "1": 301
+  },
+  "status": "ok"
+ },
+ {
+  "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___b8b7aa9e",
+  "suffix": "b8b7aa9e",
+  "contract_records": 17,
+  "encoding": "utf-8",
+  "geom_type": "geometry(MultiPoint)",
+  "shape_type": 8,
+  "shp_records": 17,
+  "null_shapes": 0,
+  "part_hist": {
+   "1": 17
+  },
+  "status": "ok"
+ },
+ {
+  "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___bad62dd5",
+  "suffix": "bad62dd5",
+  "contract_records": 79,
+  "encoding": "utf-8",
+  "geom_type": "geometry(MultiLineStringZ)",
+  "shape_type": 13,
+  "shp_records": 79,
+  "null_shapes": 0,
+  "part_hist": {
+   "1": 50,
+   "2": 8,
+   "3": 11,
+   "4": 8,
+   "5": 1,
+   "6": 1
+  },
+  "status": "ok"
+ },
+ {
+  "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___bd85a6dc",
+  "suffix": "bd85a6dc",
+  "contract_records": 24,
+  "encoding": "gb18030",
+  "geom_type": "geometry(Point)",
+  "shape_type": 1,
+  "shp_records": 24,
+  "null_shapes": 0,
+  "part_hist": {
+   "1": 24
+  },
+  "status": "ok"
+ },
+ {
+  "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___bf0372b1",
+  "suffix": "bf0372b1",
+  "contract_records": 355,
+  "encoding": "utf-8",
+  "geom_type": "geometry(Point)",
+  "shape_type": 1,
+  "shp_records": 355,
+  "null_shapes": 0,
+  "part_hist": {
+   "1": 355
+  },
+  "status": "ok"
+ },
+ {
+  "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___c41678da",
+  "suffix": "c41678da",
+  "contract_records": 5,
+  "encoding": "utf-8",
+  "geom_type": "geometry(MultiLineString)",
+  "shape_type": 3,
+  "shp_records": 5,
+  "null_shapes": 0,
+  "part_hist": {
+   "1": 5
+  },
+  "status": "ok"
+ },
+ {
+  "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___c6194056",
+  "suffix": "c6194056",
+  "contract_records": 6,
+  "encoding": "gb18030",
+  "geom_type": "geometry(MultiPoint)",
+  "shape_type": 8,
+  "shp_records": 6,
+  "null_shapes": 0,
+  "part_hist": {
+   "1": 6
+  },
+  "status": "ok"
+ },
+ {
+  "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___c7bda14c",
+  "suffix": "c7bda14c",
+  "contract_records": 17,
+  "encoding": "gb18030",
+  "geom_type": "geometry(MultiPoint)",
+  "shape_type": 8,
+  "shp_records": 17,
+  "null_shapes": 0,
+  "part_hist": {
+   "1": 17
+  },
+  "status": "ok"
+ },
+ {
+  "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___cb83a1eb",
+  "suffix": "cb83a1eb",
+  "contract_records": 266,
+  "encoding": "big5",
+  "geom_type": "geometry(Point)",
+  "shape_type": 1,
+  "shp_records": 266,
+  "null_shapes": 0,
+  "part_hist": {
+   "1": 266
+  },
+  "status": "ok"
+ },
+ {
+  "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___cb8506bb",
+  "suffix": "cb8506bb",
+  "contract_records": 206,
+  "encoding": "big5",
+  "geom_type": "geometry(Point)",
+  "shape_type": 1,
+  "shp_records": 206,
+  "null_shapes": 0,
+  "part_hist": {
+   "1": 206
+  },
+  "status": "ok"
+ },
+ {
+  "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___cd442878",
+  "suffix": "cd442878",
+  "contract_records": 160,
+  "encoding": "ASCII_ONLY",
+  "geom_type": "geometry(MultiLineString)",
+  "shape_type": 3,
+  "shp_records": 160,
+  "null_shapes": 0,
+  "part_hist": {
+   "1": 158,
+   "248": 1,
+   "49": 1
+  },
+  "status": "ok"
+ },
+ {
+  "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___d0b2358f",
+  "suffix": "d0b2358f",
+  "contract_records": 24,
+  "encoding": "utf-8",
+  "geom_type": "geometry(Point)",
+  "shape_type": 1,
+  "shp_records": 24,
+  "null_shapes": 0,
+  "part_hist": {
+   "1": 24
+  },
+  "status": "ok"
+ },
+ {
+  "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___d2e2ec88",
+  "suffix": "d2e2ec88",
+  "contract_records": 37,
+  "encoding": "utf-8",
+  "geom_type": "geometry(MultiLineString)",
+  "shape_type": 3,
+  "shp_records": 37,
+  "null_shapes": 0,
+  "part_hist": {
+   "1": 37
+  },
+  "status": "ok"
+ },
+ {
+  "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___d73e178f",
+  "suffix": "d73e178f",
+  "contract_records": 7,
+  "encoding": "gb18030",
+  "geom_type": "geometry(Point)",
+  "shape_type": 1,
+  "shp_records": 7,
+  "null_shapes": 0,
+  "part_hist": {
+   "1": 7
+  },
+  "status": "ok"
+ },
+ {
+  "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___dccd835a",
+  "suffix": "dccd835a",
+  "contract_records": 312,
+  "encoding": "gb18030",
+  "geom_type": "geometry(MultiPoint)",
+  "shape_type": 8,
+  "shp_records": 312,
+  "null_shapes": 0,
+  "part_hist": {
+   "1": 312
+  },
+  "status": "ok"
+ },
+ {
+  "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___dfd4726f",
+  "suffix": "dfd4726f",
+  "contract_records": 301,
+  "encoding": "gb18030",
+  "geom_type": "geometry(Point)",
+  "shape_type": 1,
+  "shp_records": 301,
+  "null_shapes": 0,
+  "part_hist": {
+   "1": 301
+  },
+  "status": "ok"
+ },
+ {
+  "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___e733790d",
+  "suffix": "e733790d",
+  "contract_records": 301,
+  "encoding": "utf-8",
+  "geom_type": "geometry(Point)",
+  "shape_type": 1,
+  "shp_records": 301,
+  "null_shapes": 0,
+  "part_hist": {
+   "1": 301
+  },
+  "status": "ok"
+ },
+ {
+  "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___e8792589",
+  "suffix": "e8792589",
+  "contract_records": 374,
+  "encoding": "big5",
+  "geom_type": "geometry(Point)",
+  "shape_type": 1,
+  "shp_records": 374,
+  "null_shapes": 0,
+  "part_hist": {
+   "1": 374
+  },
+  "status": "ok"
+ },
+ {
+  "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___edd8bfae",
+  "suffix": "edd8bfae",
+  "contract_records": 270,
+  "encoding": "gb18030",
+  "geom_type": "geometry(MultiPoint)",
+  "shape_type": 8,
+  "shp_records": 270,
+  "null_shapes": 0,
+  "part_hist": {
+   "1": 270
+  },
+  "status": "ok"
+ },
+ {
+  "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___f12e736a",
+  "suffix": "f12e736a",
+  "contract_records": 160,
+  "encoding": "ASCII_ONLY",
+  "geom_type": "geometry(MultiLineString)",
+  "shape_type": 3,
+  "shp_records": 160,
+  "null_shapes": 0,
+  "part_hist": {
+   "1": 158,
+   "248": 1,
+   "49": 1
+  },
+  "status": "ok"
+ },
+ {
+  "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___f73681db",
+  "suffix": "f73681db",
+  "contract_records": 301,
+  "encoding": "utf-8",
+  "geom_type": "geometry(Point)",
+  "shape_type": 1,
+  "shp_records": 301,
+  "null_shapes": 0,
+  "part_hist": {
+   "1": 301
+  },
+  "status": "ok"
+ },
+ {
+  "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___f88468d4",
+  "suffix": "f88468d4",
+  "contract_records": 24,
+  "encoding": "gb18030",
+  "geom_type": "geometry(Point)",
+  "shape_type": 1,
+  "shp_records": 24,
+  "null_shapes": 0,
+  "part_hist": {
+   "1": 24
+  },
+  "status": "ok"
+ },
+ {
+  "table": "harvard_u2d_full_u2f_doi_u5f_10_u5f_7910_u2f_dvn_u2f___fa6bf3e1",
+  "suffix": "fa6bf3e1",
+  "contract_records": 155,
+  "encoding": "big5",
+  "geom_type": "geometry(Point)",
+  "shape_type": 1,
+  "shp_records": 155,
+  "null_shapes": 0,
+  "part_hist": {
+   "1": 155
+  },
+  "status": "ok"
+ }
+]

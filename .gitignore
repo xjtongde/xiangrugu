@@ -7,3 +7,9 @@
 # Python 字节码（不入库）
 __pycache__/
 *.pyc
+
+# 本机操作笔记与 Windows 专用说明，不进入 Gitea（R-11）
+.local/
+**/LOCALONLY-CHECK-WINDOWS.md
+docs/superpowers/evidence/2026-11-13-p01-task-card/RUNBOOK.md
+/local/
